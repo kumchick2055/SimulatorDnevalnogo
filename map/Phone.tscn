@@ -1,0 +1,613 @@
+[gd_scene load_steps=23 format=2]
+
+[ext_resource path="res://map/Phone.gd" type="Script" id=1]
+[ext_resource path="res://map/SignFont.tres" type="DynamicFont" id=2]
+[ext_resource path="res://audio/phone_click.wav" type="AudioStream" id=3]
+[ext_resource path="res://map/PhoneCord.gd" type="Script" id=4]
+[ext_resource path="res://PT_Sans-Web-Regular.ttf" type="DynamicFontData" id=5]
+[ext_resource path="res://TorchPalm.mesh" type="ArrayMesh" id=6]
+[ext_resource path="res://TorchThumb.mesh" type="ArrayMesh" id=7]
+
+[sub_resource type="BoxShape" id=1]
+extents = Vector3( 0.146, 0.079, 0.147 )
+
+[sub_resource type="CubeMesh" id=2]
+size = Vector3( 1, 1, 1 )
+
+[sub_resource type="CylinderMesh" id=3]
+height = 1.0
+radial_segments = 24
+rings = 1
+
+[sub_resource type="DynamicFont" id=4]
+size = 19
+outline_size = 2
+outline_color = Color( 0, 0, 0, 0.8 )
+font_data = ExtResource( 5 )
+
+[sub_resource type="SpatialMaterial" id=5]
+albedo_color = Color(0.8784, 0.851, 0.7294, 1)
+roughness = 0.66
+
+[sub_resource type="SpatialMaterial" id=6]
+albedo_color = Color(0.6667, 0.6588, 0.5922, 1)
+roughness = 0.66
+
+[sub_resource type="SpatialMaterial" id=7]
+albedo_color = Color(0.2863, 0.2863, 0.2745, 1)
+roughness = 0.66
+
+[sub_resource type="SpatialMaterial" id=8]
+albedo_color = Color(0.1412, 0.1647, 0.1608, 1)
+roughness = 0.66
+
+[sub_resource type="SpatialMaterial" id=9]
+albedo_color = Color(0.6039, 0.6863, 0.5137, 1)
+roughness = 0.66
+
+[sub_resource type="SpatialMaterial" id=10]
+albedo_color = Color(0.7765, 0.7725, 0.7059, 1)
+roughness = 0.66
+
+[sub_resource type="SpatialMaterial" id=11]
+albedo_color = Color(0.5961, 0.2353, 0.1725, 1)
+roughness = 0.66
+
+[sub_resource type="SpatialMaterial" id=13]
+albedo_color = Color(0.1882, 0.2235, 0.2235, 1)
+roughness = 0.66
+
+[sub_resource type="SpatialMaterial" id=14]
+albedo_color = Color(0.9529, 0.9255, 0.8235, 1)
+roughness = 0.66
+
+[sub_resource type="SpatialMaterial" id=16]
+albedo_color = Color(0.5843, 0.9294, 0.4471, 1)
+roughness = 0.66
+
+[sub_resource type="SpatialMaterial" id=17]
+albedo_color = Color(0.2157, 0.2157, 0.2157, 1)
+roughness = 0.66
+params_cull_mode = 2
+
+[node name="Phone" type="StaticBody" groups=["telephone"]]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource( 1 )
+
+[node name="Collision" type="CollisionShape" parent="."]
+translation = Vector3( 0, 0.079, 0 )
+shape = SubResource( 1 )
+
+[node name="RubberFeet" type="MeshInstance" parent="."]
+translation = Vector3(0, 0.009, 0)
+scale = Vector3(0.246, 0.018, 0.235)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Shell" type="MeshInstance" parent="."]
+translation = Vector3(0, 0.032, 0)
+scale = Vector3(0.266, 0.044, 0.263)
+material_override = SubResource( 6 )
+mesh = SubResource( 2 )
+
+[node name="Seam" type="MeshInstance" parent="."]
+translation = Vector3(0, 0.052, 0)
+scale = Vector3(0.264, 0.003, 0.26)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Top" type="MeshInstance" parent="."]
+translation = Vector3(0, 0.058, 0)
+rotation_degrees = Vector3( 7, 0, 0 )
+scale = Vector3(0.263, 0.036, 0.259)
+material_override = SubResource( 5 )
+mesh = SubResource( 2 )
+
+[node name="Cradle" type="MeshInstance" parent="."]
+translation = Vector3(-0.082, 0.071, 0)
+scale = Vector3(0.083, 0.03, 0.245)
+material_override = SubResource( 6 )
+mesh = SubResource( 2 )
+
+[node name="Rest0" type="MeshInstance" parent="."]
+translation = Vector3(-0.082, 0.09, -0.086)
+scale = Vector3(0.078, 0.016, 0.063)
+material_override = SubResource( 8 )
+mesh = SubResource( 2 )
+
+[node name="Hook00" type="MeshInstance" parent="."]
+translation = Vector3(-0.122, 0.099, -0.086)
+scale = Vector3(0.009, 0.037, 0.048)
+material_override = SubResource( 5 )
+mesh = SubResource( 2 )
+
+[node name="Hook01" type="MeshInstance" parent="."]
+translation = Vector3(-0.042, 0.099, -0.086)
+scale = Vector3(0.009, 0.037, 0.048)
+material_override = SubResource( 5 )
+mesh = SubResource( 2 )
+
+[node name="Rest1" type="MeshInstance" parent="."]
+translation = Vector3(-0.082, 0.09, 0.086)
+scale = Vector3(0.078, 0.016, 0.063)
+material_override = SubResource( 8 )
+mesh = SubResource( 2 )
+
+[node name="Hook10" type="MeshInstance" parent="."]
+translation = Vector3(-0.122, 0.099, 0.086)
+scale = Vector3(0.009, 0.037, 0.048)
+material_override = SubResource( 5 )
+mesh = SubResource( 2 )
+
+[node name="Hook11" type="MeshInstance" parent="."]
+translation = Vector3(-0.042, 0.099, 0.086)
+scale = Vector3(0.009, 0.037, 0.048)
+material_override = SubResource( 5 )
+mesh = SubResource( 2 )
+
+[node name="Panel" type="Spatial" parent="."]
+translation = Vector3(0.046, 0.077, 0)
+rotation_degrees = Vector3( -83, 0, 0 )
+
+[node name="Trim" type="MeshInstance" parent="Panel"]
+translation = Vector3(0, 0.003, 0)
+scale = Vector3(0.155, 0.245, 0.004)
+material_override = SubResource( 6 )
+mesh = SubResource( 2 )
+
+[node name="Face" type="MeshInstance" parent="Panel"]
+translation = Vector3(0, 0.003, 0.002)
+scale = Vector3(0.15, 0.239, 0.004)
+material_override = SubResource( 5 )
+mesh = SubResource( 2 )
+
+[node name="Bezel" type="MeshInstance" parent="Panel"]
+translation = Vector3(0, 0.082, 0.005)
+scale = Vector3(0.133, 0.047, 0.005)
+material_override = SubResource( 8 )
+mesh = SubResource( 2 )
+
+[node name="Display" type="MeshInstance" parent="Panel"]
+translation = Vector3(0, 0.082, 0.008)
+scale = Vector3(0.123, 0.038, 0.003)
+material_override = SubResource( 9 )
+mesh = SubResource( 2 )
+
+[node name="Number" type="Label3D" parent="Panel"]
+translation = Vector3(0, 0.082, 0.01)
+pixel_size = 0.00079
+shaded = false
+modulate = Color( 0.06, 0.14, 0.09, 1 )
+text = "----"
+font = ExtResource( 2 )
+
+[node name="Badge" type="Label3D" parent="Panel"]
+translation = Vector3(-0.048, 0.115, 0.005)
+pixel_size = 0.00024
+shaded = false
+modulate = Color( 0.19, 0.20, 0.19, 1 )
+text = "ТА-04"
+font = ExtResource( 2 )
+
+[node name="LED" type="MeshInstance" parent="Panel"]
+translation = Vector3(0.057, 0.115, 0.006)
+scale = Vector3(0.009, 0.004, 0.002)
+material_override = SubResource( 16 )
+mesh = SubResource( 2 )
+
+[node name="Keys" type="Spatial" parent="Panel"]
+translation = Vector3(0, 0, 0)
+
+[node name="Socket0" type="MeshInstance" parent="Panel"]
+translation = Vector3(-0.045, 0.032, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key0" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(-0.045, 0.032, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key0"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 13 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key0"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "1"
+font = ExtResource( 2 )
+
+[node name="Socket1" type="MeshInstance" parent="Panel"]
+translation = Vector3(0.0, 0.032, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key1" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(0.0, 0.032, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key1"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 13 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key1"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "2"
+font = ExtResource( 2 )
+
+[node name="Socket2" type="MeshInstance" parent="Panel"]
+translation = Vector3(0.045, 0.032, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key2" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(0.045, 0.032, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key2"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 13 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key2"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "3"
+font = ExtResource( 2 )
+
+[node name="Socket3" type="MeshInstance" parent="Panel"]
+translation = Vector3(-0.045, -0.009, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key3" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(-0.045, -0.009, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key3"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 13 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key3"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "4"
+font = ExtResource( 2 )
+
+[node name="Socket4" type="MeshInstance" parent="Panel"]
+translation = Vector3(0.0, -0.009, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key4" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(0.0, -0.009, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key4"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 13 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key4"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "5"
+font = ExtResource( 2 )
+
+[node name="Dot" type="MeshInstance" parent="Panel/Keys/Key4"]
+translation = Vector3(0, -0.013, 0.0068)
+scale = Vector3(0.008, 0.001, 0.001)
+material_override = SubResource( 10 )
+mesh = SubResource( 2 )
+
+[node name="Socket5" type="MeshInstance" parent="Panel"]
+translation = Vector3(0.045, -0.009, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key5" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(0.045, -0.009, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key5"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 13 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key5"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "6"
+font = ExtResource( 2 )
+
+[node name="Socket6" type="MeshInstance" parent="Panel"]
+translation = Vector3(-0.045, -0.05, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key6" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(-0.045, -0.05, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key6"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 13 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key6"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "7"
+font = ExtResource( 2 )
+
+[node name="Socket7" type="MeshInstance" parent="Panel"]
+translation = Vector3(0.0, -0.05, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key7" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(0.0, -0.05, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key7"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 13 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key7"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "8"
+font = ExtResource( 2 )
+
+[node name="Socket8" type="MeshInstance" parent="Panel"]
+translation = Vector3(0.045, -0.05, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key8" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(0.045, -0.05, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key8"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 13 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key8"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "9"
+font = ExtResource( 2 )
+
+[node name="Socket9" type="MeshInstance" parent="Panel"]
+translation = Vector3(-0.045, -0.091, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key9" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(-0.045, -0.091, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key9"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 11 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key9"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "*"
+font = ExtResource( 2 )
+
+[node name="Socket10" type="MeshInstance" parent="Panel"]
+translation = Vector3(0.0, -0.091, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key10" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(0.0, -0.091, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key10"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 13 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key10"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "0"
+font = ExtResource( 2 )
+
+[node name="Socket11" type="MeshInstance" parent="Panel"]
+translation = Vector3(0.045, -0.091, 0.005)
+scale = Vector3(0.042, 0.036, 0.006)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Key11" type="Spatial" parent="Panel/Keys"]
+translation = Vector3(0.045, -0.091, 0.012)
+
+[node name="Cap" type="MeshInstance" parent="Panel/Keys/Key11"]
+translation = Vector3(0, 0, 0)
+scale = Vector3(0.039, 0.032, 0.012)
+material_override = SubResource( 11 )
+mesh = SubResource( 2 )
+
+[node name="Digit" type="Label3D" parent="Panel/Keys/Key11"]
+translation = Vector3(0, 0.0007, 0.0066)
+pixel_size = 0.00064
+shaded = false
+modulate = Color( 1, 0.97, 0.85, 1 )
+text = "#"
+font = ExtResource( 2 )
+
+[node name="Receiver" type="Spatial" parent="."]
+translation = Vector3(-0.082, 0.103, 0)
+
+[node name="Handle" type="MeshInstance" parent="Receiver"]
+translation = Vector3(0, 0.037, 0)
+scale = Vector3(0.043, 0.027, 0.169)
+material_override = SubResource( 5 )
+mesh = SubResource( 2 )
+
+[node name="Spine" type="MeshInstance" parent="Receiver"]
+translation = Vector3(0, 0.052, 0)
+scale = Vector3(0.036, 0.004, 0.166)
+material_override = SubResource( 14 )
+mesh = SubResource( 2 )
+
+[node name="Joint0" type="MeshInstance" parent="Receiver"]
+translation = Vector3(0, 0.026, -0.07476)
+scale = Vector3(0.051, 0.042, 0.052)
+material_override = SubResource( 5 )
+mesh = SubResource( 2 )
+
+[node name="Cup0" type="MeshInstance" parent="Receiver"]
+translation = Vector3(0, 0.019, -0.089)
+scale = Vector3(0.035, 0.045, 0.035)
+material_override = SubResource( 5 )
+mesh = SubResource( 3 )
+
+[node name="Rim0" type="MeshInstance" parent="Receiver"]
+translation = Vector3(0, -0.003, -0.089)
+scale = Vector3(0.036, 0.009, 0.036)
+material_override = SubResource( 6 )
+mesh = SubResource( 3 )
+
+[node name="Speaker0" type="MeshInstance" parent="Receiver"]
+translation = Vector3(0, -0.008, -0.089)
+scale = Vector3(0.029, 0.002, 0.029)
+material_override = SubResource( 7 )
+mesh = SubResource( 3 )
+
+[node name="Joint1" type="MeshInstance" parent="Receiver"]
+translation = Vector3(0, 0.026, 0.07476)
+scale = Vector3(0.051, 0.042, 0.052)
+material_override = SubResource( 5 )
+mesh = SubResource( 2 )
+
+[node name="Cup1" type="MeshInstance" parent="Receiver"]
+translation = Vector3(0, 0.019, 0.089)
+scale = Vector3(0.035, 0.045, 0.035)
+material_override = SubResource( 5 )
+mesh = SubResource( 3 )
+
+[node name="Rim1" type="MeshInstance" parent="Receiver"]
+translation = Vector3(0, -0.003, 0.089)
+scale = Vector3(0.036, 0.009, 0.036)
+material_override = SubResource( 6 )
+mesh = SubResource( 3 )
+
+[node name="Speaker1" type="MeshInstance" parent="Receiver"]
+translation = Vector3(0, -0.008, 0.089)
+scale = Vector3(0.029, 0.002, 0.029)
+material_override = SubResource( 7 )
+mesh = SubResource( 3 )
+
+[node name="Socket" type="MeshInstance" parent="Receiver"]
+translation = Vector3(0, 0.018, 0.129)
+scale = Vector3(0.014, 0.014, 0.017)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Plug" type="Spatial" parent="Receiver"]
+translation = Vector3(0, 0.018, 0.137)
+
+[node name="Jack" type="MeshInstance" parent="."]
+translation = Vector3(-0.135, 0.035, 0.092)
+scale = Vector3(0.013, 0.014, 0.016)
+material_override = SubResource( 7 )
+mesh = SubResource( 2 )
+
+[node name="Hand" type="Spatial" parent="Receiver"]
+visible = false
+transform = Transform( 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0.035, -0.02 )
+
+[node name="Palm" type="MeshInstance" parent="Receiver/Hand"]
+layers = 4
+cast_shadow = 0
+mesh = ExtResource( 6 )
+
+[node name="Thumb" type="MeshInstance" parent="Receiver/Hand"]
+layers = 4
+cast_shadow = 0
+mesh = ExtResource( 7 )
+
+[node name="Wrist" type="Position3D" parent="Receiver/Hand"]
+translation = Vector3( 0.065, -0.035, 0.088 )
+
+[node name="Cord" type="ImmediateGeometry" parent="."]
+translation = Vector3(-0.14, 0.035, 0.092)
+
+material_override = SubResource( 17 )
+cast_shadow = 0
+script = ExtResource( 4 )
+
+[node name="Camera" type="Camera" parent="."]
+translation = Vector3( 0.012, 0.471, 0.158 )
+rotation_degrees = Vector3( -68, 0, 0 )
+near = 0.012
+fov = 48.0
+cull_mask = 9
+
+[node name="Line" type="AudioStreamPlayer" parent="."]
+
+[node name="Click" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 3 )
+volume_db = -6.0
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 1
+
+[node name="Hint" type="Label" parent="UI"]
+visible = false
+anchor_top = 1.0
+anchor_bottom = 1.0
+anchor_right = 1.0
+margin_top = -76.0
+margin_bottom = -38.0
+align = 1
+valign = 1
+mouse_filter = 2
+custom_fonts/font = SubResource( 4 )
+

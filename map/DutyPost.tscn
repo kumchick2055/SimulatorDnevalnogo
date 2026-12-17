@@ -2,7 +2,7 @@
 
 [ext_resource path="res://map/meshes/DutyCabinet.mesh" type="ArrayMesh" id=1]
 [ext_resource path="res://map/meshes/DutyTable.mesh" type="ArrayMesh" id=2]
-[ext_resource path="res://map/meshes/Telephone.mesh" type="ArrayMesh" id=3]
+[ext_resource path="res://map/Phone.tscn" type="PackedScene" id=3]
 [ext_resource path="res://map/meshes/Journals.mesh" type="ArrayMesh" id=4]
 [ext_resource path="res://map/meshes/Ledger.mesh" type="ArrayMesh" id=5]
 [ext_resource path="res://map/meshes/Files.mesh" type="ArrayMesh" id=6]
@@ -90,9 +90,8 @@ mesh = ExtResource( 2 )
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4025, 0 )
 shape = SubResource( 2 )
 
-[node name="Phone" type="MeshInstance" parent="Table"]
+[node name="Phone" parent="Table" instance=ExtResource( 3 )]
 transform = Transform( -0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, -0.965926, -0.29, 0.805, 0.215 )
-mesh = ExtResource( 3 )
 
 [node name="Books" type="MeshInstance" parent="Table"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.32, 0.805, 0.265 )

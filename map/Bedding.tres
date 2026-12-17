@@ -6,6 +6,7 @@
 
 [resource]
 shader = ExtResource( 1 )
+shader_param/tint = Vector3( 1, 1, 1 )
+shader_param/surface = 3
 shader_param/wear = ExtResource( 2 )
 shader_param/timber = ExtResource( 3 )
-shader_param/surface = 3

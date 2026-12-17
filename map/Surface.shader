@@ -3,6 +3,7 @@ shader_type spatial;
 // Wear channels: broad staining, fine pits, hairline cracks.
 uniform sampler2D wear;
 uniform sampler2D timber;
+uniform vec3 tint = vec3(1.0);
 uniform int surface = 0; // 0 masonry, 1 furniture, 2 steel, 3 bedding
 varying vec3 world_pos;
 varying vec3 local_pos;
@@ -17,7 +18,7 @@ void vertex() {
 void fragment() {
     vec3 p = surface == 0 ? world_pos : local_pos;
     vec2 uv = face.y > 0.6 ? p.xz : (face.z > 0.6 ? p.xy : p.zy);
-    vec3 raw = COLOR.rgb;
+    vec3 raw = COLOR.rgb * tint;
     vec3 base = pow(raw,vec3(2.2));
     vec2 weather_uv = uv/2.75;
     if (surface == 0) {

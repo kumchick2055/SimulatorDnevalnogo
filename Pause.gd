@@ -25,7 +25,7 @@ func _ready():
 
 
 func _process(_delta):
-	$HUD.visible = not get_tree().paused and not player.peephole.active
+	$HUD.visible = not get_tree().paused and not player.peephole.active and not (player.phone and player.phone.focused())
 
 
 func _input(event):
@@ -80,5 +80,6 @@ func _resume():
 		settings.hide()
 	$Overlay.hide()
 	$HUD.show()
-	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+	var dialing = player.phone and player.phone.dialing()
+	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE if dialing else Input.MOUSE_MODE_CAPTURED)
 	get_tree().paused = false

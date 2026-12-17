@@ -50,4 +50,5 @@ func update_pose(delta, bob):
 	hand.translation = offset * 0.38
 	hand.rotation_degrees = Vector3(6 - 46 * down + 6 * arc + lag.y * 10, 12 + arc * 16 - lag.x * 10, -8 - arc * 24)
 	var press = 1.0 - smoothstep(0.0, 0.14, abs(progress - SWITCH_POINT))
-	hand.get_node("Thumb").rotation_degrees.x = -6.0 * press
+	hand.get_node("Thumb").rotation_degrees.x = -3.0 * press
+	hand.get_node("Switch").translation.y = 0.029 - 0.002 * press

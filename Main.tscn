@@ -1,10 +1,11 @@
-[gd_scene load_steps=7 format=2]
+[gd_scene load_steps=8 format=2]
 
 [ext_resource path="res://Player.tscn" type="PackedScene" id=1]
 [ext_resource path="res://Pause.tscn" type="PackedScene" id=2]
 [ext_resource path="res://FrameLimit.gd" type="Script" id=3]
 [ext_resource path="res://map/Barracks.tscn" type="PackedScene" id=4]
 [ext_resource path="res://audio/draft.ogg" type="AudioStream" id=5]
+[ext_resource path="res://map/Mirrors.tscn" type="PackedScene" id=6]
 
 [sub_resource type="Environment" id=1]
 background_mode = 1
@@ -37,3 +38,5 @@ autoplay = true
 transform = Transform( 0.241922, 0, -0.970296, 0, 1, 0, 0.970296, 0, 0.241922, 2.45, 0.02, 0 )
 
 [node name="Pause" parent="." instance=ExtResource( 2 )]
+
+[node name="Mirrors" parent="." instance=ExtResource( 6 )]

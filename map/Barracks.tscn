@@ -1,4 +1,4 @@
-[gd_scene load_steps=223 format=2]
+[gd_scene load_steps=225 format=2]
 
 [ext_resource path="res://map/meshes/FloorWest.mesh" type="ArrayMesh" id=2]
 [ext_resource path="res://map/meshes/FloorLink.mesh" type="ArrayMesh" id=3]
@@ -91,6 +91,8 @@
 [ext_resource path="res://map/CoatCabinet.tscn" type="PackedScene" id=105]
 [ext_resource path="res://map/HallClocks.tscn" type="PackedScene" id=106]
 [ext_resource path="res://map/Peephole.tscn" type="PackedScene" id=107]
+[ext_resource path="res://map/MainStairwell.tscn" type="PackedScene" id=108]
+[ext_resource path="res://map/EmergencyStairwell.tscn" type="PackedScene" id=109]
 
 [sub_resource type="BoxShape" id=1]
 extents = Vector3( 18.6, 0.1, 8.75 )
@@ -1983,6 +1985,10 @@ locked = true
 [node name="Peephole" parent="Walls/Door_6" instance=ExtResource( 107 )]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0.046 )
 
+[node name="Landing" parent="Walls/Door_6/Peephole" instance=ExtResource( 108 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.65, -130 )
+visible = false
+
 [node name="Door_9" type="StaticBody" parent="Walls"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1, 0, -2.2 )
 __meta__ = {
@@ -2411,7 +2417,10 @@ locked = true
 
 [node name="Peephole" parent="Walls/Door_16" instance=ExtResource( 107 )]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0.046 )
-emergency = true
+
+[node name="Landing" parent="Walls/Door_16/Peephole" instance=ExtResource( 109 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.65, -130 )
+visible = false
 
 [node name="Wall_72" type="StaticBody" parent="Walls"]
 transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 25, 0, 1.6 )
