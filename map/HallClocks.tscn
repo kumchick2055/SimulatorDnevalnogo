@@ -1,0 +1,60 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://map/Clock.shader" type="Shader" id=1]
+[ext_resource path="res://map/HallClocks.gd" type="Script" id=2]
+
+[sub_resource type="SpatialMaterial" id=5]
+albedo_color = Color( 0.88, 0.875, 0.828, 1 )
+
+[sub_resource type="CubeMesh" id=6]
+material = SubResource( 5 )
+size = Vector3( 0.2, 0.94, 3.4 )
+
+[sub_resource type="BoxShape" id=7]
+extents = Vector3( 0.1, 0.47, 1.7 )
+
+[sub_resource type="SpatialMaterial" id=1]
+albedo_color = Color( 0.85, 0.85, 0.82, 1 )
+roughness = 0.62
+
+[sub_resource type="CubeMesh" id=2]
+material = SubResource( 1 )
+size = Vector3( 1.87, 0.655, 0.097 )
+
+[sub_resource type="ShaderMaterial" id=3]
+shader = ExtResource( 1 )
+shader_param/clock_time = Vector3( 1, 0, 0 )
+
+[sub_resource type="QuadMesh" id=4]
+material = SubResource( 3 )
+size = Vector2( 1.8, 0.588 )
+
+[node name="HallClocks" type="Spatial"]
+script = ExtResource( 2 )
+
+[node name="Lintel" type="StaticBody" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, 2.98, 0 )
+
+[node name="Model" type="MeshInstance" parent="Lintel"]
+mesh = SubResource( 6 )
+
+[node name="Collision" type="CollisionShape" parent="Lintel"]
+shape = SubResource( 7 )
+
+[node name="Entrance" type="MeshInstance" parent="."]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 1.1, 2.97, 0 )
+mesh = SubResource( 2 )
+
+[node name="Face" type="MeshInstance" parent="Entrance"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.052 )
+cast_shadow = 0
+mesh = SubResource( 4 )
+
+[node name="EmergencyExit" type="MeshInstance" parent="."]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 24.836, 2.92, -0.05 )
+mesh = SubResource( 2 )
+
+[node name="Face" type="MeshInstance" parent="EmergencyExit"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.052 )
+cast_shadow = 0
+mesh = SubResource( 4 )

@@ -1,0 +1,222 @@
+[gd_scene load_steps=28 format=2]
+
+[sub_resource type="SpatialMaterial" id=2]
+albedo_color = Color( 0.12, 0.135, 0.14, 1 )
+metallic = 0.32
+roughness = 0.6
+
+[sub_resource type="CubeMesh" id=9]
+material = SubResource( 2 )
+size = Vector3( 0.29, 0.076, 0.025 )
+
+[sub_resource type="SpatialMaterial" id=1]
+albedo_color = Color( 0.49, 0.52, 0.54, 1 )
+metallic = 0.55
+roughness = 0.33
+
+[sub_resource type="CylinderMesh" id=10]
+material = SubResource( 1 )
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.014
+radial_segments = 24
+rings = 0
+
+[sub_resource type="CubeMesh" id=11]
+material = SubResource( 1 )
+size = Vector3( 0.018, 0.116, 0.018 )
+
+[sub_resource type="CylinderMesh" id=12]
+material = SubResource( 1 )
+top_radius = 0.012
+bottom_radius = 0.012
+height = 0.014
+radial_segments = 24
+rings = 0
+
+[sub_resource type="CubeMesh" id=13]
+material = SubResource( 1 )
+size = Vector3( 0.018, 0.116, 0.018 )
+
+[sub_resource type="CubeMesh" id=14]
+material = SubResource( 1 )
+size = Vector3( 0.097, 0.019, 0.018 )
+
+[sub_resource type="SpatialMaterial" id=3]
+albedo_color = Color( 0.82, 0.54, 0.19, 1 )
+metallic = 0.45
+roughness = 0.38
+
+[sub_resource type="CubeMesh" id=15]
+material = SubResource( 3 )
+size = Vector3( 0.134, 0.115, 0.067 )
+
+[sub_resource type="CubeMesh" id=16]
+material = SubResource( 2 )
+size = Vector3( 0.138, 0.016, 0.07 )
+
+[sub_resource type="CylinderMesh" id=17]
+material = SubResource( 2 )
+top_radius = 0.013
+bottom_radius = 0.013
+height = 0.005
+radial_segments = 24
+rings = 0
+
+[sub_resource type="CubeMesh" id=18]
+material = SubResource( 2 )
+size = Vector3( 0.011, 0.029, 0.006 )
+
+[sub_resource type="SpatialMaterial" id=5]
+albedo_color = Color( 0.42, 0.215, 0.085, 1 )
+roughness = 0.6
+
+[sub_resource type="CubeMesh" id=19]
+material = SubResource( 5 )
+size = Vector3( 0.36, 0.113, 0.035 )
+
+[sub_resource type="SpatialMaterial" id=4]
+albedo_color = Color( 0.71, 0.415, 0.193, 1 )
+roughness = 0.6
+
+[sub_resource type="CubeMesh" id=20]
+material = SubResource( 4 )
+size = Vector3( 0.344, 0.098, 0.014 )
+
+[sub_resource type="CylinderMesh" id=21]
+material = SubResource( 1 )
+top_radius = 0.009
+bottom_radius = 0.009
+height = 0.009
+radial_segments = 24
+rings = 0
+
+[sub_resource type="SpatialMaterial" id=8]
+albedo_color = Color( 0.88, 0.784, 0.57, 1 )
+roughness = 0.6
+
+[sub_resource type="CubeMesh" id=22]
+material = SubResource( 8 )
+size = Vector3( 0.29, 0.005, 0.006 )
+
+[sub_resource type="CylinderMesh" id=23]
+material = SubResource( 1 )
+top_radius = 0.009
+bottom_radius = 0.009
+height = 0.009
+radial_segments = 24
+rings = 0
+
+[sub_resource type="CubeMesh" id=24]
+material = SubResource( 8 )
+size = Vector3( 0.29, 0.005, 0.006 )
+
+[sub_resource type="SpatialMaterial" id=6]
+albedo_color = Color( 0.75, 0.02, 0.026, 1 )
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id=25]
+material = SubResource( 6 )
+top_radius = 0.044
+bottom_radius = 0.044
+height = 0.019
+radial_segments = 24
+rings = 0
+
+[sub_resource type="SpatialMaterial" id=7]
+albedo_color = Color( 0.36, 0.007, 0.012, 1 )
+roughness = 0.6
+
+[sub_resource type="CylinderMesh" id=26]
+material = SubResource( 7 )
+top_radius = 0.033
+bottom_radius = 0.033
+height = 0.005
+radial_segments = 24
+rings = 0
+
+[sub_resource type="CylinderMesh" id=27]
+material = SubResource( 6 )
+top_radius = 0.023
+bottom_radius = 0.023
+height = 0.005
+radial_segments = 24
+rings = 0
+
+[node name="LockAndSeal" type="Spatial"]
+
+[node name="Hasp" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.053 )
+mesh = SubResource( 9 )
+
+[node name="Bolt-1" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -0.115, 0, 0.072 )
+mesh = SubResource( 10 )
+
+[node name="Loop-1" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.04, -0.032, 0.094 )
+mesh = SubResource( 11 )
+
+[node name="Bolt1" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0.115, 0, 0.072 )
+mesh = SubResource( 12 )
+
+[node name="Loop1" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04, -0.032, 0.094 )
+mesh = SubResource( 13 )
+
+[node name="Bow" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.026, 0.094 )
+mesh = SubResource( 14 )
+
+[node name="Padlock" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.119, 0.095 )
+mesh = SubResource( 15 )
+
+[node name="Band" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.162, 0.095 )
+mesh = SubResource( 16 )
+
+[node name="Keyhole" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, -0.112, 0.13 )
+mesh = SubResource( 17 )
+
+[node name="Slot" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.13, 0.13 )
+mesh = SubResource( 18 )
+
+[node name="WoodBacking" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.157, 0.052 )
+mesh = SubResource( 19 )
+
+[node name="WoodTag" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.157, 0.074 )
+mesh = SubResource( 20 )
+
+[node name="Stud-1" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -0.146, 0.157, 0.085 )
+mesh = SubResource( 21 )
+
+[node name="Cord-1" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.147, 0.085 )
+mesh = SubResource( 22 )
+
+[node name="Stud1" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0.146, 0.157, 0.085 )
+mesh = SubResource( 23 )
+
+[node name="Cord1" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.167, 0.085 )
+mesh = SubResource( 24 )
+
+[node name="Wax" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.157, 0.093 )
+mesh = SubResource( 25 )
+
+[node name="Stamp" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.157, 0.104 )
+mesh = SubResource( 26 )
+
+[node name="Center" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.157, 0.108 )
+mesh = SubResource( 27 )

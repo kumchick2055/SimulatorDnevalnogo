@@ -1,0 +1,51 @@
+[gd_scene load_steps=7 format=2]
+
+[ext_resource path="res://map/Can.shader" type="Shader" id=1]
+
+[sub_resource type="ShaderMaterial" id=1]
+shader = ExtResource( 1 )
+
+[sub_resource type="SpatialMaterial" id=2]
+albedo_color = Color( 0.86, 0.87, 0.87, 1 )
+metallic = 0.58
+roughness = 0.32
+
+[sub_resource type="CylinderMesh" id=3]
+material = SubResource( 1 )
+top_radius = 0.039
+bottom_radius = 0.039
+height = 0.158
+radial_segments = 32
+rings = 1
+
+[sub_resource type="CylinderMesh" id=4]
+material = SubResource( 2 )
+top_radius = 0.036
+bottom_radius = 0.036
+height = 0.009
+radial_segments = 32
+rings = 1
+
+[sub_resource type="CylinderMesh" id=5]
+material = SubResource( 2 )
+top_radius = 0.008
+bottom_radius = 0.008
+height = 0.003
+radial_segments = 32
+rings = 1
+
+[node name="Can" type="MeshInstance"]
+mesh = SubResource( 3 )
+
+[node name="Lid" type="MeshInstance" parent="."]
+translation = Vector3( 0, 0.082, 0 )
+mesh = SubResource( 4 )
+
+[node name="Bottom" type="MeshInstance" parent="."]
+translation = Vector3( 0, -0.082, 0 )
+mesh = SubResource( 4 )
+
+[node name="Tab" type="MeshInstance" parent="."]
+translation = Vector3( 0, 0.088, 0 )
+mesh = SubResource( 5 )
+scale = Vector3( 1, 1, 1.85 )

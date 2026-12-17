@@ -1,0 +1,71 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://map/Stairwell.gd" type="Script" id=1]
+
+[sub_resource type="SpatialMaterial" id=1]
+albedo_color = Color( 0.79, 0.62, 0.32, 1 )
+metallic = 0.46
+roughness = 0.36
+
+[sub_resource type="CylinderMesh" id=3]
+material = SubResource( 1 )
+top_radius = 0.045
+bottom_radius = 0.053
+height = 0.024
+
+[sub_resource type="SpatialMaterial" id=2]
+albedo_color = Color( 0.032, 0.048, 0.068, 1 )
+metallic = 0.3
+roughness = 0.15
+
+[sub_resource type="CylinderMesh" id=4]
+material = SubResource( 2 )
+top_radius = 0.035
+bottom_radius = 0.035
+height = 0.005
+
+[sub_resource type="CylinderMesh" id=5]
+material = SubResource( 1 )
+top_radius = 0.024
+bottom_radius = 0.026
+height = 0.006
+
+[sub_resource type="SphereMesh" id=6]
+material = SubResource( 2 )
+radius = 0.019
+height = 0.038
+
+[sub_resource type="SpatialMaterial" id=7]
+flags_unshaded = true
+albedo_color = Color( 0.6, 0.72, 0.83, 1 )
+
+[node name="Peephole" type="Spatial"]
+script = ExtResource( 1 )
+
+[node name="Rim" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0 )
+mesh = SubResource( 3 )
+
+[node name="Ring" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0.014 )
+mesh = SubResource( 4 )
+
+[node name="Bezel" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0.018 )
+mesh = SubResource( 5 )
+
+[node name="Lens" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 0.45, 0, 0, 0.021 )
+mesh = SubResource( 6 )
+
+[node name="Glint" type="MeshInstance" parent="."]
+transform = Transform( 0.17, 0, 0, 0, 0.09, 0, 0, 0, 0.06, -0.006, 0.007, 0.029 )
+material_override = SubResource( 7 )
+mesh = SubResource( 6 )
+
+[node name="Landing" type="Spatial" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.65, -130 )
+visible = false
+
+[node name="View" type="Spatial" parent="Landing"]
+transform = Transform( 1, 0, 0, 0, 0.987688, 0.156434, 0, -0.156434, 0.987688, 0, 1.65, 0 )

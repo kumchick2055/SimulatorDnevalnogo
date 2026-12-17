@@ -1,0 +1,5024 @@
+[gd_scene load_steps=223 format=2]
+
+[ext_resource path="res://map/meshes/FloorWest.mesh" type="ArrayMesh" id=2]
+[ext_resource path="res://map/meshes/FloorLink.mesh" type="ArrayMesh" id=3]
+[ext_resource path="res://map/meshes/FloorEast.mesh" type="ArrayMesh" id=4]
+[ext_resource path="res://map/meshes/RoofWest.mesh" type="ArrayMesh" id=5]
+[ext_resource path="res://map/meshes/RoofLink.mesh" type="ArrayMesh" id=6]
+[ext_resource path="res://map/meshes/RoofEast.mesh" type="ArrayMesh" id=7]
+[ext_resource path="res://map/meshes/Wall8650.mesh" type="ArrayMesh" id=8]
+[ext_resource path="res://map/meshes/Window2000.mesh" type="ArrayMesh" id=9]
+[ext_resource path="res://map/meshes/Wall1875.mesh" type="ArrayMesh" id=10]
+[ext_resource path="res://map/meshes/Window1850.mesh" type="ArrayMesh" id=11]
+[ext_resource path="res://map/meshes/Wall1175.mesh" type="ArrayMesh" id=12]
+[ext_resource path="res://map/meshes/Window1500.mesh" type="ArrayMesh" id=13]
+[ext_resource path="res://map/meshes/Wall10800.mesh" type="ArrayMesh" id=14]
+[ext_resource path="res://map/meshes/Window2300.mesh" type="ArrayMesh" id=15]
+[ext_resource path="res://map/meshes/Wall2575.mesh" type="ArrayMesh" id=16]
+[ext_resource path="res://map/meshes/Window2550.mesh" type="ArrayMesh" id=17]
+[ext_resource path="res://map/meshes/Wall1825.mesh" type="ArrayMesh" id=18]
+[ext_resource path="res://map/meshes/Wall5475.mesh" type="ArrayMesh" id=19]
+[ext_resource path="res://map/meshes/Window2050.mesh" type="ArrayMesh" id=20]
+[ext_resource path="res://map/meshes/Wall1250.mesh" type="ArrayMesh" id=21]
+[ext_resource path="res://map/meshes/Window1550.mesh" type="ArrayMesh" id=22]
+[ext_resource path="res://map/meshes/Wall1225.mesh" type="ArrayMesh" id=23]
+[ext_resource path="res://map/meshes/Window1900.mesh" type="ArrayMesh" id=24]
+[ext_resource path="res://map/meshes/Wall2300.mesh" type="ArrayMesh" id=25]
+[ext_resource path="res://map/meshes/Window3000.mesh" type="ArrayMesh" id=26]
+[ext_resource path="res://map/meshes/Wall1775.mesh" type="ArrayMesh" id=27]
+[ext_resource path="res://map/meshes/Window3950.mesh" type="ArrayMesh" id=28]
+[ext_resource path="res://map/meshes/Wall2100.mesh" type="ArrayMesh" id=29]
+[ext_resource path="res://map/meshes/Window3450.mesh" type="ArrayMesh" id=30]
+[ext_resource path="res://map/meshes/Wall2800.mesh" type="ArrayMesh" id=31]
+[ext_resource path="res://map/meshes/Window3250.mesh" type="ArrayMesh" id=32]
+[ext_resource path="res://map/meshes/Wall1025.mesh" type="ArrayMesh" id=33]
+[ext_resource path="res://map/meshes/Wall2500.mesh" type="ArrayMesh" id=34]
+[ext_resource path="res://map/meshes/Wall3050.mesh" type="ArrayMesh" id=35]
+[ext_resource path="res://map/meshes/Wall3750.mesh" type="ArrayMesh" id=36]
+[ext_resource path="res://map/meshes/Window2100.mesh" type="ArrayMesh" id=37]
+[ext_resource path="res://map/meshes/Wall1800.mesh" type="ArrayMesh" id=38]
+[ext_resource path="res://map/meshes/Wall6900.mesh" type="ArrayMesh" id=39]
+[ext_resource path="res://map/meshes/Wall7100.mesh" type="ArrayMesh" id=40]
+[ext_resource path="res://map/meshes/Wall2350.mesh" type="ArrayMesh" id=41]
+[ext_resource path="res://map/meshes/Window2500.mesh" type="ArrayMesh" id=42]
+[ext_resource path="res://map/meshes/Wall2250.mesh" type="ArrayMesh" id=43]
+[ext_resource path="res://map/meshes/Window2700.mesh" type="ArrayMesh" id=44]
+[ext_resource path="res://map/meshes/Wall1950.mesh" type="ArrayMesh" id=45]
+[ext_resource path="res://map/meshes/Window3400.mesh" type="ArrayMesh" id=46]
+[ext_resource path="res://map/meshes/Wall1975.mesh" type="ArrayMesh" id=47]
+[ext_resource path="res://map/meshes/Wall1375.mesh" type="ArrayMesh" id=48]
+[ext_resource path="res://map/meshes/Wall5175.mesh" type="ArrayMesh" id=49]
+[ext_resource path="res://map/meshes/Wall1850.mesh" type="ArrayMesh" id=50]
+[ext_resource path="res://map/meshes/Window2150.mesh" type="ArrayMesh" id=51]
+[ext_resource path="res://map/meshes/Wall10075.mesh" type="ArrayMesh" id=52]
+[ext_resource path="res://map/meshes/Wall2400.mesh" type="ArrayMesh" id=53]
+[ext_resource path="res://map/meshes/Window2800.mesh" type="ArrayMesh" id=54]
+[ext_resource path="res://map/meshes/Wall5650.mesh" type="ArrayMesh" id=55]
+[ext_resource path="res://map/meshes/Window3600.mesh" type="ArrayMesh" id=56]
+[ext_resource path="res://map/meshes/Wall1550.mesh" type="ArrayMesh" id=57]
+[ext_resource path="res://map/meshes/Wall6300.mesh" type="ArrayMesh" id=58]
+[ext_resource path="res://map/meshes/Wall1575.mesh" type="ArrayMesh" id=59]
+[ext_resource path="res://map/meshes/Door1300.mesh" type="ArrayMesh" id=65]
+[ext_resource path="res://map/meshes/Wall6400.mesh" type="ArrayMesh" id=71]
+[ext_resource path="res://map/meshes/Wall3850.mesh" type="ArrayMesh" id=72]
+[ext_resource path="res://map/meshes/Wall1450.mesh" type="ArrayMesh" id=73]
+[ext_resource path="res://map/meshes/Wall17850.mesh" type="ArrayMesh" id=77]
+[ext_resource path="res://map/meshes/Wall900.mesh" type="ArrayMesh" id=78]
+[ext_resource path="res://map/meshes/Wall9000.mesh" type="ArrayMesh" id=79]
+[ext_resource path="res://map/meshes/Wall1200.mesh" type="ArrayMesh" id=81]
+[ext_resource path="res://map/meshes/Wall4200.mesh" type="ArrayMesh" id=82]
+[ext_resource path="res://map/meshes/Bed.mesh" type="ArrayMesh" id=84]
+[ext_resource path="res://map/Nightstand.tscn" type="PackedScene" id=85]
+[ext_resource path="res://map/meshes/Column.mesh" type="ArrayMesh" id=86]
+[ext_resource path="res://map/meshes/Locker.mesh" type="ArrayMesh" id=87]
+[ext_resource path="res://map/meshes/Bars.mesh" type="ArrayMesh" id=88]
+[ext_resource path="res://map/meshes/Bench.mesh" type="ArrayMesh" id=89]
+[ext_resource path="res://map/meshes/Basin.mesh" type="ArrayMesh" id=90]
+[ext_resource path="res://map/meshes/Stall.mesh" type="ArrayMesh" id=91]
+[ext_resource path="res://map/meshes/Desk.mesh" type="ArrayMesh" id=92]
+[ext_resource path="res://map/meshes/Chair.mesh" type="ArrayMesh" id=93]
+[ext_resource path="res://map/meshes/Board.mesh" type="ArrayMesh" id=94]
+[ext_resource path="res://map/meshes/PanelLight.mesh" type="ArrayMesh" id=95]
+[ext_resource path="res://map/Night.tres" type="Material" id=96]
+[ext_resource path="res://map/Door.tscn" type="PackedScene" id=97]
+[ext_resource path="res://map/ArmoryFront.tscn" type="PackedScene" id=98]
+[ext_resource path="res://map/Plaster.tres" type="Material" id=99]
+[ext_resource path="res://map/Floor.tres" type="Material" id=100]
+[ext_resource path="res://map/Furniture.tres" type="Material" id=101]
+[ext_resource path="res://map/Bedding.tres" type="Material" id=102]
+[ext_resource path="res://map/DutyPost.tscn" type="PackedScene" id=103]
+[ext_resource path="res://map/Ceiling.tres" type="Material" id=104]
+[ext_resource path="res://map/CoatCabinet.tscn" type="PackedScene" id=105]
+[ext_resource path="res://map/HallClocks.tscn" type="PackedScene" id=106]
+[ext_resource path="res://map/Peephole.tscn" type="PackedScene" id=107]
+
+[sub_resource type="BoxShape" id=1]
+extents = Vector3( 18.6, 0.1, 8.75 )
+
+[sub_resource type="BoxShape" id=2]
+extents = Vector3( 0.575, 0.1, 1.75 )
+
+[sub_resource type="BoxShape" id=3]
+extents = Vector3( 16.45, 0.1, 8.05 )
+
+[sub_resource type="BoxShape" id=4]
+extents = Vector3( 18.6, 0.075, 8.75 )
+
+[sub_resource type="BoxShape" id=5]
+extents = Vector3( 0.575, 0.075, 1.75 )
+
+[sub_resource type="BoxShape" id=6]
+extents = Vector3( 16.45, 0.075, 8.05 )
+
+[sub_resource type="BoxShape" id=7]
+extents = Vector3( 4.325, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=8]
+extents = Vector3( 1, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=9]
+extents = Vector3( 1, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=10]
+extents = Vector3( 1, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=11]
+extents = Vector3( 0.9375, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=12]
+extents = Vector3( 0.925, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=13]
+extents = Vector3( 0.925, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=14]
+extents = Vector3( 0.925, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=15]
+extents = Vector3( 0.5875, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=16]
+extents = Vector3( 0.75, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=17]
+extents = Vector3( 0.75, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=18]
+extents = Vector3( 0.75, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=19]
+extents = Vector3( 5.4, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=20]
+extents = Vector3( 1.15, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=21]
+extents = Vector3( 1.15, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=22]
+extents = Vector3( 1.15, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=23]
+extents = Vector3( 1.2875, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=24]
+extents = Vector3( 1.275, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=25]
+extents = Vector3( 1.275, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=26]
+extents = Vector3( 1.275, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=27]
+extents = Vector3( 0.9125, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=28]
+extents = Vector3( 2.7375, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=29]
+extents = Vector3( 1.025, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=30]
+extents = Vector3( 1.025, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=31]
+extents = Vector3( 1.025, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=32]
+extents = Vector3( 0.625, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=33]
+extents = Vector3( 0.775, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=34]
+extents = Vector3( 0.775, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=35]
+extents = Vector3( 0.775, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=36]
+extents = Vector3( 0.6125, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=37]
+extents = Vector3( 0.95, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=38]
+extents = Vector3( 0.95, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=39]
+extents = Vector3( 0.95, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=40]
+extents = Vector3( 1.15, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=41]
+extents = Vector3( 1.5, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=42]
+extents = Vector3( 1.5, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=43]
+extents = Vector3( 1.5, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=44]
+extents = Vector3( 0.8875, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=45]
+extents = Vector3( 1.975, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=46]
+extents = Vector3( 1.975, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=47]
+extents = Vector3( 1.975, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=48]
+extents = Vector3( 1.05, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=49]
+extents = Vector3( 1.725, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=50]
+extents = Vector3( 1.725, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=51]
+extents = Vector3( 1.725, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=52]
+extents = Vector3( 1.4, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=53]
+extents = Vector3( 1.625, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=54]
+extents = Vector3( 1.625, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=55]
+extents = Vector3( 1.625, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=56]
+extents = Vector3( 0.5125, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=57]
+extents = Vector3( 1.25, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=58]
+extents = Vector3( 1.525, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=59]
+extents = Vector3( 1.875, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=60]
+extents = Vector3( 1.05, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=61]
+extents = Vector3( 1.05, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=62]
+extents = Vector3( 1.05, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=63]
+extents = Vector3( 0.9, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=64]
+extents = Vector3( 3.45, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=65]
+extents = Vector3( 3.55, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=66]
+extents = Vector3( 1.175, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=67]
+extents = Vector3( 1.25, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=68]
+extents = Vector3( 1.25, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=69]
+extents = Vector3( 1.25, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=70]
+extents = Vector3( 1.125, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=71]
+extents = Vector3( 1.35, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=72]
+extents = Vector3( 1.35, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=73]
+extents = Vector3( 1.35, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=74]
+extents = Vector3( 0.975, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=75]
+extents = Vector3( 1.7, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=76]
+extents = Vector3( 1.7, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=77]
+extents = Vector3( 1.7, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=78]
+extents = Vector3( 0.9875, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=79]
+extents = Vector3( 0.6875, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=80]
+extents = Vector3( 2.5875, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=81]
+extents = Vector3( 0.925, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=82]
+extents = Vector3( 1.075, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=83]
+extents = Vector3( 1.075, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=84]
+extents = Vector3( 1.075, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=85]
+extents = Vector3( 5.0375, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=86]
+extents = Vector3( 1.2, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=87]
+extents = Vector3( 1.4, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=88]
+extents = Vector3( 1.4, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=89]
+extents = Vector3( 1.4, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=90]
+extents = Vector3( 2.825, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=91]
+extents = Vector3( 1.8, 0.455, 0.08 )
+
+[sub_resource type="BoxShape" id=92]
+extents = Vector3( 1.8, 0.25, 0.08 )
+
+[sub_resource type="BoxShape" id=93]
+extents = Vector3( 1.8, 1.02, 0.02 )
+
+[sub_resource type="BoxShape" id=94]
+extents = Vector3( 0.775, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=95]
+extents = Vector3( 3.15, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=96]
+extents = Vector3( 0.7875, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=97]
+extents = Vector3( 0.725, 0.525, 0.08 )
+
+[sub_resource type="BoxShape" id=98]
+extents = Vector3( 0.045, 1.2, 0.11 )
+
+[sub_resource type="BoxShape" id=207]
+extents = Vector3( 3.725, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=101]
+extents = Vector3( 0.825, 0.525, 0.08 )
+
+[sub_resource type="BoxShape" id=201]
+extents = Vector3( 4.15, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=202]
+extents = Vector3( 5.3375, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=203]
+extents = Vector3( 2.375, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=204]
+extents = Vector3( 0.175, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=99]
+extents = Vector3( 0.65, 0.525, 0.08 )
+
+[sub_resource type="BoxShape" id=104]
+extents = Vector3( 1.025, 0.525, 0.08 )
+
+[sub_resource type="BoxShape" id=107]
+extents = Vector3( 0.8, 0.525, 0.08 )
+
+[sub_resource type="BoxShape" id=108]
+extents = Vector3( 3.2, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=109]
+extents = Vector3( 1.925, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=110]
+extents = Vector3( 0.725, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=111]
+extents = Vector3( 0.75, 0.525, 0.08 )
+
+[sub_resource type="BoxShape" id=205]
+extents = Vector3( 0.725, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=206]
+extents = Vector3( 0.425, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=113]
+extents = Vector3( 0.85, 0.525, 0.08 )
+
+[sub_resource type="BoxShape" id=114]
+extents = Vector3( 8.925, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=115]
+extents = Vector3( 0.45, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=116]
+extents = Vector3( 4.5, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=117]
+extents = Vector3( 1.05, 0.525, 0.08 )
+
+[sub_resource type="BoxShape" id=118]
+extents = Vector3( 0.6, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=119]
+extents = Vector3( 2.1, 1.725, 0.08 )
+
+[sub_resource type="BoxShape" id=121]
+extents = Vector3( 0.44805, 0.35, 0.9765 )
+
+[sub_resource type="BoxShape" id=123]
+extents = Vector3( 0.37, 1.725, 0.37 )
+
+[sub_resource type="BoxShape" id=124]
+extents = Vector3( 0.47, 1, 0.31 )
+
+[sub_resource type="BoxShape" id=125]
+extents = Vector3( 0.635, 1.35, 0.06 )
+
+[sub_resource type="BoxShape" id=126]
+extents = Vector3( 0.8, 0.26, 0.235 )
+
+[sub_resource type="BoxShape" id=127]
+extents = Vector3( 0.385, 0.46, 0.28 )
+
+[sub_resource type="BoxShape" id=128]
+extents = Vector3( 0.035, 0.95, 0.75 )
+
+[sub_resource type="BoxShape" id=129]
+extents = Vector3( 0.22, 0.4, 0.345 )
+
+[sub_resource type="BoxShape" id=130]
+extents = Vector3( 0.775, 0.4, 0.4 )
+
+[sub_resource type="BoxShape" id=131]
+extents = Vector3( 0.235, 0.43, 0.23 )
+
+[sub_resource type="SpatialMaterial" id=200]
+albedo_color = Color( 0.48, 0.52, 0.55, 1 )
+
+[node name="Barracks" type="Spatial"]
+
+[node name="Structure" type="Spatial" parent="."]
+
+[node name="FloorWest_1" type="StaticBody" parent="Structure"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -18.55, -0.2, 0.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Structure/FloorWest_1"]
+mesh = ExtResource( 2 )
+material/0 = ExtResource( 100 )
+
+[node name="Collision0" type="CollisionShape" parent="Structure/FloorWest_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0 )
+shape = SubResource( 1 )
+
+[node name="FloorLink_1" type="StaticBody" parent="Structure"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.625, -0.2, 0 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Structure/FloorLink_1"]
+mesh = ExtResource( 3 )
+material/0 = ExtResource( 100 )
+
+[node name="Collision0" type="CollisionShape" parent="Structure/FloorLink_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0 )
+shape = SubResource( 2 )
+
+[node name="FloorEast_1" type="StaticBody" parent="Structure"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 17.65, -0.2, 0 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Structure/FloorEast_1"]
+mesh = ExtResource( 4 )
+material/0 = ExtResource( 100 )
+
+[node name="Collision0" type="CollisionShape" parent="Structure/FloorEast_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0 )
+shape = SubResource( 3 )
+
+[node name="Ceiling" type="Spatial" parent="."]
+
+[node name="RoofWest_1" type="StaticBody" parent="Ceiling"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -18.55, 3.45, 0.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Ceiling/RoofWest_1"]
+mesh = ExtResource( 5 )
+material/0 = ExtResource( 104 )
+
+[node name="Collision0" type="CollisionShape" parent="Ceiling/RoofWest_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0 )
+shape = SubResource( 4 )
+
+[node name="RoofLink_1" type="StaticBody" parent="Ceiling"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.625, 3.45, 0 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Ceiling/RoofLink_1"]
+mesh = ExtResource( 6 )
+material/0 = ExtResource( 104 )
+
+[node name="Collision0" type="CollisionShape" parent="Ceiling/RoofLink_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0 )
+shape = SubResource( 5 )
+
+[node name="RoofEast_1" type="StaticBody" parent="Ceiling"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 17.65, 3.45, 0 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Ceiling/RoofEast_1"]
+mesh = ExtResource( 7 )
+material/0 = ExtResource( 104 )
+
+[node name="Collision0" type="CollisionShape" parent="Ceiling/RoofEast_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.075, 0 )
+shape = SubResource( 6 )
+
+[node name="Walls" type="Spatial" parent="."]
+
+[node name="Wall_1" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -32.775, 0, -8.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_1"]
+mesh = ExtResource( 8 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 7 )
+
+[node name="Window_1" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -27.45, 0, -8.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_1"]
+mesh = ExtResource( 9 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 8 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 9 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 10 )
+
+[node name="Wall_2" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -25.5125, 0, -8.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_2"]
+mesh = ExtResource( 10 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 11 )
+
+[node name="Window_2" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -23.65, 0, -8.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_2"]
+mesh = ExtResource( 11 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 12 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 13 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 14 )
+
+[node name="Wall_3" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -22.1375, 0, -8.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_3"]
+mesh = ExtResource( 12 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 15 )
+
+[node name="Window_3" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -20.8, 0, -8.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_3"]
+mesh = ExtResource( 13 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 16 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 17 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 18 )
+
+[node name="Wall_4" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -14.65, 0, -8.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_4"]
+mesh = ExtResource( 14 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 19 )
+
+[node name="Window_4" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8.1, 0, -8.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_4"]
+mesh = ExtResource( 15 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 20 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 21 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 22 )
+
+[node name="Wall_5" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6625, 0, -8.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_5"]
+mesh = ExtResource( 16 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_5"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 23 )
+
+[node name="Window_5" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1, 0, -8.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_5"]
+mesh = ExtResource( 17 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_5"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 24 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_5"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 25 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_5"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 26 )
+
+[node name="Wall_6" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9125, 0, -8.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_6"]
+mesh = ExtResource( 18 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 27 )
+
+[node name="Wall_7" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34.3625, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_7"]
+mesh = ExtResource( 19 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_7"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 28 )
+
+[node name="Window_6" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -30.6, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_6"]
+mesh = ExtResource( 20 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 29 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 30 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 31 )
+
+[node name="Wall_8" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -28.95, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_8"]
+mesh = ExtResource( 21 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_8"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 32 )
+
+[node name="Window_7" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -27.55, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_7"]
+mesh = ExtResource( 22 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_7"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 33 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_7"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 34 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_7"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 35 )
+
+[node name="Wall_9" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -26.1625, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_9"]
+mesh = ExtResource( 23 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 36 )
+
+[node name="Window_8" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -24.6, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_8"]
+mesh = ExtResource( 24 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_8"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 37 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_8"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 38 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_8"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 39 )
+
+[node name="Wall_10" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -22.5, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_10"]
+mesh = ExtResource( 25 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_10"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 40 )
+
+[node name="Window_9" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -19.85, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_9"]
+mesh = ExtResource( 26 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 41 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 42 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 43 )
+
+[node name="Wall_11" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -17.4625, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_11"]
+mesh = ExtResource( 27 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_11"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 44 )
+
+[node name="Window_10" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -14.6, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_10"]
+mesh = ExtResource( 28 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_10"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 45 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_10"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 46 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_10"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 47 )
+
+[node name="Wall_12" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -11.575, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_12"]
+mesh = ExtResource( 29 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_12"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 48 )
+
+[node name="Window_11" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8.8, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_11"]
+mesh = ExtResource( 30 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_11"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 49 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_11"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 50 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_11"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 51 )
+
+[node name="Wall_13" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -5.675, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_13"]
+mesh = ExtResource( 31 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_13"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 52 )
+
+[node name="Window_12" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.65, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_12"]
+mesh = ExtResource( 32 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_12"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 53 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_12"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 54 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_12"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 55 )
+
+[node name="Wall_14" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5125, 0, 8.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_14"]
+mesh = ExtResource( 33 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_14"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 56 )
+
+[node name="Wall_15" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -37.05, 0, -7.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_15"]
+mesh = ExtResource( 34 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_15"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 57 )
+
+[node name="Window_13" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -37.05, 0, -5.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_13"]
+mesh = ExtResource( 24 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_13"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 37 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_13"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 38 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_13"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 39 )
+
+[node name="Wall_16" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -37.05, 0, -2.675 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_16"]
+mesh = ExtResource( 35 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 58 )
+
+[node name="Window_14" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -37.05, 0, 0 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_14"]
+mesh = ExtResource( 15 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_14"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 20 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_14"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 21 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_14"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 22 )
+
+[node name="Wall_17" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -37.05, 0, 3.025 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_17"]
+mesh = ExtResource( 36 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_17"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 59 )
+
+[node name="Window_15" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -37.05, 0, 5.95 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_15"]
+mesh = ExtResource( 37 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_15"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 60 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_15"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 61 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_15"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 62 )
+
+[node name="Wall_18" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -37.05, 0, 7.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_18"]
+mesh = ExtResource( 38 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_18"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 63 )
+
+[node name="Wall_19" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, -5.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_19"]
+mesh = ExtResource( 39 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_19"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 64 )
+
+[node name="Wall_20" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 0, 5.25 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_20"]
+mesh = ExtResource( 40 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_20"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 65 )
+
+[node name="Wall_21" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.425, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_21"]
+mesh = ExtResource( 41 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_21"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 66 )
+
+[node name="Window_16" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 4.85, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_16"]
+mesh = ExtResource( 42 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 67 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 68 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 69 )
+
+[node name="Wall_22" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 7.225, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_22"]
+mesh = ExtResource( 43 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_22"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 70 )
+
+[node name="Window_17" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 9.7, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_17"]
+mesh = ExtResource( 44 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_17"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 71 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_17"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 72 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_17"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 73 )
+
+[node name="Wall_23" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 12.025, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_23"]
+mesh = ExtResource( 45 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_23"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 74 )
+
+[node name="Window_18" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 14.7, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_18"]
+mesh = ExtResource( 46 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_18"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 75 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_18"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 76 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_18"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 77 )
+
+[node name="Wall_24" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 17.3875, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_24"]
+mesh = ExtResource( 47 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_24"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 78 )
+
+[node name="Window_19" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 19.65, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_19"]
+mesh = ExtResource( 17 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_19"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 24 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_19"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 25 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_19"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 26 )
+
+[node name="Wall_25" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 21.6125, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_25"]
+mesh = ExtResource( 48 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_25"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 79 )
+
+[node name="Window_20" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 23.35, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_20"]
+mesh = ExtResource( 37 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_20"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 60 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_20"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 61 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_20"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 62 )
+
+[node name="Wall_26" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 24.9125, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_26"]
+mesh = ExtResource( 33 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_26"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 56 )
+
+[node name="Window_21" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 27.15, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_21"]
+mesh = ExtResource( 30 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_21"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 49 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_21"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 50 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_21"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 51 )
+
+[node name="Wall_27" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 31.4625, 0, -8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_27"]
+mesh = ExtResource( 49 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_27"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 80 )
+
+[node name="Wall_28" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.175, 0, 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_28"]
+mesh = ExtResource( 50 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_28"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 81 )
+
+[node name="Window_22" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 4.35, 0, 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_22"]
+mesh = ExtResource( 42 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_22"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 67 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_22"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 68 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_22"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 69 )
+
+[node name="Wall_29" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 6.775, 0, 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_29"]
+mesh = ExtResource( 41 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_29"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 66 )
+
+[node name="Window_23" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 9.3, 0, 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_23"]
+mesh = ExtResource( 44 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_23"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 71 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_23"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 72 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_23"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 73 )
+
+[node name="Wall_30" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 11.5875, 0, 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_30"]
+mesh = ExtResource( 10 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_30"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 11 )
+
+[node name="Window_24" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 14.25, 0, 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_24"]
+mesh = ExtResource( 30 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_24"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 49 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_24"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 50 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_24"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 51 )
+
+[node name="Wall_31" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 16.9625, 0, 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_31"]
+mesh = ExtResource( 47 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_31"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 78 )
+
+[node name="Window_25" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 19.2, 0, 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_25"]
+mesh = ExtResource( 42 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_25"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 67 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_25"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 68 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_25"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 69 )
+
+[node name="Wall_32" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 21.1375, 0, 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_32"]
+mesh = ExtResource( 48 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_32"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 79 )
+
+[node name="Window_26" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 22.9, 0, 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_26"]
+mesh = ExtResource( 51 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_26"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 82 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_26"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 83 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_26"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 84 )
+
+[node name="Wall_33" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 29.0125, 0, 8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_33"]
+mesh = ExtResource( 52 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_33"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 85 )
+
+[node name="Wall_34" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 34, 0, -6.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_34"]
+mesh = ExtResource( 53 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_34"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 86 )
+
+[node name="Window_27" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 34, 0, -4.2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_27"]
+mesh = ExtResource( 54 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_27"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 87 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_27"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 88 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_27"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 89 )
+
+[node name="Wall_35" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 34, 0, 0.025 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_35"]
+mesh = ExtResource( 55 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_35"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 90 )
+
+[node name="Window_28" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 34, 0, 4.65 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Window_28"]
+mesh = ExtResource( 56 )
+material/0 = ExtResource( 99 )
+material/1 = ExtResource( 96 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Window_28"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 91 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Window_28"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.2, 0 )
+shape = SubResource( 92 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Window_28"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.93, 0 )
+shape = SubResource( 93 )
+
+[node name="Wall_36" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 34, 0, 7.225 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_36"]
+mesh = ExtResource( 57 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_36"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 94 )
+
+[node name="Wall_37" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 1.25, 0, -4.85 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_37"]
+mesh = ExtResource( 58 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_37"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 95 )
+
+[node name="Wall_38" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 1.25, 0, 4.85 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_38"]
+mesh = ExtResource( 58 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_38"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 95 )
+
+[node name="Wall_39" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.625, 0, -1.7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_39"]
+mesh = ExtResource( 21 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_39"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 32 )
+
+[node name="Wall_40" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.625, 0, 1.7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_40"]
+mesh = ExtResource( 21 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_40"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 32 )
+
+[node name="Wall_41" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -36.2625, 0, -2.2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_41"]
+mesh = ExtResource( 59 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_41"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 96 )
+
+[node name="Door_1" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34.75, 0, -2.2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_1"]
+transform = Transform( 1.11539, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 97 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.68, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Leaf" parent="Walls/Door_1" instance=ExtResource( 97 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.63, 0, 0 )
+width = 1.26
+steel = true
+room_number = "01"
+room_name = "ВЗВОДНЫЕ"
+
+[node name="Wall_42" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -30.3, 0, -2.2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_42"]
+transform = Transform( 1.16406, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 71 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_42"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 207 )
+
+[node name="Door_3" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -25.75, 0, -2.2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_3"]
+transform = Transform( 1.26923, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 101 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.78, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.78, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Leaf" parent="Walls/Door_3" instance=ExtResource( 97 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.73, 0, 0 )
+width = 1.46
+room_number = "03"
+room_name = "УМЫВАЛЬНИК"
+
+[node name="Wall_201" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -20.775, 0, -2.2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_201"]
+transform = Transform( 1.29688, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 71 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_201"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 201 )
+
+[node name="Wall_202" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -9.2375, 0, -2.2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_202"]
+transform = Transform( 1.66797, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 71 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_202"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 202 )
+
+[node name="Wall_203" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -22.35, 0, -6.225 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_203"]
+transform = Transform( 0.742188, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 71 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_203"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 203 )
+
+[node name="Wall_204" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -22.35, 0, -2.375 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_204"]
+transform = Transform( 0.0546875, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 71 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_204"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 204 )
+
+[node name="Door_4" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -22.35, 0, -3.2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_4"]
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 99 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.605, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.605, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Door_6" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -15.6, 0, -2.2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_6"]
+transform = Transform( 1.57692, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 104 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.98, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.98, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Leaf" parent="Walls/Door_6" instance=ExtResource( 97 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.93, 0, 0 )
+width = 1.86
+steel = true
+locked = true
+
+[node name="Peephole" parent="Walls/Door_6" instance=ExtResource( 107 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0.046 )
+
+[node name="Door_9" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1, 0, -2.2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_9"]
+transform = Transform( 1.23077, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 107 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.755, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.755, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Leaf" parent="Walls/Door_9" instance=ExtResource( 97 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.705, 0, 0 )
+width = 1.41
+room_number = "04"
+room_name = "БЫТОВАЯ"
+
+[node name="Wall_50" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.15, 0, -2.2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_50"]
+mesh = ExtResource( 25 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_50"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 40 )
+
+[node name="Wall_52" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -28.85, 0, -5.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_52"]
+mesh = ExtResource( 71 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_52"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 108 )
+
+[node name="Wall_54" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -17.15, 0, -5.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_54"]
+mesh = ExtResource( 71 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_54"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 108 )
+
+[node name="Wall_58" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -6.15, 0, -6.675 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_58"]
+mesh = ExtResource( 72 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_58"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 109 )
+
+[node name="Door_10" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -6.15, 0, -4.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_10"]
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_10"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 99 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_10"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.605, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_10"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.605, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Leaf" parent="Walls/Door_10" instance=ExtResource( 97 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.555, 0, 0 )
+width = 1.11
+steel = true
+room_number = "05"
+room_name = "СУШИЛКА"
+
+[node name="Wall_59" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -6.15, 0, -2.825 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_59"]
+mesh = ExtResource( 21 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_59"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 32 )
+
+[node name="Wall_60" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -36.325, 0, 2.5 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_60"]
+mesh = ExtResource( 73 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_60"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 110 )
+
+[node name="Door_11" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34.85, 0, 2.5 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_11"]
+transform = Transform( 1.15385, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_11"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 111 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_11"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.705, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_11"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.705, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Leaf" parent="Walls/Door_11" instance=ExtResource( 97 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.655, 0, 0 )
+width = 1.31
+steel = true
+room_number = "06"
+room_name = "КАПТЁРКА"
+
+[node name="Wall_61" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -33.375, 0, 2.5 )
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_61"]
+mesh = ExtResource( 73 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_61"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 205 )
+
+[node name="ArmoryFront" parent="Walls" instance=ExtResource( 98 )]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -27.825, 0, 2.5 )
+
+[node name="Wall_62" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -22.575, 0, 2.5 )
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_62"]
+transform = Transform( 0.586207, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 73 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_62"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 206 )
+
+[node name="Door_13" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -21.3, 0, 2.5 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_13"]
+transform = Transform( 1.30769, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_13"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 113 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_13"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.805, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_13"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.805, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Leaf" parent="Walls/Door_13" instance=ExtResource( 97 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.755, 0, 0 )
+width = 1.51
+room_number = "08"
+room_name = "КИиД"
+
+[node name="Wall_63" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -11.525, 0, 2.5 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_63"]
+mesh = ExtResource( 77 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_63"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 114 )
+
+[node name="Door_14" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.75, 0, 2.5 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_14"]
+transform = Transform( 1.30769, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_14"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 113 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_14"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.805, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_14"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.805, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Leaf" parent="Walls/Door_14" instance=ExtResource( 97 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.755, 0, 0 )
+width = 1.51
+room_number = "09"
+room_name = "КАНЦЕЛЯРИЯ"
+
+[node name="Wall_64" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, 2.5 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_64"]
+mesh = ExtResource( 78 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_64"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 115 )
+
+[node name="Wall_65" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -32.65, 0, 5.65 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_65"]
+mesh = ExtResource( 58 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_65"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 95 )
+
+[node name="Wall_66" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -23, 0, 5.65 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_66"]
+mesh = ExtResource( 58 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_66"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 95 )
+
+[node name="Wall_67" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, -6.15, 0, 5.65 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_67"]
+mesh = ExtResource( 58 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_67"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 95 )
+
+[node name="Wall_68" type="StaticBody" parent="Walls"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 29.5, 0, -1.85 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_68"]
+mesh = ExtResource( 79 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_68"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 116 )
+
+[node name="Wall_70" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 25, 0, -6.075 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_70"]
+mesh = ExtResource( 72 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_70"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 109 )
+
+[node name="Door_15" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 25, 0, -3.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_15"]
+transform = Transform( 1.23077, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_15"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 107 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_15"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.755, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_15"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.755, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Leaf" parent="Walls/Door_15" instance=ExtResource( 97 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.705, 0, 0 )
+width = 1.41
+room_number = "10"
+room_name = "ХРАНЕНИЕ СИБ"
+
+[node name="Wall_71" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 25, 0, -1.825 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_71"]
+mesh = ExtResource( 73 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_71"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 110 )
+
+[node name="Door_16" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 25, 0, -0.05 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_16"]
+transform = Transform( 1.61539, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 117 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.005, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.005, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Leaf" parent="Walls/Door_16" instance=ExtResource( 97 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.955, 0, 0 )
+width = 1.91
+steel = true
+locked = true
+
+[node name="Peephole" parent="Walls/Door_16" instance=ExtResource( 107 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.65, 0.046 )
+emergency = true
+
+[node name="Wall_72" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 25, 0, 1.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_72"]
+mesh = ExtResource( 81 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_72"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 118 )
+
+[node name="Door_17" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 25, 0, 3 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Door_17"]
+transform = Transform( 1.23077, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+mesh = ExtResource( 65 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Door_17"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.925, 0 )
+shape = SubResource( 107 )
+
+[node name="Collision1" type="CollisionShape" parent="Walls/Door_17"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.755, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Collision2" type="CollisionShape" parent="Walls/Door_17"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.755, 1.2, 0 )
+shape = SubResource( 98 )
+
+[node name="Leaf" parent="Walls/Door_17" instance=ExtResource( 97 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.705, 0, 0 )
+width = 1.41
+room_number = "11"
+room_name = "ПРАВЫЙ КЛАСС"
+
+[node name="Wall_73" type="StaticBody" parent="Walls"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 25, 0, 5.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Walls/Wall_73"]
+mesh = ExtResource( 82 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Walls/Wall_73"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 119 )
+
+[node name="Beds" type="Spatial" parent="."]
+
+[node name="Bed_1" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 4.85, 0, -6.7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_1"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_2" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 6.01553, 0, -6.7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_2"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_3" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 8.35, 0, -6.7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_3"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_4" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 9.35466, 0, -6.7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_4"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_5" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 11.85, 0, -6.7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_5"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_5"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_6" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 12.9224, 0, -6.7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_6"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_7" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 15.35, 0, -6.7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_7"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_7"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_8" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 4.85, 0, -4.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_8"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_8"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_9" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 6.01553, 0, -4.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_9"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_10" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 8.35, 0, -4.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_10"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_10"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_11" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 9.35466, 0, -4.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_11"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_11"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_12" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 11.85, 0, -4.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_12"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_12"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_13" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 12.9224, 0, -4.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_13"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_13"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_14" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 15.35, 0, -4.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_14"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_14"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_15" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5041, 0, -4.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_15"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_15"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_16" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.44514, 0, 4.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_16"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_17" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 6.45, 0, 4.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_17"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_17"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_18" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 9.2404, 0, 4.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_18"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_18"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_19" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 10.25, 0, 4.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_19"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_19"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_20" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 13.0587, 0, 4.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_20"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_20"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_21" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 14.05, 0, 4.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_21"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_21"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_22" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 16.5572, 0, 4.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_22"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_22"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_23" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 17.55, 0, 4.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_23"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_23"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_24" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 20.0419, 0, 4.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_24"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_24"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_25" type="StaticBody" parent="Beds"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 21.05, 0, 4.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_25"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_25"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_26" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 5.44514, 0, 6.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_26"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_26"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_27" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 6.45, 0, 6.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_27"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_27"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_28" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 9.2404, 0, 6.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_28"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_28"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_29" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 10.25, 0, 6.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_29"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_29"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_30" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 13.0587, 0, 6.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_30"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_30"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_31" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 14.05, 0, 6.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_31"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_31"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_32" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5572, 0, 6.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_32"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_32"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_33" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 0, 6.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_33"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_33"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_34" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20.0419, 0, 6.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_34"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_34"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Bed_35" type="StaticBody" parent="Beds"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 21.05, 0, 6.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Beds/Bed_35"]
+mesh = ExtResource( 84 )
+material/0 = ExtResource( 102 )
+
+[node name="Collision0" type="CollisionShape" parent="Beds/Bed_35"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+shape = SubResource( 121 )
+
+[node name="Nightstands" type="Spatial" parent="."]
+
+[node name="Nightstand_1" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( 1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, 4.85, 0, -5.425 )
+stocked = true
+
+[node name="Nightstand_2" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 6.01553, 0, -5.425 )
+
+[node name="Nightstand_3" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( 1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, 8.35, 0, -5.425 )
+
+[node name="Nightstand_4" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 9.35466, 0, -5.425 )
+stocked = true
+
+[node name="Nightstand_5" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( 1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, 11.85, 0, -5.425 )
+
+[node name="Nightstand_6" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( 1.19209e-07, 0, -1, 0, 1, 0, 1, 0, 1.19209e-07, 5.44514, 0, 5.625 )
+
+[node name="Nightstand_7" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 6.45, 0, 5.625 )
+stocked = true
+
+[node name="Nightstand_8" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( 1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, 9.2404, 0, 5.625 )
+
+[node name="Nightstand_9" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 10.25, 0, 5.625 )
+
+[node name="Nightstand_10" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( 1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, 13.0587, 0, 5.625 )
+stocked = true
+
+[node name="Nightstand_11" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 14.05, 0, 5.625 )
+
+[node name="Nightstand_12" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( 1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, 16.5572, 0, 5.625 )
+
+[node name="Nightstand_13" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 17.55, 0, 5.625 )
+
+[node name="Nightstand_14" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( 1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, 20.0419, 0, 5.625 )
+stocked = true
+
+[node name="Nightstand_15" parent="Nightstands" instance=ExtResource( 85 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 21.05, 0, 5.625 )
+
+[node name="Columns" type="Spatial" parent="."]
+
+[node name="Column_1" type="StaticBody" parent="Columns"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 6.15, 0, -2.5 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Columns/Column_1"]
+mesh = ExtResource( 86 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Columns/Column_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 123 )
+
+[node name="Column_2" type="StaticBody" parent="Columns"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 11.45, 0, -2.5 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Columns/Column_2"]
+mesh = ExtResource( 86 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Columns/Column_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 123 )
+
+[node name="Column_3" type="StaticBody" parent="Columns"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 17.05, 0, -2.5 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Columns/Column_3"]
+mesh = ExtResource( 86 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Columns/Column_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 123 )
+
+[node name="Column_4" type="StaticBody" parent="Columns"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 6.15, 0, 2.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Columns/Column_4"]
+mesh = ExtResource( 86 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Columns/Column_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 123 )
+
+[node name="Column_5" type="StaticBody" parent="Columns"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 11.45, 0, 2.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Columns/Column_5"]
+mesh = ExtResource( 86 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Columns/Column_5"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 123 )
+
+[node name="Column_6" type="StaticBody" parent="Columns"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 17.05, 0, 2.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Columns/Column_6"]
+mesh = ExtResource( 86 )
+material/0 = ExtResource( 99 )
+
+[node name="Collision0" type="CollisionShape" parent="Columns/Column_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0 )
+shape = SubResource( 123 )
+
+[node name="Furnishings" type="Spatial" parent="."]
+
+[node name="CoatCabinet_1" parent="Furnishings" instance=ExtResource( 105 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 1.7, 0, -6.36 )
+
+[node name="CoatCabinet_2" parent="Furnishings" instance=ExtResource( 105 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 1.7, 0, -3.26 )
+
+[node name="CoatCabinet_3" parent="Furnishings" instance=ExtResource( 105 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 1.7, 0, 3.26 )
+
+[node name="CoatCabinet_4" parent="Furnishings" instance=ExtResource( 105 )]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 1.7, 0, 6.36 )
+
+[node name="Locker_11" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 24.55, 0, 4.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_11"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_11"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_12" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 24.55, 0, 5.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_12"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_12"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_13" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 24.55, 0, 6.6 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_13"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_13"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Bars_1" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 19.15, 0, -7.75 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Bars_1"]
+mesh = ExtResource( 88 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Bars_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.35, 0 )
+shape = SubResource( 125 )
+
+[node name="Bars_2" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20.6, 0, -7.75 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Bars_2"]
+mesh = ExtResource( 88 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Bars_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.35, 0 )
+shape = SubResource( 125 )
+
+[node name="Bars_3" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 22.05, 0, -7.75 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Bars_3"]
+mesh = ExtResource( 88 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Bars_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.35, 0 )
+shape = SubResource( 125 )
+
+[node name="Bench_1" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20.35, 0, -4.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Bench_1"]
+mesh = ExtResource( 89 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Bench_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.26, 0 )
+shape = SubResource( 126 )
+
+[node name="Bench_2" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 22.55, 0, -4.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Bench_2"]
+mesh = ExtResource( 89 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Bench_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.26, 0 )
+shape = SubResource( 126 )
+
+[node name="Basin_1" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -28.4112, 0, -3.1864 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Basin_1"]
+mesh = ExtResource( 90 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Basin_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0 )
+shape = SubResource( 127 )
+
+[node name="Basin_2" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -28.4112, 0, -4.2864 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Basin_2"]
+mesh = ExtResource( 90 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Basin_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0 )
+shape = SubResource( 127 )
+
+[node name="Basin_3" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -28.4112, 0, -5.3864 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Basin_3"]
+mesh = ExtResource( 90 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Basin_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0 )
+shape = SubResource( 127 )
+
+[node name="Basin_4" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -28.4112, 0, -6.4864 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Basin_4"]
+mesh = ExtResource( 90 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Basin_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0 )
+shape = SubResource( 127 )
+
+[node name="Basin_5" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -28.4112, 0, -7.5864 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Basin_5"]
+mesh = ExtResource( 90 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Basin_5"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0 )
+shape = SubResource( 127 )
+
+[node name="Basin_6" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, -22.7486, 0, -7.5864 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Basin_6"]
+mesh = ExtResource( 90 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Basin_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0 )
+shape = SubResource( 127 )
+
+[node name="Basin_7" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1.19209e-07, 0, -1, 0, 1, 0, 1, 0, 1.19209e-07, -22.749, 0, -6.486 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Basin_7"]
+mesh = ExtResource( 90 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Basin_7"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0 )
+shape = SubResource( 127 )
+
+[node name="Basin_8" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, -22.749, 0, -5.386 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Basin_8"]
+mesh = ExtResource( 90 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Basin_8"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0 )
+shape = SubResource( 127 )
+
+[node name="Basin_9" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, -22.749, 0, -4.286 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Basin_9"]
+mesh = ExtResource( 90 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Basin_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0 )
+shape = SubResource( 127 )
+
+[node name="Stall_1" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -21.4, 0, -7.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Stall_1"]
+mesh = ExtResource( 91 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Stall_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 0.95, 0 )
+shape = SubResource( 128 )
+
+[node name="Collision1" type="CollisionShape" parent="Furnishings/Stall_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 129 )
+
+[node name="Stall_2" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -21.4, 0, -5.7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Stall_2"]
+mesh = ExtResource( 91 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Stall_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 0.95, 0 )
+shape = SubResource( 128 )
+
+[node name="Collision1" type="CollisionShape" parent="Furnishings/Stall_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 129 )
+
+[node name="Stall_3" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -21.4, 0, -4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Stall_3"]
+mesh = ExtResource( 91 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Stall_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 0.95, 0 )
+shape = SubResource( 128 )
+
+[node name="Collision1" type="CollisionShape" parent="Furnishings/Stall_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 129 )
+
+[node name="Desk_1" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -29.5, 0, -1.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_1"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Desk_2" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -27.95, 0, -1.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_2"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Desk_3" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -19.9, 0, 5.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_3"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Desk_4" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -19.9, 0, 6.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_4"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_1" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -19.9, 0, 4.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_1"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_1"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Chair_2" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -19.9, 0, 7.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_2"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_2"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_5" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -18.35, 0, 5.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_5"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_5"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Desk_6" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -18.35, 0, 6.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_6"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_3" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -18.35, 0, 4.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_3"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_3"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Chair_4" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -18.35, 0, 7.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_4"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_4"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_7" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -16.8, 0, 5.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_7"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_7"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Desk_8" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -16.8, 0, 6.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_8"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_8"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_5" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -16.8, 0, 4.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_5"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_5"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Chair_6" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -16.8, 0, 7.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_6"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_6"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_9" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -15.25, 0, 5.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_9"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Desk_10" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -15.25, 0, 6.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_10"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_10"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_7" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -15.25, 0, 4.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_7"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_7"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Chair_8" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -15.25, 0, 7.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_8"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_8"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_11" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -13.7, 0, 5.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_11"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_11"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Desk_12" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -13.7, 0, 6.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_12"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_12"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_9" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -13.7, 0, 4.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_9"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_9"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Chair_10" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -13.7, 0, 7.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_10"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_10"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_13" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -12.15, 0, 5.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_13"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_13"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Desk_14" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -12.15, 0, 6.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_14"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_14"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_11" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -12.15, 0, 4.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_11"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_11"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Chair_12" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -12.15, 0, 7.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_12"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_12"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_15" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -10.6, 0, 5.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_15"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_15"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Desk_16" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -10.6, 0, 6.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_16"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_13" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -10.6, 0, 4.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_13"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_13"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Chair_14" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -10.6, 0, 7.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_14"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_14"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_17" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -9.05, 0, 5.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_17"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_17"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Desk_18" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -9.05, 0, 6.15 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_18"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_18"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_15" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -9.05, 0, 4.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_15"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_15"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Chair_16" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -9.05, 0, 7.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_16"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_19" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34.9, 0, -6.45 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_19"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_19"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_17" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34.9, 0, -7.25 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_17"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_17"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_20" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 0, 6.55 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_20"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_20"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_18" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 0, 5.75 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_18"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_18"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_21" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.35, 0, -7.05 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_21"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_21"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_19" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.35, 0, -7.85 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_19"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_19"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_22" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, -3.85 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_22"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_22"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_20" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 28, 0, -4.65 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_20"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_20"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Locker_14" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -36.4, 0, -7.9 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_14"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_14"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_16" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -34.7, 0, 8.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_16"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_16"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_17" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -31.2, 0, 8.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_17"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_17"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_18" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -29.55, 0, 8.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_18"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_18"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_19" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -28.2, 0, 8.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_19"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_19"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_20" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -26.85, 0, 8.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_20"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_20"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_21" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -25.5, 0, 8.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_21"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_21"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_22" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -9.45, 0, -5.8 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_22"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_22"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_23" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -9.45, 0, -4.7 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_23"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_23"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_24" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -5.5, 0, 8.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_24"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_24"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_25" type="StaticBody" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.4, 0, 8.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_25"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_25"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_26" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 30.35, 0, -7.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_26"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_26"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_27" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 31.35, 0, -7.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_27"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_27"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_28" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 32.35, 0, -7.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_28"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_28"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Locker_29" type="StaticBody" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 33.35, 0, -7.4 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Locker_29"]
+mesh = ExtResource( 87 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Locker_29"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0 )
+shape = SubResource( 124 )
+
+[node name="Desk_23" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 28.1, 0, 3.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_23"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_23"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_21" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 28.9, 0, 3.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_21"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_21"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_24" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 28.1, 0, 5.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_24"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_24"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_22" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 28.9, 0, 5.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_22"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_22"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_25" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 28.1, 0, 6.85 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_25"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_25"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_23" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 28.9, 0, 6.85 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_23"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_23"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_26" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 30.35, 0, 3.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_26"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_26"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_24" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 31.15, 0, 3.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_24"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_24"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_27" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 30.35, 0, 5.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_27"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_27"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_25" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 31.15, 0, 5.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_25"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_25"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_28" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 30.35, 0, 6.85 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_28"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_28"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_26" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 31.15, 0, 6.85 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_26"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_26"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_29" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 32.6, 0, 3.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_29"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_29"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_27" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 33.4, 0, 3.35 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_27"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_27"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_30" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 32.6, 0, 5.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_30"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_30"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_28" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 33.4, 0, 5.1 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_28"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_28"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Desk_31" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 32.6, 0, 6.85 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Desk_31"]
+mesh = ExtResource( 92 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Desk_31"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0 )
+shape = SubResource( 130 )
+
+[node name="Chair_29" type="StaticBody" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 33.4, 0, 6.85 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Model" type="MeshInstance" parent="Furnishings/Chair_29"]
+mesh = ExtResource( 93 )
+material/0 = ExtResource( 101 )
+
+[node name="Collision0" type="CollisionShape" parent="Furnishings/Chair_29"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0 )
+shape = SubResource( 131 )
+
+[node name="Board_1" type="MeshInstance" parent="Furnishings"]
+transform = Transform( -4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 25.15, 0, 5.8 )
+mesh = ExtResource( 94 )
+material/0 = ExtResource( 101 )
+
+[node name="Board_2" type="MeshInstance" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -13.85, 0, 2.65 )
+mesh = ExtResource( 94 )
+material/0 = ExtResource( 101 )
+
+[node name="DutyPost" parent="Furnishings" instance=ExtResource( 103 )]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -15.6, 0, 2.4 )
+
+[node name="Board_4" type="MeshInstance" parent="Furnishings"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -28.75, 0, -2.05 )
+mesh = ExtResource( 94 )
+material/0 = ExtResource( 101 )
+
+[node name="Board_5" type="MeshInstance" parent="Furnishings"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -4.45, 0, 2.35 )
+mesh = ExtResource( 94 )
+material/0 = ExtResource( 101 )
+
+[node name="HallClocks" parent="." instance=ExtResource( 106 )]
+
+[node name="Lighting" type="Spatial" parent="."]
+
+[node name="Light_90_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34.65, 2.99, 0 )
+light_color = Color( 1, 0.944, 0.825, 1 )
+light_energy = 1.7
+shadow_enabled = true
+shadow_bias = 0.08
+shadow_reverse_cull_face = true
+omni_range = 4.65
+omni_attenuation = 1.36
+
+[node name="Light_170_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -30.65, 2.99, 0 )
+light_color = Color( 1, 0.944, 0.825, 1 )
+light_energy = 1.7
+shadow_enabled = true
+shadow_bias = 0.08
+shadow_reverse_cull_face = true
+omni_range = 4.65
+omni_attenuation = 1.36
+
+[node name="Light_250_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -26.65, 2.99, 0 )
+light_color = Color( 1, 0.944, 0.825, 1 )
+light_energy = 1.7
+shadow_enabled = true
+shadow_bias = 0.08
+shadow_reverse_cull_face = true
+omni_range = 4.65
+omni_attenuation = 1.36
+
+[node name="Light_330_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -22.65, 2.99, 0 )
+light_color = Color( 1, 0.944, 0.825, 1 )
+light_energy = 1.7
+shadow_enabled = true
+shadow_bias = 0.08
+shadow_reverse_cull_face = true
+omni_range = 4.65
+omni_attenuation = 1.36
+
+[node name="Light_410_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -18.65, 2.99, 0 )
+light_color = Color( 1, 0.944, 0.825, 1 )
+light_energy = 1.7
+shadow_enabled = true
+shadow_bias = 0.08
+shadow_reverse_cull_face = true
+omni_range = 4.65
+omni_attenuation = 1.36
+
+[node name="Light_490_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -14.65, 2.99, 0 )
+light_color = Color( 1, 0.944, 0.825, 1 )
+light_energy = 1.7
+shadow_enabled = true
+shadow_bias = 0.08
+shadow_reverse_cull_face = true
+omni_range = 4.65
+omni_attenuation = 1.36
+
+[node name="Light_570_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -10.65, 2.99, 0 )
+light_color = Color( 1, 0.944, 0.825, 1 )
+light_energy = 1.7
+shadow_enabled = true
+shadow_bias = 0.08
+shadow_reverse_cull_face = true
+omni_range = 4.65
+omni_attenuation = 1.36
+
+[node name="Light_650_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -6.65, 2.99, 0 )
+light_color = Color( 1, 0.944, 0.825, 1 )
+light_energy = 1.7
+shadow_enabled = true
+shadow_bias = 0.08
+shadow_reverse_cull_face = true
+omni_range = 4.65
+omni_attenuation = 1.36
+
+[node name="Light_730_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.65, 2.99, 0 )
+light_color = Color( 1, 0.944, 0.825, 1 )
+light_energy = 1.7
+shadow_enabled = true
+shadow_bias = 0.08
+shadow_reverse_cull_face = true
+omni_range = 4.65
+omni_attenuation = 1.36
+
+[node name="Lamp_1" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34.65, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_2" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -30.65, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_3" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -25.3167, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_4" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -20.65, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_5" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -15.3167, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_7" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -7.98333, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_8" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.31667, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_9" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.68333, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_10" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 7.35, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_11" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 11.35, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_12" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 15.35, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_13" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20.0167, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_14" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 23.35, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_15" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 27.35, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_16" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 31.35, 3.45, -5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_17" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34.65, 3.45, 0 )
+mesh = ExtResource( 95 )
+
+[node name="Lamp_18" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -30.65, 3.45, 0 )
+mesh = ExtResource( 95 )
+
+[node name="Lamp_19" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -26.65, 3.45, 0 )
+mesh = ExtResource( 95 )
+
+[node name="Lamp_20" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -22.65, 3.45, 0 )
+mesh = ExtResource( 95 )
+
+[node name="Lamp_21" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -18.65, 3.45, 0 )
+mesh = ExtResource( 95 )
+
+[node name="Lamp_22" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -14.65, 3.45, 0 )
+mesh = ExtResource( 95 )
+
+[node name="Lamp_23" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -10.65, 3.45, 0 )
+mesh = ExtResource( 95 )
+
+[node name="Lamp_24" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -6.65, 3.45, 0 )
+mesh = ExtResource( 95 )
+
+[node name="Lamp_25" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.65, 3.45, 0 )
+mesh = ExtResource( 95 )
+
+[node name="Lamp_26" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.683333, 3.45, 0 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_27" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 4.68333, 3.45, 0 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_28" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 8.68333, 3.45, 0 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_29" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 12.6833, 3.45, 0 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_30" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 16.6833, 3.45, 0 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_31" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20.6833, 3.45, 0 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_32" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 24.0167, 3.45, 0 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_35" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34.65, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_36" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -30.65, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_37" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -25.3167, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_38" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -20.65, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_39" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -15.3167, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_40" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -11.9833, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_41" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -7.98333, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_42" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.31667, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_43" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.68333, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_44" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 7.35, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_45" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 11.35, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_46" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 15.35, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_47" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20.0167, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_48" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 23.35, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_49" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 27.35, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Lamp_50" type="MeshInstance" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 31.35, 3.45, 5.33333 )
+mesh = ExtResource( 95 )
+material/1 = SubResource( 200 )
+
+[node name="Light_85_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34.9, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_170_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -30.65, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_267_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -25.8, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_368_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -20.75, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_470_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -15.65, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_623_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_719_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_857_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_985_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 10.1, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_1112_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 16.45, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_1228_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 22.25, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_1367_116" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 29.2, 2.95, -5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_925_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 7.1, 2.95, -0.05 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_1060_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 13.85, 2.95, -0.05 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_1195_227" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20.6, 2.95, -0.05 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_85_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -34.9, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_170_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -30.65, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_267_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -25.8, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_368_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -20.75, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_470_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -15.65, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_545_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -11.9, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_623_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_719_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_857_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_985_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 10.1, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_1112_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 16.45, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_1228_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 22.25, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65
+
+[node name="Light_1367_340" type="OmniLight" parent="Lighting"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 29.2, 2.95, 5.6 )
+visible = false
+light_color = Color( 1, 0.946, 0.822, 1 )
+light_energy = 0.73
+omni_range = 5.3
+omni_attenuation = 1.65

@@ -1,0 +1,112 @@
+[gd_scene load_steps=7 format=2]
+
+[ext_resource path="res://map/CoatWood.shader" type="Shader" id=1]
+[ext_resource path="res://map/timber.png" type="Texture" id=2]
+
+[sub_resource type="BoxShape" id=3]
+extents = Vector3( 1.55, 1.5, 0.365 )
+
+[sub_resource type="ShaderMaterial" id=1]
+shader = ExtResource( 1 )
+shader_param/timber = ExtResource( 2 )
+
+[sub_resource type="CubeMesh" id=2]
+material = SubResource( 1 )
+size = Vector3( 1, 1, 1 )
+
+[sub_resource type="SpatialMaterial" id=4]
+albedo_color = Color( 0.84, 0.83, 0.81, 1 )
+metallic = 0.54
+roughness = 0.3
+
+[node name="CoatCabinet" type="StaticBody"]
+
+[node name="Collision" type="CollisionShape" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0 )
+shape = SubResource( 3 )
+
+[node name="Back" type="MeshInstance" parent="."]
+transform = Transform( 3.094, 0, 0, 0, 3, 0, 0, 0, 0.03, 0, 1.5, -0.35 )
+mesh = SubResource( 2 )
+
+[node name="LeftSide" type="MeshInstance" parent="."]
+transform = Transform( 0.036, 0, 0, 0, 3, 0, 0, 0, 0.73, -1.529, 1.5, 0 )
+mesh = SubResource( 2 )
+
+[node name="LeftDoor" type="MeshInstance" parent="."]
+transform = Transform( 1.498, 0, 0, 0, 0.883, 0, 0, 0, 0.038, -0.756, 2.54, 0.35 )
+mesh = SubResource( 2 )
+
+[node name="LeftLower" type="MeshInstance" parent="."]
+transform = Transform( 1.498, 0, 0, 0, 0.646, 0, 0, 0, 0.038, -0.756, 0.49, 0.35 )
+mesh = SubResource( 2 )
+
+[node name="LeftHandle" type="MeshInstance" parent="."]
+transform = Transform( 0.021, 0, 0, 0, 0.129, 0, 0, 0, 0.027, -0.09, 2.307, 0.415 )
+material_override = SubResource( 4 )
+mesh = SubResource( 2 )
+
+[node name="LeftBottomGrip" type="MeshInstance" parent="."]
+transform = Transform( 0.021, 0, 0, 0, 0.02, 0, 0, 0, 0.055, -0.09, 2.242, 0.391 )
+material_override = SubResource( 4 )
+mesh = SubResource( 2 )
+
+[node name="LeftTopGrip" type="MeshInstance" parent="."]
+transform = Transform( 0.021, 0, 0, 0, 0.02, 0, 0, 0, 0.055, -0.09, 2.372, 0.391 )
+material_override = SubResource( 4 )
+mesh = SubResource( 2 )
+
+[node name="RightSide" type="MeshInstance" parent="."]
+transform = Transform( 0.036, 0, 0, 0, 3, 0, 0, 0, 0.73, 1.529, 1.5, 0 )
+mesh = SubResource( 2 )
+
+[node name="RightDoor" type="MeshInstance" parent="."]
+transform = Transform( 1.498, 0, 0, 0, 0.883, 0, 0, 0, 0.038, 0.756, 2.54, 0.35 )
+mesh = SubResource( 2 )
+
+[node name="RightLower" type="MeshInstance" parent="."]
+transform = Transform( 1.498, 0, 0, 0, 0.646, 0, 0, 0, 0.038, 0.756, 0.49, 0.35 )
+mesh = SubResource( 2 )
+
+[node name="RightHandle" type="MeshInstance" parent="."]
+transform = Transform( 0.021, 0, 0, 0, 0.129, 0, 0, 0, 0.027, 0.09, 2.307, 0.415 )
+material_override = SubResource( 4 )
+mesh = SubResource( 2 )
+
+[node name="RightBottomGrip" type="MeshInstance" parent="."]
+transform = Transform( 0.021, 0, 0, 0, 0.02, 0, 0, 0, 0.055, 0.09, 2.242, 0.391 )
+material_override = SubResource( 4 )
+mesh = SubResource( 2 )
+
+[node name="RightTopGrip" type="MeshInstance" parent="."]
+transform = Transform( 0.021, 0, 0, 0, 0.02, 0, 0, 0, 0.055, 0.09, 2.372, 0.391 )
+material_override = SubResource( 4 )
+mesh = SubResource( 2 )
+
+[node name="Top" type="MeshInstance" parent="."]
+transform = Transform( 3.025, 0, 0, 0, 0.036, 0, 0, 0, 0.728, 0, 2.982, 0 )
+mesh = SubResource( 2 )
+
+[node name="Divider" type="MeshInstance" parent="."]
+transform = Transform( 3.025, 0, 0, 0, 0.036, 0, 0, 0, 0.728, 0, 2.075, 0 )
+mesh = SubResource( 2 )
+
+[node name="Shelf" type="MeshInstance" parent="."]
+transform = Transform( 3.025, 0, 0, 0, 0.036, 0, 0, 0, 0.728, 0, 1.856, 0 )
+mesh = SubResource( 2 )
+
+[node name="Ledge" type="MeshInstance" parent="."]
+transform = Transform( 3.025, 0, 0, 0, 0.036, 0, 0, 0, 0.728, 0, 1.64, 0 )
+mesh = SubResource( 2 )
+
+[node name="Bottom" type="MeshInstance" parent="."]
+transform = Transform( 3.025, 0, 0, 0, 0.036, 0, 0, 0, 0.728, 0, 0.018, 0 )
+mesh = SubResource( 2 )
+
+[node name="Split" type="MeshInstance" parent="."]
+transform = Transform( 0.032, 0, 0, 0, 0.408, 0, 0, 0, 0.72, 0, 1.857, 0 )
+mesh = SubResource( 2 )
+
+[node name="Trim" type="MeshInstance" parent="."]
+transform = Transform( 3.024, 0, 0, 0, 0.082, 0, 0, 0, 0.052, 0, 1.586, 0.339 )
+mesh = SubResource( 2 )

@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=2]
+
+[ext_resource path="res://map/Night.shader" type="Shader" id=1]
+
+[resource]
+shader = ExtResource( 1 )
+shader_param/moon_direction = Vector3( -0.25, 0.175, -1 )
+shader_param/moon_radius = 0.067

@@ -24,6 +24,10 @@ func _ready():
 	_resume()
 
 
+func _process(_delta):
+	$HUD.visible = not get_tree().paused and not player.peephole.active
+
+
 func _input(event):
 	if event.is_action_pressed("ui_cancel"):
 		get_tree().set_input_as_handled()

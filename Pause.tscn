@@ -21,6 +21,7 @@ corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
 
 [node name="Pause" type="CanvasLayer"]
+layer = 2
 pause_mode = 2
 script = ExtResource( 1 )
 
@@ -45,7 +46,7 @@ margin_bottom = 2.0
 margin_left = 24.0
 margin_top = 20.0
 custom_colors/font_color_shadow = Color( 0, 0, 0, 1 )
-text = "Esc   /   Пауза и настройки"
+text = "E   /   Взаимодействие       F   /   Фонарик       Esc   /   Пауза и настройки"
 
 [node name="Overlay" type="ColorRect" parent="."]
 visible = false

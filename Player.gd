@@ -23,22 +23,50 @@ var step_phase = 0.75
 var step_index = 0
 var bob_strength = 0.0
 var turn_motion = 0.0
+var look_motion = Vector2.ZERO
+var seat = null
+var standing_position = Vector3.ZERO
+var sitting = false
+var seat_progress = 0.0
+var start_yaw = 0.0
+var start_pitch = 0.0
+var drink_time = 0.0
+var energy_left = 0.0
 
 onready var camera = $Camera
 onready var rest_position = camera.translation
 onready var footsteps = $Footsteps
 onready var landing = $Landing
+onready var flashlight = $Flashlight
+onready var blur = $Effects/TurnBlur
+onready var peephole = $PeepholeView
 
 
 func _unhandled_input(event):
+	if peephole.active:
+		peephole.handle_input(event)
+		return
+	if event.is_action_pressed("flashlight"):
+		flashlight.toggle()
 	if event is InputEventMouseMotion and Input.get_mouse_mode() == Input.MOUSE_MODE_CAPTURED:
+		if seat and seat_progress < 1.0:
+			return
 		var motion = event.relative * deg2rad(0.1 * sensitivity)
 		rotate_y(-motion.x)
 		turn_motion += motion.x
-		camera.rotation.x = clamp(camera.rotation.x - motion.y, deg2rad(-89), deg2rad(89))
+		var pitch = camera.rotation.x
+		camera.rotation.x = clamp(pitch - motion.y, deg2rad(-89), deg2rad(89))
+		look_motion += Vector2(motion.x, pitch - camera.rotation.x)
 
 
 func _process(delta):
+	if peephole.active:
+		return
+	var sweep = (look_motion * (0.008 / max(delta, 0.001))).limit_length(0.065)
+	look_motion = Vector2.ZERO
+	blur.visible = sweep.length_squared() > 0.000002
+	if blur.visible:
+		blur.material.set_shader_param("sweep", sweep)
 	var target_roll = clamp(-turn_motion * 0.012 / max(delta, 0.001), -MAX_ROLL, MAX_ROLL)
 	turn_motion = 0.0
 	camera.rotation.z = lerp(camera.rotation.z, target_roll, 1.0 - exp(-10.0 * delta))
@@ -46,11 +74,51 @@ func _process(delta):
 	var sway = cos(step_phase * PI) * 0.025
 	var lift = -cos(step_phase * TAU) * 0.032
 	camera.translation = rest_position + Vector3(sway, lift, 0) * bob_strength
+	camera.translation.y -= 0.46 * smoothstep(0.0, 1.0, seat_progress)
+
+	flashlight.update_pose(delta, Vector3(sway, lift, 0) * bob_strength)
 
 
 func _physics_process(delta):
+	_update_energy(delta)
+	if peephole.active:
+		return
+	if seat:
+		if Input.is_action_just_pressed("interact") and sitting:
+			sitting = false
+		_update_seat(delta)
+		return
+	var eye = camera.global_transform
+	var hit = get_world().direct_space_state.intersect_ray(eye.origin, eye.origin - eye.basis.z * 2.6, [self], 3, true, true)
+	if hit and hit.collider.is_in_group("drawer"):
+		hit.collider = hit.collider.get_parent().get_parent()
+	peephole.aim(hit)
+	if hit and hit.collider.has_method("prompt"):
+		$Effects/Prompt.text = hit.collider.prompt()
+		$Effects/Prompt.visible = not $Effects/Prompt.text.empty()
+	elif peephole.hole:
+		$Effects/Prompt.text = "E   Посмотреть в глазок"
+	if drink_time > 0.0:
+		$Effects/Prompt.hide()
+	elif Input.is_action_just_pressed("interact"):
+		if peephole.hole:
+			peephole.enter()
+			return
+		if hit and hit.collider.is_in_group("duty_chair") and is_on_floor():
+			seat = hit.collider
+			standing_position = global_transform.origin
+			start_yaw = rotation.y
+			start_pitch = camera.rotation.x
+			sitting = true
+			velocity = Vector3.ZERO
+			bob_strength = 0.0
+			step_phase = 0.75
+			return
+		if hit and hit.collider.has_method("interact"):
+			hit.collider.interact(self)
 	var direction = Input.get_vector("move_left", "move_right", "move_forward", "move_back")
-	var speed = RUN_SPEED if Input.is_action_pressed("sprint") else WALK_SPEED
+	var run_speed = RUN_SPEED * (1.2 if energy_left > 0.0 else 1.0)
+	var speed = run_speed if Input.is_action_pressed("sprint") else WALK_SPEED
 	var movement = transform.basis * Vector3(direction.x, 0, direction.y) * speed
 	velocity.x = movement.x
 	velocity.z = movement.z
@@ -71,6 +139,40 @@ func _physics_process(delta):
 		return
 	var travel = translation - start
 	_update_steps(Vector2(travel.x, travel.z).length(), delta)
+
+
+func drink_energy():
+	drink_time = 1.8
+	$Effects/Prompt.hide()
+	$Drink.play()
+
+
+func _update_energy(delta):
+	energy_left = max(0.0, energy_left - delta)
+	if drink_time > 0.0:
+		drink_time = max(0.0, drink_time - delta)
+		var t = 1.8 - drink_time
+		var lift = smoothstep(0.0, 0.46, t) - smoothstep(1.38, 1.8, t)
+		var tilt = smoothstep(0.37, 0.84, t) - smoothstep(1.25, 1.59, t)
+		$Camera/Can.visible = drink_time > 0.0
+		$Camera/Can.translation = Vector3(-0.15 + 0.095 * lift, -0.37 + 0.27 * lift, -0.32 + 0.16 * tilt)
+		$Camera/Can.rotation_degrees = Vector3(103 * tilt, 0, -13)
+		if drink_time == 0.0:
+			energy_left = 30.0
+	$Effects/Energy.visible = energy_left > 0 and not peephole.active
+	if $Effects/Energy.visible:
+		$Effects/Energy.text = "Бег +20%%   ·   %d с" % int(ceil(energy_left))
+
+
+func _update_seat(delta):
+	seat_progress = move_toward(seat_progress, 1.0 if sitting else 0.0, delta / 0.42)
+	var blend = smoothstep(0.0, 1.0, seat_progress)
+	global_transform.origin = standing_position.linear_interpolate(seat.global_transform.origin, blend)
+	if sitting and seat_progress < 1.0:
+		rotation.y = lerp_angle(start_yaw, seat.global_transform.basis.get_euler().y, blend)
+		camera.rotation.x = lerp(start_pitch, deg2rad(-20), blend)
+	if not sitting and seat_progress == 0.0:
+		seat = null
 
 
 func _update_steps(distance, delta):

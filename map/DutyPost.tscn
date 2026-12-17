@@ -1,0 +1,129 @@
+[gd_scene load_steps=15 format=2]
+
+[ext_resource path="res://map/meshes/DutyCabinet.mesh" type="ArrayMesh" id=1]
+[ext_resource path="res://map/meshes/DutyTable.mesh" type="ArrayMesh" id=2]
+[ext_resource path="res://map/meshes/Telephone.mesh" type="ArrayMesh" id=3]
+[ext_resource path="res://map/meshes/Journals.mesh" type="ArrayMesh" id=4]
+[ext_resource path="res://map/meshes/Ledger.mesh" type="ArrayMesh" id=5]
+[ext_resource path="res://map/meshes/Files.mesh" type="ArrayMesh" id=6]
+[ext_resource path="res://map/meshes/Chair.mesh" type="ArrayMesh" id=7]
+[ext_resource path="res://map/SignFont.tres" type="DynamicFont" id=8]
+[ext_resource path="res://map/Furniture.tres" type="Material" id=9]
+[ext_resource path="res://map/CoatOfArms.png" type="Texture" id=10]
+
+[sub_resource type="BoxShape" id=1]
+extents = Vector3( 0.73, 0.63, 0.29 )
+
+[sub_resource type="BoxShape" id=4]
+extents = Vector3( 1.065, 1.205, 0.035 )
+
+[sub_resource type="BoxShape" id=2]
+extents = Vector3( 0.76, 0.4025, 0.44 )
+
+[sub_resource type="BoxShape" id=3]
+extents = Vector3( 0.235, 0.455, 0.23 )
+
+[node name="DutyPost" type="Spatial"]
+
+[node name="Cabinet" type="StaticBody" parent="."]
+
+[node name="Model" type="MeshInstance" parent="Cabinet"]
+mesh = ExtResource( 1 )
+
+[node name="Cupboard" type="CollisionShape" parent="Cabinet"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.07, 0.63, 0.29 )
+shape = SubResource( 1 )
+
+[node name="Backing" type="CollisionShape" parent="Cabinet"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.715, 1.205, 0.035 )
+shape = SubResource( 4 )
+
+[node name="Title" type="Label3D" parent="Cabinet"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.07, 2.319, 0.084 )
+pixel_size = 0.0019
+shaded = true
+modulate = Color( 0.68, 0.075, 0.024, 1 )
+text = "ДОКУМЕНТАЦИЯ ДЕЖУРНОГО ПО РОТЕ"
+font = ExtResource( 8 )
+
+[node name="CoatOfArms" type="Sprite3D" parent="Cabinet"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.065, 0.077 )
+pixel_size = 0.00192
+shaded = true
+texture = ExtResource( 10 )
+
+[node name="Motto" type="Label3D" parent="Cabinet"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.725, 0.084 )
+pixel_size = 0.0019
+shaded = true
+modulate = Color( 0.68, 0.075, 0.024, 1 )
+text = "СЛУЖУ РОССИИ"
+font = ExtResource( 8 )
+
+[node name="Files" type="MeshInstance" parent="Cabinet"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.47, 1.013, 0.32 )
+mesh = ExtResource( 6 )
+
+[node name="Records" type="MeshInstance" parent="Cabinet"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.14, 1.013, 0.32 )
+mesh = ExtResource( 6 )
+
+[node name="Archive" type="MeshInstance" parent="Cabinet"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.81, 1.013, 0.32 )
+mesh = ExtResource( 6 )
+
+[node name="Log" type="MeshInstance" parent="Cabinet"]
+transform = Transform( 0.990268, 0, -0.139173, 0, 1, 0, 0.139173, 0, 0.990268, -1.38, 1.264, 0.35 )
+mesh = ExtResource( 5 )
+
+[node name="Manuals" type="MeshInstance" parent="Cabinet"]
+transform = Transform( 0.99863, 0, 0.052336, 0, 1, 0, -0.052336, 0, 0.99863, -0.79, 1.264, 0.32 )
+mesh = ExtResource( 6 )
+
+[node name="Table" type="StaticBody" parent="."]
+transform = Transform( 0.0254267, 0, -0.999677, 0, 1, 0, 0.999677, 0, 0.0254267, 1.0565, 0, 1.16902 )
+
+[node name="Model" type="MeshInstance" parent="Table"]
+mesh = ExtResource( 2 )
+
+[node name="Collision" type="CollisionShape" parent="Table"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4025, 0 )
+shape = SubResource( 2 )
+
+[node name="Phone" type="MeshInstance" parent="Table"]
+transform = Transform( -0.965926, 0, 0.258819, 0, 1, 0, -0.258819, 0, -0.965926, -0.29, 0.805, 0.215 )
+mesh = ExtResource( 3 )
+
+[node name="Books" type="MeshInstance" parent="Table"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.32, 0.805, 0.265 )
+mesh = ExtResource( 4 )
+
+[node name="Ledger" type="MeshInstance" parent="Table"]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, -0.33, 0.805, -0.19 )
+mesh = ExtResource( 5 )
+
+[node name="Manuals" type="MeshInstance" parent="Table"]
+transform = Transform( -0.997564, 0, 0.0697562, 0, 1, 0, -0.0697562, 0, -0.997564, 0.29, 0.805, -0.212 )
+mesh = ExtResource( 6 )
+
+[node name="ChairLeft" type="StaticBody" parent="." groups=["duty_chair"]]
+transform = Transform( -0.0254266, 0, 0.999677, 0, 1, 0, -0.999677, 0, -0.0254266, 1.87784, 0, 0.818024 )
+
+[node name="Model" type="MeshInstance" parent="ChairLeft"]
+mesh = ExtResource( 7 )
+material/0 = ExtResource( 9 )
+
+[node name="Collision" type="CollisionShape" parent="ChairLeft"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 3 )
+
+[node name="ChairRight" type="StaticBody" parent="." groups=["duty_chair"]]
+transform = Transform( -0.0254266, 0, 0.999677, 0, 1, 0, -0.999677, 0, -0.0254266, 1.89462, 0, 1.47781 )
+
+[node name="Model" type="MeshInstance" parent="ChairRight"]
+mesh = ExtResource( 7 )
+material/0 = ExtResource( 9 )
+
+[node name="Collision" type="CollisionShape" parent="ChairRight"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
+shape = SubResource( 3 )

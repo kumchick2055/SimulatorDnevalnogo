@@ -1,0 +1,68 @@
+[gd_scene load_steps=12 format=2]
+
+[ext_resource path="res://map/Door.gd" type="Script" id=1]
+[ext_resource path="res://map/Wood.shader" type="Shader" id=2]
+[ext_resource path="res://map/wear.png" type="Texture" id=3]
+[ext_resource path="res://map/timber.png" type="Texture" id=4]
+
+[sub_resource type="ShaderMaterial" id=1]
+shader = ExtResource( 2 )
+shader_param/timber = ExtResource( 4 )
+shader_param/wear = ExtResource( 3 )
+
+[sub_resource type="CubeMesh" id=2]
+material = SubResource( 1 )
+size = Vector3( 1, 2.33, 0.068 )
+
+[sub_resource type="BoxShape" id=3]
+resource_local_to_scene = true
+extents = Vector3( 0.56, 1.165, 0.034 )
+
+[sub_resource type="SpatialMaterial" id=4]
+albedo_color = Color( 0.18, 0.19, 0.2, 1 )
+metallic = 0.4
+
+[sub_resource type="CubeMesh" id=5]
+material = SubResource( 4 )
+size = Vector3( 0.075, 0.21, 0.085 )
+
+[sub_resource type="CubeMesh" id=6]
+material = SubResource( 4 )
+size = Vector3( 0.032, 0.032, 0.195 )
+
+[sub_resource type="CubeMesh" id=7]
+material = SubResource( 4 )
+size = Vector3( 0.165, 0.034, 0.035 )
+
+[node name="Door" type="KinematicBody"]
+script = ExtResource( 1 )
+
+[node name="Panel" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.56, 1.175, 0 )
+mesh = SubResource( 2 )
+
+[node name="Collision" type="CollisionShape" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.56, 1.175, 0 )
+shape = SubResource( 3 )
+
+[node name="Handle" type="MeshInstance" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.04, 0 )
+mesh = SubResource( 5 )
+
+[node name="Sound" type="AudioStreamPlayer3D" parent="Handle"]
+unit_db = -5.0
+unit_size = 1.5
+max_db = -3.0
+max_distance = 15.0
+
+[node name="Axle" type="MeshInstance" parent="Handle"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0 )
+mesh = SubResource( 6 )
+
+[node name="Front" type="MeshInstance" parent="Handle"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.065, 0.04, 0.095 )
+mesh = SubResource( 7 )
+
+[node name="Back" type="MeshInstance" parent="Handle"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.065, 0.04, -0.095 )
+mesh = SubResource( 7 )

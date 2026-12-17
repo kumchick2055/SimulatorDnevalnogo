@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=2]
+
+[ext_resource path="res://map/Surface.shader" type="Shader" id=1]
+[ext_resource path="res://map/wear.png" type="Texture" id=2]
+[ext_resource path="res://map/timber.png" type="Texture" id=3]
+
+[resource]
+shader = ExtResource( 1 )
+shader_param/wear = ExtResource( 2 )
+shader_param/timber = ExtResource( 3 )
+shader_param/surface = 0
