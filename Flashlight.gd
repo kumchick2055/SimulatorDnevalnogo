@@ -1,9 +1,8 @@
 extends SpotLight
 
-const DRAW_SOUND = preload("res://audio/flashlight_draw.wav")
-const STOW_SOUND = preload("res://audio/flashlight_stow.wav")
-const ON_SOUND = preload("res://audio/flashlight_on.wav")
-const OFF_SOUND = preload("res://audio/flashlight_off.wav")
+const DRAW_SOUND = preload("res://audio/source/npc/metropolice/gear2.wav")
+const STOW_SOUND = preload("res://audio/source/npc/metropolice/gear1.wav")
+const SWITCH_SOUND = preload("res://audio/source/items/flashlight1.wav")
 const LIGHT_OFFSET = Vector3(0.1, -0.12, 0)
 const SWITCH_POINT = 0.84
 
@@ -30,7 +29,8 @@ func update_pose(delta, bob):
 	progress = move_toward(progress, 1.0 if equipped else 0.0, delta / (0.46 if equipped else 0.39))
 	if visible != (progress >= SWITCH_POINT):
 		visible = progress >= SWITCH_POINT
-		$Switch.stream = ON_SOUND if visible else OFF_SOUND
+		$Switch.stream = SWITCH_SOUND
+		$Switch.pitch_scale = 1.0 if visible else 0.92
 		$Switch.play()
 
 	var target = camera.global_transform.translated(LIGHT_OFFSET)

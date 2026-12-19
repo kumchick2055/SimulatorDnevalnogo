@@ -66,7 +66,7 @@ func interact(actor):
 	$Camera.global_transform = player.camera.global_transform
 	$Camera.fov = player.camera.fov
 	$Camera.make_current()
-	$Click.play()
+	$ReceiverClick.play()
 	hint.visible = true
 	hint.text = "E   Положить трубку"
 	set_process(true)
@@ -212,7 +212,7 @@ func _process(delta):
 		$Receiver.transform = rest
 		number = ""
 		$Panel/Number.text = "----"
-		$Click.play()
+		$ReceiverClick.play()
 		state = IDLE
 		player.phone = null
 		player = null

@@ -1,7 +1,7 @@
-[gd_scene load_steps=21 format=2]
+[gd_scene load_steps=22 format=2]
 
 [ext_resource path="res://Player.gd" type="Script" id=1]
-[ext_resource path="res://audio/landing.wav" type="AudioStream" id=2]
+[ext_resource path="res://audio/source/player/footsteps/concrete4.wav" type="AudioStream" id=2]
 [ext_resource path="res://FlashlightHand.tscn" type="PackedScene" id=3]
 [ext_resource path="res://Flashlight.gd" type="Script" id=4]
 [ext_resource path="res://TurnBlur.shader" type="Shader" id=5]
@@ -16,6 +16,7 @@
 [ext_resource path="res://Blink.shader" type="Shader" id=14]
 [ext_resource path="res://DoorGrip.tscn" type="PackedScene" id=15]
 [ext_resource path="res://RestHUD.gd" type="Script" id=17]
+[ext_resource path="res://audio/source/physics/body/body_medium_impact_soft1.wav" type="AudioStream" id=18]
 
 [sub_resource type="CapsuleShape" id=1]
 resource_local_to_scene = true
@@ -61,6 +62,7 @@ cull_mask = 1048571
 current = true
 fov = 78.0
 near = 0.035
+far = 240.0
 
 [node name="Hand" parent="Camera" instance=ExtResource( 3 )]
 transform = Transform( 0.38, 0, 0, 0, 0.38, 0, 0, 0, 0.38, 0, 0, 0 )
@@ -109,6 +111,9 @@ volume_db = -6.0
 
 [node name="Landing" type="AudioStreamPlayer" parent="."]
 stream = ExtResource( 2 )
+
+[node name="LandingImpact" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 18 )
 
 [node name="Effects" type="CanvasLayer" parent="."]
 

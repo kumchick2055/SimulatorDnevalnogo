@@ -30,4 +30,4 @@ func _process(_delta):
 	$Fill.light_energy = 0.85 if hall or player.flashlight.visible else 0.19
 	view.render_target_update_mode = Viewport.UPDATE_ALWAYS
 	cam.global_transform.origin = eye.origin - normal * (2 * dist)
-	cam.set_frustum(glass.get_shader_param("extent").y, Vector2(-lateral,-offset.y), dist, 28.0)
+	cam.set_frustum(glass.get_shader_param("extent").y, Vector2(-lateral,-offset.y), dist, 220.0)

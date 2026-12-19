@@ -4,7 +4,7 @@
 [ext_resource path="res://map/CoatWood.shader" type="Shader" id=2]
 [ext_resource path="res://map/timber.png" type="Texture" id=3]
 [ext_resource path="res://map/Can.tscn" type="PackedScene" id=4]
-[ext_resource path="res://audio/drawer.wav" type="AudioStream" id=5]
+[ext_resource path="res://audio/source/items/ammocrate_open.wav" type="AudioStream" id=5]
 
 [sub_resource type="BoxShape" id=1]
 extents = Vector3( 0.285, 0.36, 0.28 )

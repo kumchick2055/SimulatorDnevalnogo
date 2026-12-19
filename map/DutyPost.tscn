@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=2]
+[gd_scene load_steps=16 format=2]
 
 [ext_resource path="res://map/meshes/DutyCabinet.mesh" type="ArrayMesh" id=1]
 [ext_resource path="res://map/meshes/DutyTable.mesh" type="ArrayMesh" id=2]
@@ -10,6 +10,7 @@
 [ext_resource path="res://map/SignFont.tres" type="DynamicFont" id=8]
 [ext_resource path="res://map/Furniture.tres" type="Material" id=9]
 [ext_resource path="res://map/CoatOfArms.png" type="Texture" id=10]
+[ext_resource path="res://map/DutySheet.tscn" type="PackedScene" id=11]
 
 [sub_resource type="BoxShape" id=1]
 extents = Vector3( 0.73, 0.63, 0.29 )
@@ -104,6 +105,10 @@ mesh = ExtResource( 5 )
 [node name="Manuals" type="MeshInstance" parent="Table"]
 transform = Transform( -0.997564, 0, 0.0697562, 0, 1, 0, -0.0697562, 0, -0.997564, 0.29, 0.805, -0.212 )
 mesh = ExtResource( 6 )
+
+[node name="DutySheet" parent="Table" instance=ExtResource( 11 )]
+translation = Vector3( 0.615, 0.815, -0.085 )
+rotation_degrees = Vector3( 0, 172, 0 )
 
 [node name="ChairLeft" type="StaticBody" parent="." groups=["duty_chair"]]
 transform = Transform( -0.0254266, 0, 0.999677, 0, 1, 0, -0.999677, 0, -0.0254266, 1.87784, 0, 0.818024 )

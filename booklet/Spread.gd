@@ -8,7 +8,7 @@ const INK = Color("322e27")
 const MUTED = Color("776452")
 const BLUE = Color(0.10,0.24,0.49,0.82)
 const RULE = Color(0.46,0.29,0.18,0.48)
-const ACTIONS = ["Продолжить","Настройки","Управление","Выйти из игры"]
+const ACTIONS = ["Продолжить","Настройки","Управление","Главное меню"]
 const ROWS = [165,231,297,363]
 var fonts = {}
 var page = 0
@@ -97,11 +97,11 @@ func _identity():
 	draw_rect(Rect2(41,204,147,182),Color("fff5d9"))
 	draw_texture_rect(PORTRAIT,Rect2(45,208,139,174),false,Color("ede6d9"))
 	draw_rect(Rect2(41,204,147,182),RULE,false,1)
-	var fields = [["Воинское звание","Рядовой"],["Должность","Дневальный"],["Место службы","Казарма"]]
+	var fields = [["Воинское звание","Рядовой"],["Должность","Дневальный"],["Место службы","Войсковая часть №"]]
 	for i in range(3):
 		var y=219+i*64
 		_text(fields[i][0],213,y,15,MUTED)
-		_text(fields[i][1],216,y+27,23,INK,false,-0.016)
+		_text(fields[i][1],216,y+27,16 if i==2 else 23,INK,false,-0.016)
 		_line(211,y+35,417)
 	_text("Личная подпись",220,414,15,MUTED)
 	_line(220,453,417)
@@ -124,7 +124,7 @@ func _choice(i,y,label):
 func _main():
 	_identity()
 	if confirm:
-		_title(460,"ОКОНЧАНИЕ  ИГРЫ","Выйти из игры?")
+		_title(460,"ОКОНЧАНИЕ  ИГРЫ","В главное меню?")
 		_text("Текущая смена завершится.",690,176,21,INK,true)
 		_choice(0,245,"Остаться")
 		_choice(1,311,"Выйти")

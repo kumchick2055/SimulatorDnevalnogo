@@ -1,7 +1,7 @@
 shader_type spatial;
 render_mode unshaded, cull_disabled, shadows_disabled;
 
-uniform vec3 moon_direction = vec3(-0.25, 0.175, -1.0);
+uniform vec3 moon_direction = vec3(-0.25, 0.43, -1.0);
 uniform float moon_radius = 0.067;
 varying vec3 world_pos;
 

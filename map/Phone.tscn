@@ -1,4 +1,4 @@
-[gd_scene load_steps=23 format=2]
+[gd_scene load_steps=24 format=2]
 
 [ext_resource path="res://map/Phone.gd" type="Script" id=1]
 [ext_resource path="res://map/SignFont.tres" type="DynamicFont" id=2]
@@ -7,6 +7,7 @@
 [ext_resource path="res://PT_Sans-Web-Regular.ttf" type="DynamicFontData" id=5]
 [ext_resource path="res://TorchPalm.mesh" type="ArrayMesh" id=6]
 [ext_resource path="res://TorchThumb.mesh" type="ArrayMesh" id=7]
+[ext_resource path="res://audio/source/buttons/lightswitch2.wav" type="AudioStream" id=8]
 
 [sub_resource type="BoxShape" id=1]
 extents = Vector3( 0.146, 0.079, 0.147 )
@@ -595,6 +596,10 @@ cull_mask = 9
 [node name="Click" type="AudioStreamPlayer" parent="."]
 stream = ExtResource( 3 )
 volume_db = -6.0
+
+[node name="ReceiverClick" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 8 )
+volume_db = -8.0
 
 [node name="UI" type="CanvasLayer" parent="."]
 layer = 1

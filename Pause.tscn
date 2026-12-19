@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=2]
+[gd_scene load_steps=15 format=2]
 
 [ext_resource path="res://Pause.gd" type="Script" id=1]
 
@@ -10,7 +10,8 @@
 [ext_resource path="res://booklet/Binding.shader" type="Shader" id=6]
 [ext_resource path="res://map/wear.png" type="Texture" id=8]
 [ext_resource path="res://audio/peephole.wav" type="AudioStream" id=9]
-[ext_resource path="res://audio/phone_click.wav" type="AudioStream" id=7]
+[ext_resource path="res://audio/source/ui/buttonclick.wav" type="AudioStream" id=7]
+[ext_resource path="res://audio/source/ui/buttonrollover.wav" type="AudioStream" id=10]
 
 [sub_resource type="DynamicFont" id=2]
 size = 17
@@ -124,4 +125,8 @@ pitch_scale = 1.56
 
 [node name="Key" type="AudioStreamPlayer" parent="."]
 stream = ExtResource( 7 )
-volume_db = -14.0
+volume_db = 0.0
+
+[node name="Rollover" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 10 )
+volume_db = -2.0

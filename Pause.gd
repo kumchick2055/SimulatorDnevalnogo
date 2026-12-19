@@ -1,6 +1,6 @@
 extends CanvasLayer
 
-const SETTINGS_PATH = "user://settings.cfg"
+const GAME_SETTINGS = preload("res://GameSettings.gd")
 const SPREAD = preload("res://booklet/Spread.gd")
 const MAIN = 0
 const SETTINGS = 1
@@ -13,6 +13,7 @@ var progress = 0.0
 var turn = 1.0
 var dragging = -1
 var main_selection = 0
+var glyph_time = 0.0
 
 onready var player = $"../Player"
 onready var active = $SpreadA
@@ -22,10 +23,7 @@ onready var paper = $Book/Pages.material
 
 
 func _ready():
-	var config = ConfigFile.new()
-	if config.load(SETTINGS_PATH) == OK:
-		values[0] = clamp(int(round(float(config.get_value("mouse","sensitivity",1.0))*100)),10,300)
-		values[1] = clamp(int(config.get_value("audio","volume",100)),0,100)
+	values = GAME_SETTINGS.read()
 	_apply_settings()
 	for view in [active,other]:
 		view.get_texture().flags = Texture.FLAG_FILTER
@@ -51,6 +49,8 @@ func _notification(what):
 
 
 func _open():
+	if player.duty_sheet:
+		player.duty_sheet.close(true)
 	opened = true
 	if not get_tree().paused:
 		get_tree().paused = true
@@ -98,8 +98,10 @@ func _resume():
 
 func _process(delta):
 	if not opened and progress == 0.0:
-		$HUD.visible = not player.sleeping and not player.peephole.active and not (player.phone and player.phone.focused())
+		$HUD.visible = not player.duty_sheet and not player.sleeping and not player.peephole.active and not (player.phone and player.phone.focused())
 		return
+	glyph_time = fmod(glyph_time + 30.0 * delta, 4096.0)
+	paper.set_shader_param("glyph_tick", floor(glyph_time))
 	if turn < 1.0:
 		turn = move_toward(turn,1.0,delta/0.38)
 		paper.set_shader_param("turn",smoothstep(0.0,1.0,turn))
@@ -115,6 +117,7 @@ func _redraw():
 	display.percent = int(round(100*player.alertness))
 	display.cans = player.energy_cans
 	display.values = values
+	paper.set_shader_param("current_identity", display.page == MAIN)
 	display.update()
 	active.render_target_update_mode = Viewport.UPDATE_ONCE
 	$Book/Help.text = "A / D   Листать        W / S   Выбрать        Enter   Открыть        Esc   В игру"
@@ -128,20 +131,13 @@ func _redraw():
 
 func _apply_settings():
 	player.sensitivity = values[0]/100.0
-	var volume = values[1]
-	AudioServer.set_bus_mute(0, volume == 0)
-	if volume > 0:
-		AudioServer.set_bus_volume_db(0,linear2db(volume/100.0))
+	GAME_SETTINGS.apply_volume(values[1])
 
 
 func _save():
 	if not dirty:
 		return
-	var config = ConfigFile.new()
-	config.load(SETTINGS_PATH)
-	config.set_value("mouse","sensitivity",player.sensitivity)
-	config.set_value("audio","volume",float(values[1]))
-	if config.save(SETTINGS_PATH) != OK:
+	if GAME_SETTINGS.save(values) != OK:
 		push_warning("Не удалось сохранить настройки")
 	else:
 		dirty = false
@@ -165,6 +161,7 @@ func _page(index):
 	turn = 0.0
 	paper.set_shader_param("current",active.get_texture())
 	paper.set_shader_param("previous",other.get_texture())
+	paper.set_shader_param("previous_identity",other.get_node("Print").page == MAIN)
 	paper.set_shader_param("direction",direction)
 	paper.set_shader_param("turn",0.0)
 	_redraw()
@@ -187,7 +184,8 @@ func _accept():
 	if display.confirm:
 		if display.selected == 1:
 			_save()
-			get_tree().quit()
+			get_tree().paused = false
+			get_tree().change_scene("res://menu/MainMenu.tscn")
 		else:
 			_back()
 	elif display.page != MAIN:
@@ -245,6 +243,7 @@ func _pointer(event):
 	var row = _row(p)
 	if row>=0 and display.selected!=row:
 		display.selected = row
+		$Rollover.play()
 		_redraw()
 	if event is InputEventMouseMotion:
 		return
@@ -274,6 +273,9 @@ func _pointer(event):
 func _input(event):
 	if event.is_action_pressed("ui_cancel"):
 		get_tree().set_input_as_handled()
+		if player.duty_sheet:
+			player.duty_sheet.close()
+			return
 		if opened:
 			_close()
 		else:
@@ -295,6 +297,7 @@ func _input(event):
 				var count = 2 if display.confirm else [4,3,0][display.page]
 				if count:
 					display.selected = posmod(display.selected+(1 if code in [KEY_DOWN,KEY_S] else -1),count)
+					$Rollover.play()
 					_redraw()
 			KEY_MINUS, KEY_KP_SUBTRACT, KEY_EQUAL, KEY_PLUS, KEY_KP_ADD:
 				var i = display.selected

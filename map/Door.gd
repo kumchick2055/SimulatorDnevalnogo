@@ -6,11 +6,16 @@ export var locked = false
 export var room_number = ""
 export var room_name = ""
 const PLAQUE = preload("res://map/Plaque.tscn")
-const OPEN_SOUND = preload("res://audio/door_open.wav")
-const CLOSE_SOUND = preload("res://audio/door_close.wav")
+const WOOD_OPEN = preload("res://audio/source/doors/wood_move1.wav")
+const WOOD_CLOSE = preload("res://audio/source/doors/door_wood_close1.wav")
+const METAL_OPEN = preload("res://audio/source/doors/door_metal_thin_open1.wav")
+const METAL_CLOSE = preload("res://audio/source/doors/door_metal_thin_close2.wav")
+const LATCH = preload("res://audio/source/doors/door_latch1.wav")
+const LOCKED_SOUND = preload("res://audio/source/doors/door_locked2.wav")
 var rest_angle = 0.0
 var progress = 0.0
 var first_swing = null
+var latch_pressed = false
 
 func _ready():
 	rest_angle = rotation.y
@@ -39,7 +44,25 @@ func grip_pose(side):
 	return pose
 
 
+func handle_in_reach(player_position, distance):
+	var side = 1.0 if to_local(player_position).z >= 0.0 else -1.0
+	var diff = grip_pose(side).origin - player_position
+	return Vector2(diff.x, diff.z).length() <= distance
+
+
+func try_locked():
+	if locked and not $Handle/Latch.playing:
+		$Handle/Latch.stream = LOCKED_SOUND
+		$Handle/Latch.play()
+
+
 func depress(amount):
+	if amount >= 0.85 and not latch_pressed:
+		latch_pressed = true
+		$Handle/Latch.stream = LATCH
+		$Handle/Latch.play()
+	elif amount <= 0.1:
+		latch_pressed = false
 	for lever in [$Handle/Front, $Handle/Back]:
 		lever.rotation.z = amount * 0.32
 		lever.translation.x = -0.065 * cos(lever.rotation.z)
@@ -69,6 +92,10 @@ func drag(player_position, side, change):
 		return
 	first_swing = swing
 	rotation.y = rest_angle + swing * progress
-	if not steel and (previous == 0.0 or progress == 0.0):
-		$Handle/Sound.stream = OPEN_SOUND if previous == 0.0 else CLOSE_SOUND
+	if previous == 0.0 or progress == 0.0:
+		var opening = previous == 0.0
+		if steel:
+			$Handle/Sound.stream = METAL_OPEN if opening else METAL_CLOSE
+		else:
+			$Handle/Sound.stream = WOOD_OPEN if opening else WOOD_CLOSE
 		$Handle/Sound.play()

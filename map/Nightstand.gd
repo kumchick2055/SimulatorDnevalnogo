@@ -1,5 +1,9 @@
 extends StaticBody
 
+const OPEN_SOUND = preload("res://audio/source/items/ammocrate_open.wav")
+const CLOSE_SOUND = preload("res://audio/source/items/ammocrate_close.wav")
+const PICKUP_SOUND = preload("res://audio/source/physics/metal/soda_can_impact_soft1.wav")
+
 export var stocked = false
 var opened = false
 var slide = 0.0
@@ -26,9 +30,13 @@ func interact(player):
 			stocked = false
 			$Drawer/Can.hide()
 			player.energy_cans += 1
+			$Slide.stream = PICKUP_SOUND
+			$Slide.pitch_scale = 1.0
+			$Slide.play()
 		return
 	opened = not opened
-	$Slide.pitch_scale = 1.0 if opened else 0.88
+	$Slide.stream = OPEN_SOUND if opened else CLOSE_SOUND
+	$Slide.pitch_scale = 1.0
 	$Slide.play()
 	set_physics_process(true)
 

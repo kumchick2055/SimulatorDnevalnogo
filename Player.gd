@@ -11,14 +11,10 @@ const GRAVITY = 20.0
 const JUMP_SPEED = 6.0
 const MIN_LANDING_SPEED = 2.0
 const STEPS = [
-	preload("res://audio/step1.wav"),
-	preload("res://audio/step2.wav"),
-	preload("res://audio/step3.wav"),
-	preload("res://audio/step4.wav"),
-	preload("res://audio/step5.wav"),
-	preload("res://audio/step6.wav"),
-	preload("res://audio/step7.wav"),
-	preload("res://audio/step8.wav"),
+	preload("res://audio/source/player/footsteps/tile1.wav"),
+	preload("res://audio/source/player/footsteps/tile2.wav"),
+	preload("res://audio/source/player/footsteps/tile3.wav"),
+	preload("res://audio/source/player/footsteps/tile4.wav"),
 ]
 const MAX_ROLL = 0.045
 const LEAN_DISTANCE = 0.42
@@ -43,6 +39,7 @@ var turn_motion = 0.0
 var look_motion = Vector2.ZERO
 var seat = null
 var phone = null
+var duty_sheet = null
 var standing_position = Vector3.ZERO
 var sitting = false
 var seat_progress = 0.0
@@ -96,6 +93,9 @@ func turn_yaw(angle):
 
 
 func _unhandled_input(event):
+	if duty_sheet:
+		duty_sheet.handle_input(event)
+		return
 	if sleeping or sleep_fade > 0.0:
 		return
 	if phone and phone.focused():
@@ -133,6 +133,10 @@ func _unhandled_input(event):
 
 
 func _process(delta):
+	if duty_sheet:
+		eyelids.hide()
+		blur.hide()
+		return
 	if peephole.active or (phone and phone.focused()):
 		eyelids.hide()
 		blink_time = 0.0
@@ -227,6 +231,8 @@ func _set_sleep(value):
 
 func _physics_process(delta):
 	_update_energy(delta)
+	if duty_sheet:
+		return
 	# Decide what E does once per press, so passing a door mid-lean won't grab it.
 	var use_pressed = Input.is_action_just_pressed("interact")
 	if use_pressed or not Input.is_action_pressed("interact"):
@@ -256,23 +262,26 @@ func _physics_process(delta):
 	var eye = camera.global_transform
 	var hit = get_world().direct_space_state.intersect_ray(eye.origin, eye.origin - eye.basis.z * 2.6, [self], 3, true, true)
 	var at_phone = hit and hit.collider.is_in_group("telephone")
+	var at_sheet = hit and hit.collider.is_in_group("duty_sheet")
 	var leaf = hit.collider if hit and hit.collider.has_method("grip_pose") else null
+	var locked_door = leaf and leaf.locked and leaf.handle_in_reach(global_transform.origin, grip.REACH)
 	grip.aim(leaf if not seat and drink_time <= 0.0 and not holding_can else null)
 	if seat:
 		if drink_time > 0.0:
 			return
 		var settled = sitting and seat_progress == 1.0
 		var can_dial = at_phone and settled
+		var can_read = at_sheet and settled and hit.collider.in_reach(self)
 		var can_sleep = settled and alertness < 0.995
 		$Effects/Prompt.visible = settled
 		if settled:
-			var action = hit.collider.prompt() if can_dial else "E   Встать"
+			var action = hit.collider.prompt() if can_dial or can_read else "E   Встать"
 			$Effects/Prompt.text = action + ("      Z   Задремать" if can_sleep else "")
 		if can_sleep and rest_pressed:
 			_set_sleep(true)
 			return
 		if use_pressed and sitting:
-			if can_dial:
+			if can_dial or can_read:
 				hit.collider.interact(self)
 				return
 			sitting = false
@@ -285,6 +294,11 @@ func _physics_process(delta):
 			lean_right = true
 		_move(delta)
 		return
+	if at_sheet and not hit.collider.in_reach(self):
+		$Effects/Prompt.text = "Подойдите ближе к листу"
+		$Effects/Prompt.show()
+		_move(delta)
+		return
 	if hit and hit.collider.is_in_group("drawer"):
 		hit.collider = hit.collider.get_parent().get_parent()
 	peephole.aim(hit)
@@ -293,6 +307,9 @@ func _physics_process(delta):
 		$Effects/Prompt.visible = not $Effects/Prompt.text.empty()
 	elif peephole.hole:
 		$Effects/Prompt.text = "E   Посмотреть в глазок"
+	elif locked_door:
+		$Effects/Prompt.text = "E   Проверить ручку"
+		$Effects/Prompt.show()
 	elif hit and hit.collider.is_in_group("duty_chair") and is_on_floor():
 		$Effects/Prompt.text = "E   Сесть на стул"
 		$Effects/Prompt.show()
@@ -303,6 +320,9 @@ func _physics_process(delta):
 	elif use_pressed:
 		if peephole.hole:
 			peephole.enter()
+			return
+		if locked_door:
+			leaf.try_locked()
 			return
 		if hit and hit.collider.is_in_group("duty_chair") and is_on_floor():
 			seat = hit.collider
@@ -317,7 +337,7 @@ func _physics_process(delta):
 			return
 		if hit and hit.collider.has_method("interact"):
 			hit.collider.interact(self)
-			if phone:
+			if phone or duty_sheet:
 				return
 		elif not grip.holding:
 			lean_right = true
@@ -371,6 +391,9 @@ func _move(delta):
 		landing.volume_db = lerp(-12.0, 0.0, impact)
 		landing.pitch_scale = lerp(1.08, 0.92, impact)
 		landing.play()
+		if impact > 0.3:
+			$LandingImpact.volume_db = lerp(-23.0, -12.0, impact)
+			$LandingImpact.play()
 		# The landing replaces the first footfall.
 		step_phase = 0.0
 		return
@@ -426,7 +449,7 @@ func _update_steps(distance, delta):
 	if floor(step_phase) != previous:
 		step_phase = fmod(step_phase, 2.0)
 		footsteps.stream = STEPS[step_index]
-		footsteps.volume_db = -4.0 - 8.0 * crouch
+		footsteps.volume_db = 1.0 + 1.5 * running - 9.0 * crouch
 		footsteps.pitch_scale = 1.0 + running * 0.08
 		footsteps.play()
 		step_index = (step_index + 1) % STEPS.size()

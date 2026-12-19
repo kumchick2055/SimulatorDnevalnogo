@@ -69,7 +69,7 @@ render_target_v_flip = true
 render_target_update_mode = 0
 
 [node name="Camera" type="Camera" parent="West/Reflection"]
-cull_mask = 5
+cull_mask = 37
 environment = SubResource( 1 )
 
 [node name="Fill" type="OmniLight" parent="West"]
@@ -153,7 +153,7 @@ render_target_v_flip = true
 render_target_update_mode = 0
 
 [node name="Camera" type="Camera" parent="East/Reflection"]
-cull_mask = 5
+cull_mask = 37
 environment = SubResource( 1 )
 
 [node name="Fill" type="OmniLight" parent="East"]
@@ -226,7 +226,7 @@ render_target_v_flip = true
 render_target_update_mode = 0
 
 [node name="Camera" type="Camera" parent="Exit/Reflection"]
-cull_mask = 5
+cull_mask = 37
 environment = SubResource( 1 )
 
 [node name="Fill" type="OmniLight" parent="Exit"]

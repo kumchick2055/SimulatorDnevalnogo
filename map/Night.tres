@@ -4,5 +4,5 @@
 
 [resource]
 shader = ExtResource( 1 )
-shader_param/moon_direction = Vector3( -0.25, 0.175, -1 )
+shader_param/moon_direction = Vector3( -0.25, 0.43, -1 )
 shader_param/moon_radius = 0.067

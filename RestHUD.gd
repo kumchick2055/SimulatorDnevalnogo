@@ -16,7 +16,7 @@ func _font(size):
 
 
 func _process(_delta):
-	visible = not player.peephole.active and not (player.phone and player.phone.focused())
+	visible = not player.duty_sheet and not player.peephole.active and not (player.phone and player.phone.focused())
 	if visible:
 		update()
 

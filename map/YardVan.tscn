@@ -1,0 +1,401 @@
+[gd_scene load_steps=12 format=2]
+
+[sub_resource type="SpatialMaterial" id=1]
+albedo_color = Color( 0.24, 0.3, 0.18, 1 )
+roughness = 0.77
+
+[sub_resource type="SpatialMaterial" id=2]
+albedo_color = Color( 0.31, 0.36, 0.25, 1 )
+roughness = 0.77
+
+[sub_resource type="SpatialMaterial" id=3]
+albedo_color = Color( 0.055, 0.058, 0.06, 1 )
+roughness = 0.77
+
+[sub_resource type="SpatialMaterial" id=4]
+albedo_color = Color( 0.065, 0.067, 0.062, 1 )
+roughness = 0.77
+
+[sub_resource type="SpatialMaterial" id=5]
+albedo_color = Color( 0.09, 0.15, 0.19, 1 )
+roughness = 0.77
+
+[sub_resource type="SpatialMaterial" id=6]
+albedo_color = Color( 0.45, 0.46, 0.41, 1 )
+roughness = 0.77
+
+[sub_resource type="SpatialMaterial" id=7]
+albedo_color = Color( 0.42, 0.095, 0.07, 1 )
+roughness = 0.77
+
+[sub_resource type="SpatialMaterial" id=8]
+albedo_color = Color( 0.7, 0.68, 0.53, 1 )
+roughness = 0.77
+
+[sub_resource type="SpatialMaterial" id=9]
+albedo_color = Color( 0.65, 0.66, 0.59, 1 )
+roughness = 0.77
+
+[sub_resource type="CubeMesh" id=10]
+size = Vector3( 1, 1, 1 )
+
+[sub_resource type="CylinderMesh" id=11]
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 12
+rings = 1
+
+[node name="YardVan" type="Spatial"]
+
+[node name="Chassis" type="MeshInstance" parent="."]
+translation = Vector3( 0, 0.4, 0 )
+scale = Vector3( 1.68, 0.22, 3.98 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 3 )
+
+[node name="LowerBody" type="MeshInstance" parent="."]
+translation = Vector3( 0, 0.79, 0 )
+scale = Vector3( 1.83, 0.77, 4 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 1 )
+
+[node name="Cabin" type="MeshInstance" parent="."]
+translation = Vector3( 0, 1.47, -0.66 )
+scale = Vector3( 1.79, 1.15, 2.51 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 1 )
+
+[node name="Roof" type="MeshInstance" parent="."]
+translation = Vector3( 0, 2.07, -0.66 )
+scale = Vector3( 1.85, 0.13, 2.58 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 2 )
+
+[node name="Hood" type="MeshInstance" parent="."]
+translation = Vector3( 0, 1.19, 1.28 )
+scale = Vector3( 1.8, 0.21, 1.32 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 1 )
+
+[node name="Windshield" type="MeshInstance" parent="."]
+translation = Vector3( 0, 1.65, 0.615 )
+scale = Vector3( 1.63, 0.65, 0.045 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 5 )
+
+[node name="WindscreenPost" type="MeshInstance" parent="."]
+translation = Vector3( 0, 1.65, 0.64 )
+scale = Vector3( 0.07, 0.67, 0.06 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 1 )
+
+[node name="RearGlass" type="MeshInstance" parent="."]
+translation = Vector3( 0, 1.65, -1.93 )
+scale = Vector3( 1.55, 0.65, 0.045 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 5 )
+
+[node name="RearDoorSeam" type="MeshInstance" parent="."]
+translation = Vector3( 0, 1.15, -2.015 )
+scale = Vector3( 0.02, 1.48, 0.02 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 3 )
+
+[node name="FrontBumper" type="MeshInstance" parent="."]
+translation = Vector3( 0, 0.47, 2.045 )
+scale = Vector3( 1.9, 0.17, 0.13 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 6 )
+
+[node name="RearBumper" type="MeshInstance" parent="."]
+translation = Vector3( 0, 0.47, -2.045 )
+scale = Vector3( 1.9, 0.17, 0.13 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 6 )
+
+[node name="Grille" type="MeshInstance" parent="."]
+translation = Vector3( 0, 0.94, 2.018 )
+scale = Vector3( 0.88, 0.32, 0.045 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 3 )
+
+[node name="LicensePlate" type="MeshInstance" parent="."]
+translation = Vector3( 0, 0.45, 2.12 )
+scale = Vector3( 0.36, 0.1, 0.018 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 9 )
+
+[node name="TireLRear" type="MeshInstance" parent="."]
+translation = Vector3( -0.94, 0.4, -1.25 )
+scale = Vector3( 0.76, 0.29, 0.76 )
+rotation_degrees = Vector3( 0, 0, 90 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 11 )
+material_override = SubResource( 4 )
+
+[node name="HubLRear" type="MeshInstance" parent="."]
+translation = Vector3( -1.1, 0.4, -1.25 )
+scale = Vector3( 0.37, 0.035, 0.37 )
+rotation_degrees = Vector3( 0, 0, 90 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 11 )
+material_override = SubResource( 6 )
+
+[node name="TireLFront" type="MeshInstance" parent="."]
+translation = Vector3( -0.94, 0.4, 1.25 )
+scale = Vector3( 0.76, 0.29, 0.76 )
+rotation_degrees = Vector3( 0, 0, 90 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 11 )
+material_override = SubResource( 4 )
+
+[node name="HubLFront" type="MeshInstance" parent="."]
+translation = Vector3( -1.1, 0.4, 1.25 )
+scale = Vector3( 0.37, 0.035, 0.37 )
+rotation_degrees = Vector3( 0, 0, 90 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 11 )
+material_override = SubResource( 6 )
+
+[node name="SideWindowLN1_29" type="MeshInstance" parent="."]
+translation = Vector3( -0.905, 1.66, -1.29 )
+scale = Vector3( 0.038, 0.61, 0.66 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 5 )
+
+[node name="SideWindowLN0_47" type="MeshInstance" parent="."]
+translation = Vector3( -0.905, 1.66, -0.47 )
+scale = Vector3( 0.038, 0.61, 0.66 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 5 )
+
+[node name="SideWindowL0_31" type="MeshInstance" parent="."]
+translation = Vector3( -0.905, 1.66, 0.31 )
+scale = Vector3( 0.038, 0.61, 0.66 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 5 )
+
+[node name="DoorSeamL" type="MeshInstance" parent="."]
+translation = Vector3( -0.925, 1.26, -0.1 )
+scale = Vector3( 0.018, 1.1, 0.025 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 3 )
+
+[node name="DoorHandleL" type="MeshInstance" parent="."]
+translation = Vector3( -0.94, 1.24, 0 )
+scale = Vector3( 0.045, 0.055, 0.16 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 6 )
+
+[node name="MirrorArmL" type="MeshInstance" parent="."]
+translation = Vector3( -1.01, 1.65, 0.77 )
+scale = Vector3( 0.23, 0.035, 0.04 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 3 )
+
+[node name="MirrorL" type="MeshInstance" parent="."]
+translation = Vector3( -1.11, 1.65, 0.78 )
+scale = Vector3( 0.08, 0.16, 0.13 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 6 )
+
+[node name="HeadlampL" type="MeshInstance" parent="."]
+translation = Vector3( -0.66, 0.98, 2.015 )
+scale = Vector3( 0.31, 0.24, 0.055 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 8 )
+
+[node name="TailLampL" type="MeshInstance" parent="."]
+translation = Vector3( -0.72, 0.8, -2.017 )
+scale = Vector3( 0.23, 0.25, 0.055 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 7 )
+
+[node name="TireRRear" type="MeshInstance" parent="."]
+translation = Vector3( 0.94, 0.4, -1.25 )
+scale = Vector3( 0.76, 0.29, 0.76 )
+rotation_degrees = Vector3( 0, 0, 90 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 11 )
+material_override = SubResource( 4 )
+
+[node name="HubRRear" type="MeshInstance" parent="."]
+translation = Vector3( 1.1, 0.4, -1.25 )
+scale = Vector3( 0.37, 0.035, 0.37 )
+rotation_degrees = Vector3( 0, 0, 90 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 11 )
+material_override = SubResource( 6 )
+
+[node name="TireRFront" type="MeshInstance" parent="."]
+translation = Vector3( 0.94, 0.4, 1.25 )
+scale = Vector3( 0.76, 0.29, 0.76 )
+rotation_degrees = Vector3( 0, 0, 90 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 11 )
+material_override = SubResource( 4 )
+
+[node name="HubRFront" type="MeshInstance" parent="."]
+translation = Vector3( 1.1, 0.4, 1.25 )
+scale = Vector3( 0.37, 0.035, 0.37 )
+rotation_degrees = Vector3( 0, 0, 90 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 11 )
+material_override = SubResource( 6 )
+
+[node name="SideWindowRN1_29" type="MeshInstance" parent="."]
+translation = Vector3( 0.905, 1.66, -1.29 )
+scale = Vector3( 0.038, 0.61, 0.66 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 5 )
+
+[node name="SideWindowRN0_47" type="MeshInstance" parent="."]
+translation = Vector3( 0.905, 1.66, -0.47 )
+scale = Vector3( 0.038, 0.61, 0.66 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 5 )
+
+[node name="SideWindowR0_31" type="MeshInstance" parent="."]
+translation = Vector3( 0.905, 1.66, 0.31 )
+scale = Vector3( 0.038, 0.61, 0.66 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 5 )
+
+[node name="DoorSeamR" type="MeshInstance" parent="."]
+translation = Vector3( 0.925, 1.26, -0.1 )
+scale = Vector3( 0.018, 1.1, 0.025 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 3 )
+
+[node name="DoorHandleR" type="MeshInstance" parent="."]
+translation = Vector3( 0.94, 1.24, 0 )
+scale = Vector3( 0.045, 0.055, 0.16 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 6 )
+
+[node name="MirrorArmR" type="MeshInstance" parent="."]
+translation = Vector3( 1.01, 1.65, 0.77 )
+scale = Vector3( 0.23, 0.035, 0.04 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 3 )
+
+[node name="MirrorR" type="MeshInstance" parent="."]
+translation = Vector3( 1.11, 1.65, 0.78 )
+scale = Vector3( 0.08, 0.16, 0.13 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 6 )
+
+[node name="HeadlampR" type="MeshInstance" parent="."]
+translation = Vector3( 0.66, 0.98, 2.015 )
+scale = Vector3( 0.31, 0.24, 0.055 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 8 )
+
+[node name="TailLampR" type="MeshInstance" parent="."]
+translation = Vector3( 0.72, 0.8, -2.017 )
+scale = Vector3( 0.23, 0.25, 0.055 )
+rotation_degrees = Vector3( 0, 0, 0 )
+layers = 32
+cast_shadow = 0
+mesh = SubResource( 10 )
+material_override = SubResource( 7 )
+
