@@ -45,7 +45,7 @@ func constrain(pos, movement, delta):
 
 
 func prompt():
-	return "E   Снять трубку"
+	return Settings.prompt("interact", "Снять трубку")
 
 
 func interact(actor):
@@ -68,7 +68,7 @@ func interact(actor):
 	$Camera.make_current()
 	$ReceiverClick.play()
 	hint.visible = true
-	hint.text = "E   Положить трубку"
+	hint.text = Settings.prompt("interact", "Положить трубку")
 	set_process(true)
 
 
@@ -145,7 +145,7 @@ func _press(index):
 		hovered = -1
 		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 		_play(RING_TONE, -10.0)
-		hint.text = "Вызов  " + number + "       E   Положить трубку"
+		hint.text = tr("Вызов") + "  " + number + "       " + Settings.prompt("interact", "Положить трубку")
 
 
 func _update_camera(delta):
@@ -200,13 +200,13 @@ func _process(delta):
 		state = DIAL
 		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 		_play(DIAL_TONE, -15.0)
-		hint.text = "ЛКМ   Набрать 4 цифры       *   Очистить       #   Стереть       E   Положить трубку"
+		hint.text = tr("ЛКМ") + "   " + tr("Набрать 4 цифры") + "       *   " + tr("Очистить") + "       #   " + tr("Стереть") + "       " + Settings.prompt("interact", "Положить трубку")
 	elif state == RING:
 		wait -= delta
 		if wait <= 0.0:
 			state = TALK
 			_play(VOICE, -1.5)
-			hint.text = "На линии  " + number + "       E   Положить трубку"
+			hint.text = tr("На линии") + "  " + number + "       " + Settings.prompt("interact", "Положить трубку")
 	elif state == RETURN and lift == 0.0 and focus == 0.0:
 		player.camera.make_current()
 		$Receiver.transform = rest

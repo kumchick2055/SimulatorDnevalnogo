@@ -1,0 +1,180 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://map/laundry/ExtensionCable.obj" type="ArrayMesh" id=1]
+[ext_resource path="res://map/laundry/WasherLeadA.obj" type="ArrayMesh" id=2]
+[ext_resource path="res://map/laundry/WasherLeadB.obj" type="ArrayMesh" id=3]
+
+[sub_resource type="SpatialMaterial" id=1]
+albedo_color = Color( 0.75, 0.36, 0.095, 1 )
+roughness = 0.86
+
+[sub_resource type="SpatialMaterial" id=2]
+albedo_color = Color( 0.048, 0.047, 0.042, 1 )
+roughness = 0.78
+
+[sub_resource type="SpatialMaterial" id=3]
+albedo_color = Color( 0.66, 0.65, 0.59, 1 )
+roughness = 0.87
+
+[sub_resource type="SpatialMaterial" id=4]
+albedo_color = Color( 0.67, 0.19, 0.08, 1 )
+roughness = 0.6
+
+[sub_resource type="CubeMesh" id=5]
+size = Vector3( 1, 1, 1 )
+
+[sub_resource type="CylinderMesh" id=6]
+top_radius = 0.5
+bottom_radius = 0.5
+height = 1.0
+radial_segments = 12
+
+[node name="PowerExtension" type="Spatial"]
+
+[node name="MainCable" type="MeshInstance" parent="."]
+mesh = ExtResource( 1 )
+material_override = SubResource( 1 )
+cast_shadow = 0
+
+[node name="WasherCableA" type="MeshInstance" parent="."]
+mesh = ExtResource( 2 )
+material_override = SubResource( 2 )
+cast_shadow = 0
+
+[node name="WasherCableB" type="MeshInstance" parent="."]
+mesh = ExtResource( 3 )
+material_override = SubResource( 2 )
+cast_shadow = 0
+
+[node name="OutletInKiid" type="Spatial" parent="."]
+translation = Vector3( -20.18, 0.36, 2.64 )
+
+
+[node name="WallPlate" type="MeshInstance" parent="OutletInKiid"]
+translation = Vector3( 0, 0, 0.027 )
+scale = Vector3( 0.115, 0.115, 0.045 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 5 )
+material_override = SubResource( 3 )
+
+[node name="Socket" type="MeshInstance" parent="OutletInKiid"]
+translation = Vector3( 0, 0, 0.053 )
+scale = Vector3( 0.073, 0.022, 0.073 )
+rotation_degrees = Vector3( 90, 0, 0 )
+mesh = SubResource( 6 )
+material_override = SubResource( 2 )
+
+[node name="MainPlug" type="MeshInstance" parent="OutletInKiid"]
+translation = Vector3( 0, 0, 0.089 )
+scale = Vector3( 0.06, 0.062, 0.06 )
+rotation_degrees = Vector3( 90, 0, 0 )
+mesh = SubResource( 6 )
+material_override = SubResource( 2 )
+
+[node name="CableSleeve" type="MeshInstance" parent="OutletInKiid"]
+translation = Vector3( 0, -0.026, 0.115 )
+scale = Vector3( 0.025, 0.045, 0.025 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 6 )
+material_override = SubResource( 2 )
+
+[node name="ExtensionStrip" type="Spatial" parent="."]
+translation = Vector3( -24.55, 0.04, -7.73 )
+
+[node name="Casing" type="MeshInstance" parent="ExtensionStrip"]
+translation = Vector3( 0, 0, 0 )
+scale = Vector3( 0.42, 0.065, 0.115 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 5 )
+material_override = SubResource( 3 )
+
+[node name="Base" type="MeshInstance" parent="ExtensionStrip"]
+translation = Vector3( 0, -0.033, 0 )
+scale = Vector3( 0.43, 0.017, 0.12 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 5 )
+material_override = SubResource( 2 )
+
+[node name="RecessA" type="MeshInstance" parent="ExtensionStrip"]
+translation = Vector3( -0.06, 0.033, 0 )
+scale = Vector3( 0.085, 0.015, 0.085 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 6 )
+material_override = SubResource( 2 )
+
+[node name="PlugA" type="MeshInstance" parent="ExtensionStrip"]
+translation = Vector3( -0.06, 0.056, 0 )
+scale = Vector3( 0.054, 0.05, 0.052 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 6 )
+material_override = SubResource( 2 )
+
+[node name="RecessB" type="MeshInstance" parent="ExtensionStrip"]
+translation = Vector3( 0.06, 0.033, 0 )
+scale = Vector3( 0.085, 0.015, 0.085 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 6 )
+material_override = SubResource( 2 )
+
+[node name="PlugB" type="MeshInstance" parent="ExtensionStrip"]
+translation = Vector3( 0.06, 0.056, 0 )
+scale = Vector3( 0.054, 0.05, 0.052 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 6 )
+material_override = SubResource( 2 )
+
+[node name="UnusedSocket" type="MeshInstance" parent="ExtensionStrip"]
+translation = Vector3( -0.163, 0.031, 0 )
+scale = Vector3( 0.075, 0.012, 0.075 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 6 )
+material_override = SubResource( 2 )
+
+[node name="Hole1" type="MeshInstance" parent="ExtensionStrip"]
+translation = Vector3( -0.179, 0.038, 0 )
+scale = Vector3( 0.009, 0.008, 0.009 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 6 )
+material_override = SubResource( 3 )
+
+[node name="Hole2" type="MeshInstance" parent="ExtensionStrip"]
+translation = Vector3( -0.14700000000000002, 0.038, 0 )
+scale = Vector3( 0.009, 0.008, 0.009 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 6 )
+material_override = SubResource( 3 )
+
+[node name="Switch" type="MeshInstance" parent="ExtensionStrip"]
+translation = Vector3( 0.164, 0.036, 0 )
+scale = Vector3( 0.035, 0.014, 0.051 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 5 )
+material_override = SubResource( 4 )
+
+[node name="CableGland" type="MeshInstance" parent="ExtensionStrip"]
+translation = Vector3( 0.207, 0, 0 )
+scale = Vector3( 0.034, 0.036, 0.038 )
+rotation_degrees = Vector3( 0, 0, 90 )
+mesh = SubResource( 6 )
+material_override = SubResource( 2 )
+
+[node name="WasherPlugA" type="Spatial" parent="."]
+translation = Vector3( -25.95, 0.13, -8.39 )
+
+[node name="Plug" type="MeshInstance" parent="WasherPlugA"]
+translation = Vector3( 0, 0, 0 )
+scale = Vector3( 0.044, 0.045, 0.045 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 5 )
+material_override = SubResource( 2 )
+
+[node name="WasherPlugB" type="Spatial" parent="."]
+translation = Vector3( -25.17, 0.13, -8.39 )
+
+[node name="Plug" type="MeshInstance" parent="WasherPlugB"]
+translation = Vector3( 0, 0, 0 )
+scale = Vector3( 0.044, 0.045, 0.045 )
+rotation_degrees = Vector3( 0, 0, 0 )
+mesh = SubResource( 5 )
+material_override = SubResource( 2 )
+

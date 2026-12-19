@@ -31,6 +31,8 @@ var blink_time = 0.0
 var blink_duration = 0.0
 
 var sensitivity = 1.0
+var invert_y = false
+var motion_blur_enabled = true
 var velocity = Vector3.ZERO
 var step_phase = 0.75
 var step_index = 0
@@ -47,6 +49,7 @@ var start_yaw = 0.0
 var start_pitch = 0.0
 var drink_time = 0.0
 var energy_cans = 0
+var held_laundry = null
 var holding_can = false
 var can_lift = 0.0
 var energy_left = 0.0
@@ -92,6 +95,10 @@ func turn_yaw(angle):
 	transform.basis = Basis(Vector3.UP, rotation.y + angle)
 
 
+func can_carry_laundry():
+	return not held_laundry and not holding_can and drink_time == 0.0 and not phone and not duty_sheet and not grip.holding and not sleeping
+
+
 func _unhandled_input(event):
 	if duty_sheet:
 		duty_sheet.handle_input(event)
@@ -103,10 +110,14 @@ func _unhandled_input(event):
 	if peephole.active:
 		peephole.handle_input(event)
 		return
-	if not phone and not grip.holding and drink_time == 0.0 and (not seat or (sitting and seat_progress == 1.0)):
-		if (event.is_action_pressed("energy_slot") or (event is InputEventKey and event.scancode == KEY_KP_1 and event.pressed and not event.echo)) and energy_cans > 0:
+	if held_laundry and event.is_action_pressed("use_item"):
+		held_laundry.request_throw()
+		get_tree().set_input_as_handled()
+		return
+	if not held_laundry and not phone and not grip.holding and drink_time == 0.0 and (not seat or (sitting and seat_progress == 1.0)):
+		if event.is_action_pressed("energy_slot") and energy_cans > 0:
 			holding_can = not holding_can
-		elif holding_can and event is InputEventMouseButton and event.pressed and event.button_index == BUTTON_LEFT:
+		elif holding_can and event.is_action_pressed("use_item"):
 			holding_can = false
 			energy_cans -= 1
 			drink_time = DRINK_CLIP.length
@@ -120,6 +131,8 @@ func _unhandled_input(event):
 		if seat and seat_progress < 1.0:
 			return
 		var motion = event.relative * deg2rad(0.1 * sensitivity)
+		if invert_y:
+			motion.y = -motion.y
 		if seat:
 			var yaw = camera.rotation.y
 			camera.rotation.y = clamp(yaw - motion.x, -SEATED_YAW, SEATED_YAW)
@@ -144,7 +157,7 @@ func _process(delta):
 	var fatigue = 1.0 - smoothstep(0.0, 0.34, alertness)
 	drowsiness = move_toward(drowsiness, fatigue, delta / 0.85)
 	_update_blink(delta)
-	var sweep = (look_motion * (0.008 / max(delta, 0.001))).limit_length(0.065)
+	var sweep = (look_motion * (0.008 / max(delta, 0.001))).limit_length(0.065) if motion_blur_enabled else Vector2.ZERO
 	look_motion = Vector2.ZERO
 	blur.visible = (drowsiness > 0.0 or sweep.length_squared() > 0.000002) and sleep_fade < 1.0
 	if blur.visible:
@@ -275,8 +288,8 @@ func _physics_process(delta):
 		var can_sleep = settled and alertness < 0.995
 		$Effects/Prompt.visible = settled
 		if settled:
-			var action = hit.collider.prompt() if can_dial or can_read else "E   Встать"
-			$Effects/Prompt.text = action + ("      Z   Задремать" if can_sleep else "")
+			var action = hit.collider.prompt() if can_dial or can_read else Settings.prompt("interact", "Встать")
+			$Effects/Prompt.text = action + ("      " + Settings.prompt("sleep", "Задремать") if can_sleep else "")
 		if can_sleep and rest_pressed:
 			_set_sleep(true)
 			return
@@ -288,30 +301,33 @@ func _physics_process(delta):
 		_update_seat(delta)
 		return
 	if at_phone and not hit.collider.in_reach(self):
-		$Effects/Prompt.text = "Подойдите ближе к телефону"
+		$Effects/Prompt.text = tr("Подойдите ближе к телефону")
 		$Effects/Prompt.show()
 		if use_pressed:
 			lean_right = true
 		_move(delta)
 		return
 	if at_sheet and not hit.collider.in_reach(self):
-		$Effects/Prompt.text = "Подойдите ближе к листу"
+		$Effects/Prompt.text = tr("Подойдите ближе к листу")
 		$Effects/Prompt.show()
 		_move(delta)
 		return
 	if hit and hit.collider.is_in_group("drawer"):
 		hit.collider = hit.collider.get_parent().get_parent()
 	peephole.aim(hit)
+	if hit and hit.collider.has_method("remove_laundry") and drink_time <= 0.0:
+		if Input.is_action_just_pressed("laundry_remove"):
+			hit.collider.remove_laundry(self)
 	if hit and hit.collider.has_method("prompt"):
-		$Effects/Prompt.text = hit.collider.prompt()
+		$Effects/Prompt.text = hit.collider.prompt_for(self) if hit.collider.has_method("prompt_for") else hit.collider.prompt()
 		$Effects/Prompt.visible = not $Effects/Prompt.text.empty()
 	elif peephole.hole:
-		$Effects/Prompt.text = "E   Посмотреть в глазок"
+		$Effects/Prompt.text = Settings.prompt("interact", "Посмотреть в глазок")
 	elif locked_door:
-		$Effects/Prompt.text = "E   Проверить ручку"
+		$Effects/Prompt.text = Settings.prompt("interact", "Проверить ручку")
 		$Effects/Prompt.show()
 	elif hit and hit.collider.is_in_group("duty_chair") and is_on_floor():
-		$Effects/Prompt.text = "E   Сесть на стул"
+		$Effects/Prompt.text = Settings.prompt("interact", "Сесть на стул")
 		$Effects/Prompt.show()
 	if drink_time > 0.0:
 		$Effects/Prompt.hide()
@@ -415,7 +431,7 @@ func _update_energy(delta):
 			energy_left = 30.0
 	$Effects/Energy.visible = energy_left > 0 and not peephole.active and not sleeping
 	if $Effects/Energy.visible:
-		$Effects/Energy.text = "Бег +20%%   ·   %d с" % int(ceil(energy_left))
+		$Effects/Energy.text = tr("Бег +20%%   ·   %d с") % int(ceil(energy_left))
 
 
 func _update_seat(delta):
@@ -453,3 +469,58 @@ func _update_steps(distance, delta):
 		footsteps.pitch_scale = 1.0 + running * 0.08
 		footsteps.play()
 		step_index = (step_index + 1) % STEPS.size()
+
+func save_state():
+	return {
+		"transform": global_transform, "camera_rotation": camera.rotation,
+		"velocity": velocity, "crouch_progress": crouch_progress,
+		"alertness": alertness, "energy_cans": energy_cans,
+		"energy_left": energy_left, "holding_can": holding_can,
+		"drink_time": drink_time, "can_lift": can_lift,
+		"flashlight": flashlight.equipped, "flashlight_progress": flashlight.progress,
+		"seat": str(get_parent().get_path_to(seat)) if is_instance_valid(seat) else "",
+		"standing_position": standing_position, "sitting": sitting,
+		"seat_progress": seat_progress, "start_yaw": start_yaw,
+		"start_pitch": start_pitch, "sleeping": sleeping, "sleep_fade": sleep_fade
+	}
+
+
+func restore_state(data):
+	global_transform = data.get("transform", global_transform)
+	camera.rotation = data.get("camera_rotation", Vector3.ZERO)
+	camera.rotation.z = 0.0
+	velocity = data.get("velocity", Vector3.ZERO)
+	crouch_progress = clamp(float(data.get("crouch_progress", 0.0)), 0.0, 1.0)
+	crouch = smoothstep(0.0, 1.0, crouch_progress)
+	var drop = CROUCH_DROP * crouch
+	capsule.shape.height = standing_height - drop
+	capsule.translation.y = standing_center - drop * 0.5
+	rest_position.y = standing_eye - drop
+	alertness = clamp(float(data.get("alertness", alertness)), 0.0, 1.0)
+	energy_cans = max(0, int(data.get("energy_cans", 0)))
+	energy_left = max(0.0, float(data.get("energy_left", 0.0)))
+	holding_can = data.get("holding_can", false) and energy_cans > 0
+	drink_time = clamp(float(data.get("drink_time", 0.0)), 0.0, DRINK_CLIP.length)
+	can_lift = clamp(float(data.get("can_lift", 0.0)), 0.0, 1.0)
+	var seat_path = str(data.get("seat", ""))
+	seat = get_parent().get_node_or_null(NodePath(seat_path)) if not seat_path.empty() else null
+	if seat:
+		standing_position = data.get("standing_position", global_transform.origin)
+		sitting = data.get("sitting", true)
+		seat_progress = clamp(float(data.get("seat_progress", 1.0)), 0.0, 1.0)
+		start_yaw = float(data.get("start_yaw", rotation.y))
+		start_pitch = float(data.get("start_pitch", camera.rotation.x))
+		_set_sleep(data.get("sleeping", false))
+		sleep_fade = clamp(float(data.get("sleep_fade", 0.0)), 0.0, 1.0)
+	else:
+		turn_yaw(camera.rotation.y)
+		camera.rotation.y = 0.0
+	camera.translation = rest_position
+	camera.translation.y -= (0.46 - CROUCH_DROP * crouch) * smoothstep(0.0, 1.0, seat_progress)
+	camera.make_current()
+	flashlight.equipped = data.get("flashlight", false)
+	flashlight.progress = clamp(float(data.get("flashlight_progress", 0.0)), 0.0, 1.0)
+	flashlight.visible = flashlight.progress >= flashlight.SWITCH_POINT
+	flashlight.global_transform = camera.global_transform.translated(flashlight.LIGHT_OFFSET)
+	flashlight.update_pose(0.0, Vector3.ZERO)
+	drowsiness = 1.0 - smoothstep(0.0, 0.34, alertness)

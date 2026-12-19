@@ -1,0 +1,92 @@
+[gd_resource type="Theme" load_steps=14 format=2]
+
+[ext_resource path="res://PT_Sans-Web-Regular.ttf" type="DynamicFontData" id=1]
+
+[sub_resource type="DynamicFont" id=5]
+size = 28
+font_data = ExtResource( 1 )
+
+[sub_resource type="StyleBoxFlat" id=10]
+bg_color = Color( 0, 0, 0, 0 )
+border_width_left = 3
+border_color = Color( 0.93, 0.74, 0.42, 1 )
+
+[sub_resource type="StyleBoxFlat" id=8]
+content_margin_left = 18.0
+content_margin_right = 16.0
+content_margin_top = 3.0
+content_margin_bottom = 3.0
+bg_color = Color( 0.77, 0.68, 0.46, 0.12 )
+border_width_left = 3
+border_color = Color( 0.93, 0.74, 0.42, 1 )
+
+[sub_resource type="StyleBoxFlat" id=7]
+content_margin_left = 18.0
+content_margin_right = 16.0
+content_margin_top = 3.0
+content_margin_bottom = 3.0
+bg_color = Color( 0.07, 0.085, 0.065, 0.12 )
+border_width_left = 3
+border_color = Color( 0.55, 0.56, 0.48, 0.35 )
+
+[sub_resource type="StyleBoxFlat" id=9]
+content_margin_left = 18.0
+content_margin_right = 16.0
+content_margin_top = 3.0
+content_margin_bottom = 3.0
+bg_color = Color( 0.75, 0.58, 0.25, 0.25 )
+border_width_left = 3
+border_color = Color( 0.98, 0.8, 0.5, 1 )
+
+[sub_resource type="Gradient" id=14]
+colors = PoolColorArray( 0.76, 0.77, 0.69, 1, 0.76, 0.77, 0.69, 1 )
+
+[sub_resource type="GradientTexture2D" id=15]
+gradient = SubResource( 14 )
+width = 9
+height = 20
+
+[sub_resource type="Gradient" id=16]
+colors = PoolColorArray( 1, 0.86, 0.6, 1, 1, 0.86, 0.6, 1 )
+
+[sub_resource type="GradientTexture2D" id=17]
+gradient = SubResource( 16 )
+width = 9
+height = 20
+
+[sub_resource type="StyleBoxFlat" id=12]
+content_margin_top = 3.0
+content_margin_bottom = 3.0
+bg_color = Color( 0.88, 0.7, 0.42, 1 )
+
+[sub_resource type="StyleBoxFlat" id=11]
+content_margin_top = 3.0
+content_margin_bottom = 3.0
+bg_color = Color( 0.35, 0.36, 0.33, 1 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 19
+font_data = ExtResource( 1 )
+
+[resource]
+default_font = SubResource( 6 )
+Button/colors/font_color = Color( 0.79, 0.8, 0.74, 1 )
+Button/colors/font_color_focus = Color( 1, 0.88, 0.65, 1 )
+Button/colors/font_color_hover = Color( 1, 0.88, 0.65, 1 )
+Button/colors/font_color_pressed = Color( 1, 0.94, 0.8, 1 )
+Button/fonts/font = SubResource( 5 )
+Button/styles/focus = SubResource( 10 )
+Button/styles/hover = SubResource( 8 )
+Button/styles/normal = SubResource( 7 )
+Button/styles/pressed = SubResource( 9 )
+HSlider/icons/grabber = SubResource( 15 )
+HSlider/icons/grabber_highlight = SubResource( 17 )
+HSlider/styles/grabber_area = SubResource( 12 )
+HSlider/styles/grabber_area_highlight = SubResource( 12 )
+HSlider/styles/slider = SubResource( 11 )
+OptionButton/colors/font_color = Color( 0.9, 0.9, 0.82, 1 )
+OptionButton/fonts/font = SubResource( 6 )
+OptionButton/styles/focus = SubResource( 10 )
+OptionButton/styles/hover = SubResource( 8 )
+OptionButton/styles/normal = SubResource( 7 )
+OptionButton/styles/pressed = SubResource( 9 )

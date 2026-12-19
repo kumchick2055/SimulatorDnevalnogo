@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://map/posters/PosterBackground.png" type="Texture" id=1]
+[ext_resource path="res://PT_Sans-Web-Regular.ttf" type="DynamicFontData" id=2]
+
+[sub_resource type="DynamicFont" id=1]
+size = 44
+outline_size = 1
+outline_color = Color( 0.96, 0.94, 0.86, 1 )
+font_data = ExtResource( 2 )
+
+[node name="PosterPrint" type="Control"]
+margin_right = 1170.0
+margin_bottom = 1345.0
+mouse_filter = 2
+
+[node name="Background" type="TextureRect" parent="."]
+margin_right = 1170.0
+margin_bottom = 1345.0
+mouse_filter = 2
+texture = ExtResource( 1 )
+expand = true
+
+[node name="Heading" type="Label" parent="."]
+margin_left = 90.0
+margin_top = 105.0
+margin_right = 1080.0
+margin_bottom = 235.0
+mouse_filter = 2
+custom_fonts/font = SubResource( 1 )
+custom_colors/font_color = Color( 0.96, 0.94, 0.86, 1 )
+custom_constants/line_spacing = 5
+text = "ФЕДЕРАЛЬНАЯ СЛУЖБА ДИВАННЫХ ВОЙСК\nРЕСПУБЛИКИ БЭГШМУТОВСК"
+align = 1
+valign = 1

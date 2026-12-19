@@ -16,12 +16,12 @@ func _ready():
 
 func prompt():
 	if not opened:
-		return "E   Открыть тумбочку"
+		return Settings.prompt("interact", "Открыть тумбочку")
 	if slide < 1.0:
 		return ""
 	if stocked:
-		return "E   Забрать энергетик"
-	return "E   Закрыть тумбочку"
+		return Settings.prompt("interact", "Забрать энергетик")
+	return Settings.prompt("interact", "Закрыть тумбочку")
 
 
 func interact(player):
@@ -47,3 +47,15 @@ func _physics_process(delta):
 	$Drawer.translation.z = smoothstep(0.0, 1.0, slide) * 0.345
 	if slide == target:
 		set_physics_process(false)
+
+func save_state():
+	return {"stocked": stocked, "opened": opened, "slide": slide}
+
+
+func restore_state(data, _player):
+	stocked = data.get("stocked", stocked)
+	opened = data.get("opened", false)
+	slide = clamp(float(data.get("slide", 0.0)), 0.0, 1.0)
+	$Drawer/Can.visible = stocked
+	$Drawer.translation.z = smoothstep(0.0, 1.0, slide) * 0.345
+	set_physics_process(slide != (1.0 if opened else 0.0))

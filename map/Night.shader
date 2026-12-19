@@ -43,14 +43,19 @@ float stars(vec2 p, float radius) {
     return (core + 0.055*exp(-dot(d,d)*28.0))*pow(power, 7.0);
 }
 
-// A layered pine silhouette with uneven branch tips.
-float pines(vec2 uv, float seed) {
+// Slender trunks and irregular, rounded crowns in the distant tree line.
+float birches(vec2 uv, float seed) {
     float id = floor(uv.x);
-    float h = 0.32 + hash(vec2(id,seed))*0.66;
+    float h = 0.42 + hash(vec2(id,seed))*0.61;
     float y = uv.y / h;
-    float x = abs(fract(uv.x)-0.5);
-    float width = (1.0-y)*(0.32+0.16*fract(y*5.0)) + 0.045*hash(vec2(id,floor(y*70.0)));
-    return (1.0-smoothstep(width-0.02,width+0.02,x))*step(y,1.0);
+    float x = fract(uv.x)-0.5;
+    float offset = (hash(vec2(id,seed+7.0))-0.5)*0.20;
+    float ragged = 0.06*(noise2d(vec2(uv.x*21.0,y*28.0))-0.5);
+    float main_crown = length(vec2((x-offset)/0.31,(y-0.72)/0.30));
+    float side_crown = length(vec2((x+0.13-offset)/0.22,(y-0.55)/0.22));
+    float foliage = 1.0 - smoothstep(0.94+ragged,1.02+ragged,min(main_crown,side_crown));
+    float trunk = (1.0-smoothstep(0.026,0.042,abs(x-offset*y)))*step(y,0.78)*step(-0.15,y);
+    return max(foliage,trunk);
 }
 
 void fragment() {
@@ -81,7 +86,7 @@ void fragment() {
         float ridge = 0.018 + layers(vec2(az*6.0,16.0))*0.095;
         sky = mix(sky,vec3(0.018,0.034,0.088),1.0-smoothstep(ridge,ridge+0.003,h));
         vec2 forest = vec2(az*28.0,(h+0.022)*8.0);
-        float trees = max(pines(forest,8.0),pines(forest+vec2(0.47,0.18),4.0));
+        float trees = max(birches(forest,8.0),birches(forest+vec2(0.47,0.18),4.0));
         sky = mix(sky,vec3(0.004,0.009,0.025),trees);
         vec2 lights = vec2(az*18.0,h*19.0);
         vec2 delta = fract(lights)-0.5;

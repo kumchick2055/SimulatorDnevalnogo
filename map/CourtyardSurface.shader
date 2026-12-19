@@ -1,8 +1,13 @@
 shader_type spatial;
 
-uniform sampler2D wear;
-uniform vec4 tint : hint_color = vec4(0.45,0.43,0.39,1.0);
-uniform int masonry = 0;
+uniform sampler2D albedo_texture : hint_albedo;
+uniform vec4 tint : hint_color = vec4(1.0);
+uniform vec2 texture_period = vec2(2.0);
+uniform vec4 uv_region = vec4(0.0, 0.0, 1.0, 1.0);
+uniform float texture_strength : hint_range(0.0, 1.0) = 1.0;
+uniform float roughness : hint_range(0.0, 1.0) = 0.9;
+uniform float metallic : hint_range(0.0, 1.0) = 0.0;
+uniform float emission_strength = 0.06;
 varying vec3 world_pos;
 varying vec3 world_normal;
 
@@ -13,17 +18,17 @@ void vertex() {
 
 void fragment() {
 	vec2 uv = world_normal.y > 0.6 ? world_pos.xz : (world_normal.z > 0.6 ? world_pos.xy : world_pos.zy);
-	vec3 aging = texture(wear, uv / 3.2).rgb;
-	float broad = texture(wear, uv / 8.0).r;
-	vec3 color = tint.rgb * (0.62 + 0.51 * aging.r + 0.25 * broad);
-	if (masonry == 1) {
-		vec2 grid = vec2(uv.x / 0.38 + 0.5 * mod(floor(uv.y / 0.16),2.0), uv.y / 0.16);
-		vec2 edges = min(fract(grid), 1.0-fract(grid));
-		vec2 aa = max(fwidth(grid),vec2(0.001));
-		float brick = smoothstep(0.022-aa.x,0.022+aa.x,edges.x) * smoothstep(0.04-aa.y,0.04+aa.y,edges.y);
-		color *= mix(0.74,1.0,brick);
+	// Mapping in metres keeps the texture scale consistent across differently sized meshes.
+	uv.y = -uv.y;
+	uv /= texture_period;
+	vec2 sample_uv = uv;
+	if (uv_region.z < 1.0 || uv_region.w < 1.0) {
+		sample_uv = uv_region.xy + fract(uv) * uv_region.zw;
 	}
+	vec3 detail = textureGrad(albedo_texture, sample_uv, dFdx(uv) * uv_region.zw, dFdy(uv) * uv_region.zw).rgb;
+	vec3 color = tint.rgb * mix(vec3(1.0), detail, texture_strength);
 	ALBEDO = color;
-	EMISSION = color * 0.035;
-	ROUGHNESS = 0.88;
+	ROUGHNESS = roughness;
+	METALLIC = metallic;
+	EMISSION = color * emission_strength;
 }

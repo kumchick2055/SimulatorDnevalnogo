@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+type="Mesh"
+path="res://.import/WasherGlass.obj-54d47d220f49ded8e7b92e347b94e4ed.mesh"
+
+[deps]
+
+files=[ "res://.import/WasherGlass.obj-54d47d220f49ded8e7b92e347b94e4ed.mesh" ]
+
+source_file="res://map/laundry/WasherGlass.obj"
+dest_files=[ "res://.import/WasherGlass.obj-54d47d220f49ded8e7b92e347b94e4ed.mesh", "res://.import/WasherGlass.obj-54d47d220f49ded8e7b92e347b94e4ed.mesh" ]
+
+[params]
+
+scale_mesh=Vector3( 1, 1, 1 )
+offset_mesh=Vector3( 0, 0, 0 )
+optimize_mesh_flags=4286
+generate_tangents=true
+vertex_cache_optimization=true
+octahedral_compression=true

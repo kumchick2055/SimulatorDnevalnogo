@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=2]
+
+[ext_resource path="res://map/Surface.shader" type="Shader" id=1]
+[ext_resource path="res://map/wear.png" type="Texture" id=2]
+[ext_resource path="res://map/timber.png" type="Texture" id=3]
+
+[ext_resource path="res://map/exterior/textures/plasterwall013a.png" type="Texture" id=4]
+
+[resource]
+shader = ExtResource( 1 )
+shader_param/tint = Vector3( 1, 1, 1 )
+shader_param/surface = 0
+shader_param/wear = ExtResource( 2 )
+shader_param/timber = ExtResource( 3 )
+shader_param/exterior_plaster = ExtResource( 4 )
+shader_param/exterior_normal = Vector3( 0, 0, 1 )

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+type="Mesh"
+path="res://.import/WasherLeadA.obj-5a72ffa1edf22b37783e43d8cb0a8679.mesh"
+
+[deps]
+
+files=[ "res://.import/WasherLeadA.obj-5a72ffa1edf22b37783e43d8cb0a8679.mesh" ]
+
+source_file="res://map/laundry/WasherLeadA.obj"
+dest_files=[ "res://.import/WasherLeadA.obj-5a72ffa1edf22b37783e43d8cb0a8679.mesh", "res://.import/WasherLeadA.obj-5a72ffa1edf22b37783e43d8cb0a8679.mesh" ]
+
+[params]
+
+scale_mesh=Vector3( 1, 1, 1 )
+offset_mesh=Vector3( 0, 0, 0 )
+optimize_mesh_flags=4286
+generate_tangents=true
+vertex_cache_optimization=true
+octahedral_compression=true

@@ -36,7 +36,7 @@ func aim(leaf):
 	if not candidate:
 		_release()
 		return
-	hint.text = "Зажмите E  ·  Двигайте мышь вверх или вниз"
+	hint.text = tr("Зажмите %s  ·  Двигайте мышь вверх или вниз") % Settings.key_label("interact")
 	if Input.is_action_just_pressed("interact"):
 		last_released = null
 		holding = true
@@ -72,7 +72,7 @@ func _physics_process(delta):
 		var amount = smoothstep(0.73, 1.0, reach)
 		door.depress(amount)
 		var opening = door.pull_direction(side) > 0
-		hint.text = "S / мышь вниз — открыть     W / вверх — закрыть" if opening else "W / мышь вверх — открыть     S / вниз — закрыть"
+		hint.text = (tr("%s / мышь вниз — открыть     %s / вверх — закрыть") % [Settings.key_label("move_back"), Settings.key_label("move_forward")]) if opening else (tr("%s / мышь вверх — открыть     %s / вниз — закрыть") % [Settings.key_label("move_forward"), Settings.key_label("move_back")])
 		if reach == 1.0:
 			var change = clamp(pull, -delta * 2.4, delta * 2.4)
 			var before = door.progress

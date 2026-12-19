@@ -1,8 +1,12 @@
 shader_type spatial;
 uniform sampler2D wear;
+uniform sampler2D outer_concrete : hint_albedo;
+uniform bool exterior_slab = false;
 varying vec3 world_pos;
+varying vec3 world_normal;
 void vertex() {
     world_pos = (WORLD_MATRIX * vec4(VERTEX, 1.0)).xyz;
+    world_normal = normalize(mat3(WORLD_MATRIX)*NORMAL);
 }
 void fragment() {
     vec2 grid = world_pos.xz / 0.6;
@@ -24,4 +28,10 @@ void fragment() {
     ALBEDO = mix(vec3(0.082,0.085,0.067),base,cover);
     ROUGHNESS = 0.46+0.16*dirt+0.14*grit.r;
     SPECULAR = 0.23;
+    if (exterior_slab && world_normal.y < 0.5) {
+        vec2 uv = abs(world_normal.y) > 0.6 ? world_pos.xz : (abs(world_normal.z) > 0.6 ? world_pos.xy : world_pos.zy);
+        ALBEDO = texture(outer_concrete, uv / 2.8).rgb;
+        ROUGHNESS = 0.93;
+        EMISSION = ALBEDO * 0.06;
+    }
 }

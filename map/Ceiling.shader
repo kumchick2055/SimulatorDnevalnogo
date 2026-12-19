@@ -1,10 +1,15 @@
 shader_type spatial;
 
 uniform sampler2D speckle;
+uniform sampler2D roof_texture : hint_albedo;
 varying vec2 world_xz;
+varying vec3 world_pos;
+varying vec3 world_normal;
 
 void vertex() {
-    world_xz = (WORLD_MATRIX * vec4(VERTEX, 1.0)).xz;
+    world_pos = (WORLD_MATRIX * vec4(VERTEX, 1.0)).xyz;
+    world_xz = world_pos.xz;
+    world_normal = normalize(mat3(WORLD_MATRIX)*NORMAL);
 }
 
 void fragment() {
@@ -26,4 +31,11 @@ void fragment() {
     ALBEDO = vec3(1.0,0.998,0.96)*mix(brightness,0.65,fade);
     ROUGHNESS = mix(0.48,0.94,panel);
     SPECULAR = 0.17;
+    if (world_normal.y > -0.5) {
+        vec2 uv = world_normal.y > 0.6 ? world_xz : (abs(world_normal.z) > 0.6 ? world_pos.xy : world_pos.zy);
+        ALBEDO = texture(roof_texture, uv / 3.2).rgb;
+        ROUGHNESS = 0.8;
+        METALLIC = 0.2;
+        EMISSION = ALBEDO * 0.08;
+    }
 }

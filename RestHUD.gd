@@ -36,25 +36,34 @@ func _draw():
 	if player.sleeping:
 		var center = (rect_size * 0.5).round()
 		draw_rect(Rect2(Vector2.ZERO,rect_size),Color(0.022,0.038,0.064,0.86*player.sleep_fade))
-		_label(small,center+Vector2(0,-82),"СОН    × %d" % int(player.clock.rate),color,true)
+		_label(small,center+Vector2(0,-82),tr("СОН    × %d") % int(player.clock.rate),color,true)
 		_label(large,center+Vector2(0,-12),player.clock.time_text,LIGHT,true)
 		width = 256
 		pos = center + Vector2(-width/2,36)
-		_label(small,center+Vector2(0,106),"Z    Проснуться",LIGHT,true)
+		_label(small,center+Vector2(0,106),Settings.prompt("sleep", "Проснуться"),LIGHT,true)
 	var percent = "%d %%" % int(round(level * 100))
-	_label(small,pos,"Бодрость",LIGHT)
+	_label(small,pos,tr("Бодрость"),LIGHT)
 	_label(small,pos+Vector2(width-small.get_string_size(percent).x,0),percent,color)
 	draw_rect(Rect2(pos+Vector2(-1,9),Vector2(width+2,8)),SHADOW)
 	draw_rect(Rect2(pos+Vector2(0,10),Vector2(width,6)),Color("39444a"))
 	draw_rect(Rect2(pos+Vector2(0,10),Vector2(round(width*level),6)),color)
 	if not player.sleeping and level < 0.2:
-		_label(small,pos-Vector2(0,30),"Нужен сон или энергетик",color)
+		_label(small,pos-Vector2(0,30),tr("Нужен сон или энергетик"),color)
 	if not player.sleeping and (player.energy_cans > 0 or player.drink_time > 0.0):
-		var slot = Vector2(rect_size.x-212,rect_size.y-56)
+		var key = Settings.key_label("energy_slot")
+		var description = tr("Энергетик  × %d") % player.energy_cans
+		var key_width = max(26, small.get_string_size(key).x + 10)
+		var slot_width = max(224, key_width + small.get_string_size(description).x + 28)
+		var slot = Vector2(rect_size.x-slot_width-28,rect_size.y-56)
 		var ink = Color("c5ee60") if player.holding_can else LIGHT
-		draw_rect(Rect2(slot,Vector2(184,36)),Color(0.025,0.036,0.042,0.84))
-		draw_rect(Rect2(slot+Vector2(5,5),Vector2(26,26)),ink,false,1)
-		_label(small,slot+Vector2(18,24),"1",ink,true)
-		_label(small,slot+Vector2(43,24),"Энергетик  × %d" % player.energy_cans,ink)
+		draw_rect(Rect2(slot,Vector2(slot_width,36)),Color(0.025,0.036,0.042,0.84))
+		draw_rect(Rect2(slot+Vector2(5,5),Vector2(key_width,26)),ink,false,1)
+		_label(small,slot+Vector2(5+key_width/2,24),key,ink,true)
+		_label(small,slot+Vector2(key_width+16,24),description,ink)
 		if player.holding_can:
-			_label(small,slot+Vector2(92,-10),"ЛКМ   Выпить",ink,true)
+			_label(small,slot+Vector2(slot_width/2,-10),Settings.prompt("use_item", "Выпить"),ink,true)
+	if not player.sleeping and player.held_laundry:
+		var offset = 106 if player.energy_cans > 0 or player.drink_time > 0.0 else 56
+		var slot = Vector2(rect_size.x-252,rect_size.y-offset)
+		draw_rect(Rect2(slot,Vector2(224,36)),Color(0.025,0.036,0.042,0.84))
+		_label(small,slot+Vector2(112,24),Settings.prompt("use_item", "Бросить вещь"),LIGHT,true)

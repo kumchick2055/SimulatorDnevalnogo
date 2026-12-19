@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://map/laundry/LaundryItem.gd" type="Script" id=1]
+[ext_resource path="res://map/meshes/Uniform.mesh" type="ArrayMesh" id=2]
+[ext_resource path="res://audio/source/npc/metropolice/gear2.wav" type="AudioStream" id=3]
+
+[sub_resource type="BoxShape" id=1]
+extents = Vector3( 0.109, 0.054, 0.097 )
+
+[sub_resource type="PhysicsMaterial" id=2]
+friction = 0.9
+bounce = 0.08
+
+[node name="LaundryItem" type="RigidBody" groups=["laundry_item"]]
+collision_layer = 2
+collision_mask = 3
+mode = 1
+mass = 0.42
+physics_material_override = SubResource( 2 )
+continuous_cd = true
+contacts_reported = 4
+contact_monitor = true
+linear_damp = 0.20
+angular_damp = 0.58
+script = ExtResource( 1 )
+
+[node name="Clothes" type="MeshInstance" parent="."]
+translation = Vector3( 0, -0.34808, 0 )
+scale = Vector3( 0.65, 0.65, 0.65 )
+mesh = ExtResource( 2 )
+
+[node name="Collision" type="CollisionShape" parent="."]
+shape = SubResource( 1 )
+
+[node name="Impact" type="AudioStreamPlayer3D" parent="."]
+unit_size = 1.0
+max_distance = 8.0
+
+[node name="Rustle" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource( 3 )
+unit_db = -12.0
+unit_size = 1.0
+max_distance = 5.0

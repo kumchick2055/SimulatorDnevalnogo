@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://map/posters/PosterTemplate.png" type="Texture" id=1]
+
+[sub_resource type="SpatialMaterial" id=1]
+resource_name = "Printable poster"
+albedo_texture = ExtResource( 1 )
+roughness = 0.89
+metallic_specular = 0.17
+
+[sub_resource type="QuadMesh" id=2]
+size = Vector2( 1, 1.149573 )
+
+[node name="Poster" type="MeshInstance"]
+mesh = SubResource( 2 )
+material_override = SubResource( 1 )
+cast_shadow = 0

@@ -38,7 +38,14 @@ func _ready():
 	$PaperModel.material_override.albedo_texture = $Front.get_texture()
 	paper.texture = $Front.get_texture()
 	get_viewport().connect("size_changed", self, "_layout")
+	Settings.connect("language_changed", self, "_refresh_pages")
 	set_process(false)
+
+
+func _refresh_pages():
+	for view in [$Front,$Back]:
+		view.get_node("Print").update()
+		view.render_target_update_mode = Viewport.UPDATE_ONCE
 
 
 func in_reach(actor):
@@ -47,7 +54,7 @@ func in_reach(actor):
 
 
 func prompt():
-	return "E   Посмотреть лист заданий"
+	return Settings.prompt("interact", "Посмотреть лист заданий")
 
 
 func interact(actor):
@@ -71,6 +78,7 @@ func interact(actor):
 	progress = 0.0
 	$PaperModel.hide()
 	overlay.show()
+	$Reader/Overlay/Hint.text = Settings.key_label("use_item") + " / " + Settings.prompt("laundry_remove", "Перевернуть") + "    ·    " + Settings.key_label("interact") + " / " + Settings.prompt("pause", "Положить лист")
 	_layout()
 	$Rustle.play()
 	set_process(true)
@@ -80,11 +88,11 @@ func handle_input(event):
 	if event.is_action_pressed("interact") or event.is_action_pressed("ui_cancel"):
 		close()
 	elif not closing and turn == 1.0 and progress == 1.0:
-		if event is InputEventMouseButton and event.pressed and event.button_index == BUTTON_LEFT:
+		if event.is_action_pressed("use_item") or event.is_action_pressed("laundry_remove") or event.is_action_pressed("jump"):
 			_flip()
 		elif event is InputEventKey and event.pressed and not event.echo:
 			var code = event.physical_scancode if event.physical_scancode else event.scancode
-			if code in [KEY_R, KEY_SPACE, KEY_LEFT, KEY_RIGHT]:
+			if code in [KEY_LEFT, KEY_RIGHT]:
 				_flip()
 	get_tree().set_input_as_handled()
 

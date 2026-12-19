@@ -99,3 +99,15 @@ func drag(player_position, side, change):
 		else:
 			$Handle/Sound.stream = WOOD_OPEN if opening else WOOD_CLOSE
 		$Handle/Sound.play()
+
+func save_state():
+	return {"progress": progress, "first_swing": first_swing, "locked": locked}
+
+
+func restore_state(data, _player):
+	progress = clamp(float(data.get("progress", 0.0)), 0.0, 1.0)
+	first_swing = data.get("first_swing", null)
+	if first_swing != null:
+		rotation.y = rest_angle + float(first_swing) * progress
+	locked = data.get("locked", locked)
+	depress(0.0)

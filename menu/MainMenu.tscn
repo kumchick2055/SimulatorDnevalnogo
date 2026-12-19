@@ -1,4 +1,4 @@
-[gd_scene load_steps=28 format=2]
+[gd_scene load_steps=16 format=2]
 
 [ext_resource path="res://menu/MainMenu.gd" type="Script" id=1]
 [ext_resource path="res://map/Barracks.tscn" type="PackedScene" id=2]
@@ -6,10 +6,10 @@
 [ext_resource path="res://menu/Film.shader" type="Shader" id=4]
 [ext_resource path="res://PT_Sans-Web-Regular.ttf" type="DynamicFontData" id=5]
 [ext_resource path="res://audio/draft.ogg" type="AudioStream" id=6]
-[ext_resource path="res://audio/source/ui/buttonrollover.wav" type="AudioStream" id=7]
-[ext_resource path="res://audio/source/ui/buttonclick.wav" type="AudioStream" id=8]
-[ext_resource path="res://audio/source/ui/buttonclickrelease.wav" type="AudioStream" id=9]
 [ext_resource path="res://audio/source/ambient/levels/canals/tunnel_wind_loop1.wav" type="AudioStream" id=10]
+[ext_resource path="res://menu/MenuTheme.tres" type="Theme" id=11]
+[ext_resource path="res://menu/SettingsPanel.tscn" type="PackedScene" id=12]
+[ext_resource path="res://menu/SaveSlots.tscn" type="PackedScene" id=13]
 
 [sub_resource type="Environment" id=1]
 background_mode = 1
@@ -25,89 +25,6 @@ ssao_light_affect = 0.65
 shader = ExtResource( 4 )
 shader_param/fade = 1.0
 
-[sub_resource type="DynamicFont" id=5]
-size = 28
-font_data = ExtResource( 5 )
-
-[sub_resource type="StyleBoxFlat" id=10]
-bg_color = Color( 0, 0, 0, 0 )
-border_width_left = 3
-border_color = Color( 0.93, 0.74, 0.42, 1 )
-
-[sub_resource type="StyleBoxFlat" id=8]
-content_margin_left = 18.0
-content_margin_right = 16.0
-content_margin_top = 3.0
-content_margin_bottom = 3.0
-bg_color = Color( 0.77, 0.68, 0.46, 0.12 )
-border_width_left = 3
-border_color = Color( 0.93, 0.74, 0.42, 1 )
-
-[sub_resource type="StyleBoxFlat" id=7]
-content_margin_left = 18.0
-content_margin_right = 16.0
-content_margin_top = 3.0
-content_margin_bottom = 3.0
-bg_color = Color( 0.07, 0.085, 0.065, 0.12 )
-border_width_left = 3
-border_color = Color( 0.55, 0.56, 0.48, 0.35 )
-
-[sub_resource type="StyleBoxFlat" id=9]
-content_margin_left = 18.0
-content_margin_right = 16.0
-content_margin_top = 3.0
-content_margin_bottom = 3.0
-bg_color = Color( 0.75, 0.58, 0.25, 0.25 )
-border_width_left = 3
-border_color = Color( 0.98, 0.8, 0.5, 1 )
-
-[sub_resource type="Gradient" id=14]
-colors = PoolColorArray( 0.76, 0.77, 0.69, 1, 0.76, 0.77, 0.69, 1 )
-
-[sub_resource type="GradientTexture2D" id=15]
-gradient = SubResource( 14 )
-width = 9
-height = 20
-
-[sub_resource type="Gradient" id=16]
-colors = PoolColorArray( 1, 0.86, 0.6, 1, 1, 0.86, 0.6, 1 )
-
-[sub_resource type="GradientTexture2D" id=17]
-gradient = SubResource( 16 )
-width = 9
-height = 20
-
-[sub_resource type="StyleBoxFlat" id=12]
-content_margin_top = 3.0
-content_margin_bottom = 3.0
-bg_color = Color( 0.88, 0.7, 0.42, 1 )
-
-[sub_resource type="StyleBoxFlat" id=11]
-content_margin_top = 3.0
-content_margin_bottom = 3.0
-bg_color = Color( 0.35, 0.36, 0.33, 1 )
-
-[sub_resource type="DynamicFont" id=6]
-size = 19
-font_data = ExtResource( 5 )
-
-[sub_resource type="Theme" id=13]
-default_font = SubResource( 6 )
-Button/colors/font_color = Color( 0.79, 0.8, 0.74, 1 )
-Button/colors/font_color_focus = Color( 1, 0.88, 0.65, 1 )
-Button/colors/font_color_hover = Color( 1, 0.88, 0.65, 1 )
-Button/colors/font_color_pressed = Color( 1, 0.94, 0.8, 1 )
-Button/fonts/font = SubResource( 5 )
-Button/styles/focus = SubResource( 10 )
-Button/styles/hover = SubResource( 8 )
-Button/styles/normal = SubResource( 7 )
-Button/styles/pressed = SubResource( 9 )
-HSlider/icons/grabber = SubResource( 15 )
-HSlider/icons/grabber_highlight = SubResource( 17 )
-HSlider/styles/grabber_area = SubResource( 12 )
-HSlider/styles/grabber_area_highlight = SubResource( 12 )
-HSlider/styles/slider = SubResource( 11 )
-
 [sub_resource type="DynamicFont" id=3]
 size = 32
 extra_spacing_char = 4
@@ -118,6 +35,10 @@ size = 66
 outline_size = 1
 outline_color = Color( 0.91, 0.9, 0.83, 1 )
 extra_spacing_char = 1
+font_data = ExtResource( 5 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 28
 font_data = ExtResource( 5 )
 
 [node name="MainMenu" type="Spatial"]
@@ -197,17 +118,6 @@ stream = ExtResource( 10 )
 volume_db = -25.0
 autoplay = true
 
-[node name="Rollover" type="AudioStreamPlayer" parent="."]
-stream = ExtResource( 7 )
-volume_db = -2.0
-
-[node name="Click" type="AudioStreamPlayer" parent="."]
-stream = ExtResource( 8 )
-
-[node name="Release" type="AudioStreamPlayer" parent="."]
-stream = ExtResource( 9 )
-volume_db = -3.0
-
 [node name="Screen" type="CanvasLayer" parent="."]
 layer = 5
 
@@ -221,7 +131,7 @@ mouse_filter = 2
 margin_right = 1152.0
 margin_bottom = 648.0
 mouse_filter = 2
-theme = SubResource( 13 )
+theme = ExtResource( 11 )
 
 [node name="TitleSmall" type="Label" parent="Screen/Interface"]
 margin_left = 72.0
@@ -273,100 +183,20 @@ mouse_default_cursor_shape = 2
 text = "Настройки"
 align = 0
 
-[node name="Controls" type="Button" parent="Screen/Interface/Home"]
+[node name="Quit" type="Button" parent="Screen/Interface/Home"]
 margin_top = 116.0
 margin_right = 278.0
 margin_bottom = 164.0
 rect_min_size = Vector2( 0, 48 )
 mouse_default_cursor_shape = 2
-text = "Управление"
-align = 0
-
-[node name="Quit" type="Button" parent="Screen/Interface/Home"]
-margin_top = 174.0
-margin_right = 278.0
-margin_bottom = 222.0
-rect_min_size = Vector2( 0, 48 )
-mouse_default_cursor_shape = 2
 text = "Выход"
 align = 0
 
-[node name="Options" type="VBoxContainer" parent="Screen/Interface"]
+[node name="Options" parent="Screen/Interface" instance=ExtResource( 12 )]
 visible = false
-margin_left = 73.0
-margin_top = 272.0
-margin_right = 463.0
-margin_bottom = 578.0
-custom_constants/separation = 12
 
-[node name="Heading" type="Label" parent="Screen/Interface/Options"]
-custom_colors/font_color = Color( 0.89, 0.89, 0.82, 1 )
-custom_fonts/font = SubResource( 3 )
-text = "НАСТРОЙКИ"
-
-[node name="Sensitivity" type="VBoxContainer" parent="Screen/Interface/Options"]
-custom_constants/separation = 6
-
-[node name="Caption" type="Label" parent="Screen/Interface/Options/Sensitivity"]
-custom_colors/font_color = Color( 0.89, 0.89, 0.82, 1 )
-custom_fonts/font = SubResource( 6 )
-text = "Чувствительность мыши"
-
-[node name="Slider" type="HSlider" parent="Screen/Interface/Options/Sensitivity"]
-rect_min_size = Vector2( 370, 28 )
-mouse_default_cursor_shape = 2
-min_value = 10.0
-max_value = 300.0
-value = 100.0
-
-[node name="Volume" type="VBoxContainer" parent="Screen/Interface/Options"]
-custom_constants/separation = 6
-
-[node name="Caption" type="Label" parent="Screen/Interface/Options/Volume"]
-custom_colors/font_color = Color( 0.89, 0.89, 0.82, 1 )
-custom_fonts/font = SubResource( 6 )
-text = "Громкость звука"
-
-[node name="Slider" type="HSlider" parent="Screen/Interface/Options/Volume"]
-rect_min_size = Vector2( 370, 28 )
-mouse_default_cursor_shape = 2
-value = 100.0
-
-[node name="Back" type="Button" parent="Screen/Interface/Options"]
-rect_min_size = Vector2( 0, 46 )
-mouse_default_cursor_shape = 2
-text = "Назад"
-align = 0
-
-[node name="Controls" type="VBoxContainer" parent="Screen/Interface"]
+[node name="Slots" parent="Screen/Interface" instance=ExtResource( 13 )]
 visible = false
-margin_left = 73.0
-margin_top = 230.0
-margin_right = 523.0
-margin_bottom = 578.0
-custom_constants/separation = 12
-
-[node name="Heading" type="Label" parent="Screen/Interface/Controls"]
-custom_colors/font_color = Color( 0.89, 0.89, 0.82, 1 )
-custom_fonts/font = SubResource( 3 )
-text = "УПРАВЛЕНИЕ"
-
-[node name="Keys" type="Label" parent="Screen/Interface/Controls"]
-custom_colors/font_color = Color( 0.89, 0.89, 0.82, 1 )
-custom_fonts/font = SubResource( 6 )
-text = "W A S D     Ходьба     /     Shift — бег
-Ctrl — присесть     /     Пробел — прыжок
-Q / E — наклон     /     E — взаимодействие
-Зажать E и двигать мышь — открыть дверь
-F — фонарик     /     1 — энергетик
-ЛКМ — выпить     /     Z — сон на стуле
-Esc — военный билет"
-
-[node name="Back" type="Button" parent="Screen/Interface/Controls"]
-rect_min_size = Vector2( 0, 46 )
-mouse_default_cursor_shape = 2
-text = "Назад"
-align = 0
 
 [node name="Confirm" type="VBoxContainer" parent="Screen/Interface"]
 visible = false

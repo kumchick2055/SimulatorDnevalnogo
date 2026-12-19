@@ -5,4 +5,5 @@
 
 [resource]
 shader = ExtResource( 1 )
+shader_param/exterior_slab = false
 shader_param/wear = ExtResource( 2 )

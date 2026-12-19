@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=2]
+
+[ext_resource path="res://map/WindowGlass.shader" type="Shader" id=1]
+
+[ext_resource path="res://map/exterior/textures/glasswindow005a.png" type="Texture" id=2]
+
+[resource]
+shader = ExtResource( 1 )
+shader_param/source_glass = ExtResource( 2 )
+shader_param/textured_glass = true

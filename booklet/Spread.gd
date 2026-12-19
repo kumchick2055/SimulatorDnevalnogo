@@ -97,7 +97,7 @@ func _identity():
 	draw_rect(Rect2(41,204,147,182),Color("fff5d9"))
 	draw_texture_rect(PORTRAIT,Rect2(45,208,139,174),false,Color("ede6d9"))
 	draw_rect(Rect2(41,204,147,182),RULE,false,1)
-	var fields = [["Воинское звание","Рядовой"],["Должность","Дневальный"],["Место службы","Войсковая часть №"]]
+	var fields = [["Воинское звание","Рядовой"],["Должность","Водитель"],["Место службы","Войсковая часть №"]]
 	for i in range(3):
 		var y=219+i*64
 		_text(fields[i][0],213,y,15,MUTED)

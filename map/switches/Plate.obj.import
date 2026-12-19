@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+type="Mesh"
+path="res://.import/Plate.obj-faf69594539fc8c47a65b5c6d0f35503.mesh"
+
+[deps]
+
+files=[ "res://.import/Plate.obj-faf69594539fc8c47a65b5c6d0f35503.mesh" ]
+
+source_file="res://map/switches/Plate.obj"
+dest_files=[ "res://.import/Plate.obj-faf69594539fc8c47a65b5c6d0f35503.mesh", "res://.import/Plate.obj-faf69594539fc8c47a65b5c6d0f35503.mesh" ]
+
+[params]
+
+scale_mesh=Vector3( 1, 1, 1 )
+offset_mesh=Vector3( 0, 0, 0 )
+optimize_mesh_flags=4286
+generate_tangents=true
+vertex_cache_optimization=true
+octahedral_compression=true

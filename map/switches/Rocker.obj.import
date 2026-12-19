@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+type="Mesh"
+path="res://.import/Rocker.obj-dd409e416073229f44761cfcc30d1a45.mesh"
+
+[deps]
+
+files=[ "res://.import/Rocker.obj-dd409e416073229f44761cfcc30d1a45.mesh" ]
+
+source_file="res://map/switches/Rocker.obj"
+dest_files=[ "res://.import/Rocker.obj-dd409e416073229f44761cfcc30d1a45.mesh", "res://.import/Rocker.obj-dd409e416073229f44761cfcc30d1a45.mesh" ]
+
+[params]
+
+scale_mesh=Vector3( 1, 1, 1 )
+offset_mesh=Vector3( 0, 0, 0 )
+optimize_mesh_flags=4286
+generate_tangents=true
+vertex_cache_optimization=true
+octahedral_compression=true

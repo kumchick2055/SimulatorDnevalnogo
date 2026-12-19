@@ -1,8 +1,10 @@
-[gd_resource type="ShaderMaterial" load_steps=3 format=2]
+[gd_resource type="ShaderMaterial" load_steps=4 format=2]
 
 [ext_resource path="res://map/Ceiling.shader" type="Shader" id=1]
 [ext_resource path="res://map/wear.png" type="Texture" id=2]
+[ext_resource path="res://map/exterior/textures/metalroof008a.png" type="Texture" id=3]
 
 [resource]
 shader = ExtResource( 1 )
 shader_param/speckle = ExtResource( 2 )
+shader_param/roof_texture = ExtResource( 3 )

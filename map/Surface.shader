@@ -4,16 +4,20 @@ shader_type spatial;
 uniform sampler2D wear;
 uniform sampler2D timber;
 uniform sampler2D linen : hint_albedo;
+uniform sampler2D exterior_plaster : hint_albedo;
+uniform vec3 exterior_normal = vec3(0.0);
 uniform vec3 tint = vec3(1.0);
 uniform int surface = 0; // 0 masonry, 1 furniture, 2 steel, 3 bedding
 varying vec3 world_pos;
 varying vec3 local_pos;
 varying vec3 face;
+varying vec3 signed_world_normal;
 
 void vertex() {
     world_pos = (WORLD_MATRIX * vec4(VERTEX, 1.0)).xyz;
     local_pos = VERTEX;
-    face = surface == 0 ? abs(normalize(mat3(WORLD_MATRIX)*NORMAL)) : abs(NORMAL);
+    signed_world_normal = normalize(mat3(WORLD_MATRIX)*NORMAL);
+    face = surface == 0 ? abs(signed_world_normal) : abs(NORMAL);
 }
 
 void fragment() {
@@ -83,4 +87,12 @@ void fragment() {
     NORMAL = normalize(NORMAL - sign(det)*gradient/max(abs(det),0.000001));
     ALBEDO = base;
     ROUGHNESS = rough;
+    if (surface == 0 && dot(signed_world_normal, exterior_normal) > 0.6) {
+        vec2 facade_uv = vec2(uv.x, -uv.y) / 3.45;
+        vec3 facade = texture(exterior_plaster, facade_uv).rgb;
+        ALBEDO = facade;
+        ROUGHNESS = 0.91;
+        METALLIC = 0.0;
+        EMISSION = facade * 0.08;
+    }
 }
