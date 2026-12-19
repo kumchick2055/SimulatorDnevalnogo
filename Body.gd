@@ -22,6 +22,12 @@ onready var player = get_parent()
 var pendulum = 0.0
 var speed = 0.0
 var limbs = []
+const HOLD_CAN = preload("res://animations/EnergyHold.anim")
+var hold_time = 0.0
+var drink_joints = []
+onready var view_can = $"../Camera/Can"
+onready var held_can = $"../HeldCan"
+onready var head = $Hips/Spine/Chest/Neck/Head
 onready var torch_model = $"../HeldTorch"
 onready var hand = find_node("RightHand", true, false)
 
@@ -41,6 +47,16 @@ func _ready():
 			segment.layers = REFLECTION | FIRST_PERSON
 			nodes.append(segment)
 		limbs.append(nodes)
+	# Both FBX cuts end with a head-relative and a first-person prop track.
+	for i in range(HOLD_CAN.get_track_count()-2):
+		assert(HOLD_CAN.track_get_path(i) == player.DRINK_CLIP.track_get_path(i))
+		drink_joints.append(get_node(HOLD_CAN.track_get_path(i)))
+	view_can.get_node("Sleeve").mesh = limbs[0][1].mesh
+	for prop in [view_can,held_can]:
+		for mesh in [prop,prop.get_node("Grip/Thumb")] + prop.get_children():
+			if mesh is MeshInstance:
+				mesh.layers = REFLECTION if prop == held_can else 2
+				mesh.cast_shadow = GeometryInstance.SHADOW_CASTING_SETTING_OFF
 	for part in torch_model.get_children():
 		if part is MeshInstance:
 			part.layers = REFLECTION
@@ -110,13 +126,80 @@ func _sample(clip, track, time):
 	return Transform(Basis(key[1]), key[0])
 
 
-func _reach_phone(parts, wrist, weight):
-	# Solve the left elbow from the shoulder and the grip on the receiver.
+func _aim_joint(joint, target, weight):
+	var start = joint.global_transform.basis.orthonormalized()
+	joint.global_transform.basis = start.slerp(target.orthonormalized(), weight)
+
+
+func _can_pose(delta):
+	var blend = smoothstep(0.0,1.0,player.can_lift)
+	view_can.visible = blend > 0.0
+	held_can.visible = blend > 0.0
+	if blend == 0.0:
+		hold_time = 0.0
+		return 1.0
+	var sip = player.DRINK_CLIP
+	var time = sip.length - player.drink_time if player.drink_time > 0.0 else 0.0
+	var crossfade = smoothstep(0.0,0.16,time)
+	if crossfade < 1.0:
+		hold_time = fmod(hold_time + delta, HOLD_CAN.length)
+	for i in range(HOLD_CAN.get_track_count()):
+		var pose = _sample(HOLD_CAN,i,hold_time)
+		if crossfade > 0.0:
+			pose = pose.interpolate_with(_sample(sip,i,time),crossfade)
+		if i < drink_joints.size():
+			var joint = drink_joints[i]
+			joint.transform = joint.transform.interpolate_with(pose,blend)
+		elif i == drink_joints.size():
+			held_can.global_transform = head.global_transform * pose
+		else:
+			pose.origin.y -= (1.0-blend)*0.31
+			view_can.transform = pose
+
+	# The view model uses the uniform sleeve and the same wrist socket as the mirror.
+	var sleeve = view_can.get_node("Sleeve")
+	var wrist = view_can.get_node("Grip/Wrist").global_transform.origin
+	var x = player.camera.global_transform.basis.xform(Vector3(0.38,0.68,-0.63)).normalized()
+	var z = x.cross(player.camera.global_transform.basis.y).normalized()
+	sleeve.global_transform = Transform(Basis(x,z.cross(x),z),wrist - x*(limbs[0][4].translation.x - 0.012))
+	# Let the clip drive the neck at lip contact without steering the actual camera.
+	return 1.0 - smoothstep(0.0,0.5,time) * smoothstep(0.0,0.62,player.drink_time)
+
+
+func _align_can(parts):
+	# Preserve the recorded elbow plane while correcting the grip for the shorter can.
+	var socket = held_can.get_node("Grip/Wrist").global_transform.origin
+	var wrist = parts[4].global_transform.origin.linear_interpolate(socket,smoothstep(0.0,1.0,player.can_lift))
+	var elbow = parts[1].global_transform.origin
+	var shoulder = parts[0].global_transform.origin
+	var reach = wrist - shoulder
+	var axis = reach.normalized()
+	var a = parts[1].translation.length()
+	var b = parts[4].translation.length()
+	var d = clamp(reach.length(),abs(a-b)+0.001,a+b-0.001)
+	var along = (a*a-b*b+d*d)/(2.0*d)
+	var pole = (elbow-shoulder).slide(axis).normalized()
+	var goal = shoulder+axis*along+pole*sqrt(max(0.0,a*a-along*along))
+	for i in range(2):
+		var start = parts[i].global_transform.origin
+		var from = (parts[1] if i==0 else parts[4]).global_transform.origin - start
+		var to = (goal if i==0 else wrist)-start
+		var normal = from.cross(to)
+		if normal.length_squared()>0.00000001:
+			parts[i].global_rotate(normal.normalized(),from.angle_to(to))
+	held_can.global_translate(parts[4].global_transform.origin-socket)
+
+
+func _reach_left(parts, wrist, weight, extend = false):
+	# Solve the elbow from the shoulder and wrist positions.
 	var shoulder = parts[0].global_transform.origin
 	var reach = wrist - shoulder
 	var axis = reach.normalized()
 	var upper = parts[1].translation.length()
 	var lower = parts[4].translation.length()
+	var stretch = max(1.0, reach.length() / (upper + lower - 0.002)) if extend else 1.0
+	upper *= stretch
+	lower *= stretch
 	var distance = clamp(reach.length(), abs(upper - lower) + 0.001, upper + lower - 0.001)
 	var along = (upper * upper - lower * lower + distance * distance) / (2.0 * distance)
 	var pole = global_transform.basis.xform(Vector3(0.35,-1,0.65))
@@ -126,7 +209,37 @@ func _reach_phone(parts, wrist, weight):
 	for i in range(2):
 		var x = (elbow - shoulder if i == 0 else wrist - elbow).normalized()
 		var target = Basis(x, normal.cross(x), normal)
-		parts[i].global_transform.basis = parts[i].global_transform.basis.slerp(target, weight)
+		_aim_joint(parts[i], target, weight)
+	if extend:
+		var factor = lerp(1.0, stretch, weight)
+		var forearm = parts[1].global_transform.basis
+		parts[0].scale.x = factor
+		forearm.x *= factor
+		parts[1].global_transform.basis = forearm
+
+
+func _bend_leg(parts, shift, amount, side):
+	# Keep the animated ankle in place and solve the knee in front of the hip.
+	var hip = parts[2].global_transform.origin
+	var ankle = parts[5].global_transform.origin - shift
+	var boot = parts[5].global_transform.basis
+	var upper = parts[3].translation.length()
+	var lower = parts[5].translation.length()
+	var axis = (ankle - hip).normalized()
+	var distance = clamp(hip.distance_to(ankle), abs(upper-lower)+0.001, upper+lower-0.001)
+	var along = (upper*upper - lower*lower + distance*distance) / (2.0*distance)
+	var pole = global_transform.basis.xform(Vector3(side * 0.30, 0, 1))
+	var knee = hip + axis*along + pole.slide(axis).normalized()*sqrt(max(0.0, upper*upper-along*along))
+	var weight = smoothstep(0.0, 0.14, amount)
+	for i in [2,3]:
+		var bone = parts[i]
+		var end = parts[3] if i == 2 else parts[5]
+		var direction = end.global_transform.origin - bone.global_transform.origin
+		var goal = (knee if i == 2 else ankle) - bone.global_transform.origin
+		var turn_axis = direction.cross(goal)
+		if turn_axis.length_squared() > 0.00000001:
+			bone.global_rotate(turn_axis.normalized(), direction.angle_to(goal)*weight)
+	parts[5].global_transform.basis = boot
 
 
 func _process(delta):
@@ -136,34 +249,56 @@ func _process(delta):
 	var swing = sin(phase) * strength
 	var seat = player.seat_progress
 	$Hips.translation.y -= 0.46 * seat
-	$Hips/Spine/Chest/Neck/Head.rotation.x -= player.camera.rotation.x * 0.57
-	$Hips/Spine/Chest/Neck/Head.rotation.y += player.camera.rotation.y * 0.75
+	var crouch = player.crouch * (1.0 - seat)
+	if crouch > 0.0:
+		var shift = Vector3(0, -player.CROUCH_DROP, -0.11) * crouch
+		$Hips.translation += shift
+		$Hips/Spine.rotation.x += 0.18 * crouch
+		for i in range(2):
+			_bend_leg(limbs[i], global_transform.basis.xform(shift), crouch, 1 - i*2)
+	if player.lean != 0.0:
+		# Bend above the hips and keep the reflected head level with the view.
+		var axis = player.global_transform.basis.z
+		var bend = 0.59 * player.lean
+		$Hips/Spine.global_rotate(axis, -bend)
+		$Hips/Spine/Chest/Neck.global_rotate(axis, bend - player.LEAN_ROLL * player.lean)
+	var look = _can_pose(delta)
+	head.rotation.x -= player.camera.rotation.x * 0.57 * look
+	head.rotation.y += player.camera.rotation.y * 0.75 * look
 	for i in range(2):
 		var s = 1 - i * 2
 		var parts = limbs[i]
 		var torch = player.flashlight.progress if i == 1 else 0.0
-		var drink = 1.0 if i == 0 and player.drink_time > 0 else 0.0
+		var can = i == 0 and player.can_lift > 0.0
 		var call = player.phone if i == 0 else null
-		var hold = max(torch, drink)
-		# The close-up flashlight hand and can are already attached to the camera.
-		var layers = REFLECTION if hold > 0 or call else REFLECTION | FIRST_PERSON
+		var layers = REFLECTION if torch > 0 or call or can else REFLECTION | FIRST_PERSON
 		parts[0].layers = layers
 		parts[1].layers = layers
 		parts[4].layers = layers
+		var grip = player.grip
+		if crouch > 0.0 and not can:
+			# Keep the relaxed hands above the knees. Item poses take priority below.
+			var axis = player.global_transform.basis
+			parts[0].global_rotate(axis.z, -s * 0.22 * crouch)
+			parts[0].global_rotate(axis.x, 0.46 * crouch)
+			parts[1].global_rotate(axis.x, 1.03 * crouch)
+			parts[1].global_rotate(axis.y, -s * 0.52 * crouch)
 		if i == 0:
-			parts[4].visible = not call or call.lift < 0.68
+			grip.get_node("Hand").visible = grip.reach >= 0.91 and not call and not can
+			parts[4].visible = not can and (not call or call.lift < 0.68) and not grip.get_node("Hand").visible
 		if call:
-			_reach_phone(parts, call.get_node("Receiver/Hand/Wrist").global_transform.origin, smoothstep(0.0,0.68,call.lift))
+			_reach_left(parts, call.get_node("Receiver/Hand/Wrist").global_transform.origin, smoothstep(0.0,0.68,call.lift))
+		elif can:
+			_align_can(parts)
+		elif i == 0 and grip.reach > 0:
+			_reach_left(parts, grip.get_node("Hand/Wrist").global_transform.origin, smoothstep(0.0,0.91,grip.reach), true)
 		elif torch > 0:
 			# Follow the beam with the forearm, leaving the wrist free to bend.
 			var upper = global_transform.basis * Basis(Vector3(-0.25, 0, 1.37))
 			var aim = player.flashlight.global_transform.basis
 			var forearm = aim * Basis(Vector3.RIGHT, 0.28) * Basis(Vector3.UP, -PI / 2)
-			parts[0].global_transform.basis = parts[0].global_transform.basis.slerp(upper, torch)
-			parts[1].global_transform.basis = parts[1].global_transform.basis.slerp(forearm, torch)
-		elif drink > 0:
-			parts[0].transform.basis = parts[0].transform.basis.slerp(Basis(Vector3(-0.4,0,-s * 1.40)), hold)
-			parts[1].transform.basis = Basis(Vector3.UP, -2.21)
+			_aim_joint(parts[0], upper, torch)
+			_aim_joint(parts[1], forearm, torch)
 		if seat > 0:
 			parts[2].transform.basis = parts[2].transform.basis.slerp(Basis(Vector3.RIGHT, -1.53), seat)
 			parts[3].transform.basis = parts[3].transform.basis.slerp(Basis(Vector3.RIGHT, 1.53), seat)

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://map/Can.tscn" type="PackedScene" id=1]
+[ext_resource path="res://TorchPalm.mesh" type="ArrayMesh" id=2]
+[ext_resource path="res://TorchThumb.mesh" type="ArrayMesh" id=3]
+
+[node name="HeldEnergy" instance=ExtResource( 1 )]
+cast_shadow = 0
+
+[node name="Grip" type="MeshInstance" parent="."]
+transform = Transform( -0.88, 1.15, 0, 0, 0, -0.94, 1.15, 0.88, 0, 0, 0, 0 )
+cast_shadow = 0
+mesh = ExtResource( 2 )
+
+[node name="Wrist" type="Position3D" parent="Grip"]
+translation = Vector3( 0.065, -0.035, 0.088 )
+
+[node name="Thumb" type="MeshInstance" parent="Grip"]
+cast_shadow = 0
+mesh = ExtResource( 3 )

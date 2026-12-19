@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/snoring.ogg-20743fd708c0d20ed016b6f1340f1a47.oggstr"
+
+[deps]
+
+source_file="res://audio/snoring.ogg"
+dest_files=[ "res://.import/snoring.ogg-20743fd708c0d20ed016b6f1340f1a47.oggstr" ]
+
+[params]
+
+loop=true
+loop_offset=0

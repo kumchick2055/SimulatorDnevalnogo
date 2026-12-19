@@ -16,7 +16,7 @@ func prompt():
 	if slide < 1.0:
 		return ""
 	if stocked:
-		return "E   Выпить энергетик"
+		return "E   Забрать энергетик"
 	return "E   Закрыть тумбочку"
 
 
@@ -25,7 +25,7 @@ func interact(player):
 		if slide == 1.0:
 			stocked = false
 			$Drawer/Can.hide()
-			player.drink_energy()
+			player.energy_cans += 1
 		return
 	opened = not opened
 	$Slide.pitch_scale = 1.0 if opened else 0.88

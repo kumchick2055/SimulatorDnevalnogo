@@ -3,6 +3,7 @@ shader_type spatial;
 // Wear channels: broad staining, fine pits, hairline cracks.
 uniform sampler2D wear;
 uniform sampler2D timber;
+uniform sampler2D linen : hint_albedo;
 uniform vec3 tint = vec3(1.0);
 uniform int surface = 0; // 0 masonry, 1 furniture, 2 steel, 3 bedding
 varying vec3 world_pos;
@@ -47,6 +48,12 @@ void fragment() {
         base += grooves * vec3(0.15,0.09,0.05);
         rough = 0.55 + 0.22*grain.b;
     } else if (surface == 3) {
+        if (raw.r > 0.6) {
+            // Repeat one full diamond pair from the photo, compensating for its skew.
+            vec2 tile = uv / 0.39;
+            vec2 sample_uv = vec2(0.25,0.08) + mat2(vec2(0.682,0.028),vec2(0.0,0.607))*fract(tile);
+            base = textureGrad(linen, sample_uv, dFdx(tile)*0.65, dFdy(tile)*0.65).rgb;
+        }
         vec2 weave = sin(uv*380.0);
         base *= (0.72+0.27*tex.r+0.19*tex.g+0.045*weave.x*weave.y);
         rough = 0.94;

@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://map/meshes/Stool.mesh" type="ArrayMesh" id=1]
+[ext_resource path="res://map/meshes/Uniform.mesh" type="ArrayMesh" id=2]
+[ext_resource path="res://map/Furniture.tres" type="Material" id=3]
+
+[sub_resource type="BoxShape" id=1]
+extents = Vector3( 0.1825, 0.31, 0.1825 )
+
+[node name="UniformStool" type="StaticBody"]
+
+[node name="Stool" type="MeshInstance" parent="."]
+mesh = ExtResource( 1 )
+material_override = ExtResource( 3 )
+
+[node name="FoldedUniform" type="MeshInstance" parent="."]
+mesh = ExtResource( 2 )
+
+[node name="Collision" type="CollisionShape" parent="."]
+translation = Vector3( 0, 0.31, 0 )
+shape = SubResource( 1 )

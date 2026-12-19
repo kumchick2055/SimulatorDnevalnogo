@@ -1,4 +1,4 @@
-[gd_scene load_steps=225 format=2]
+[gd_scene load_steps=231 format=2]
 
 [ext_resource path="res://map/meshes/FloorWest.mesh" type="ArrayMesh" id=2]
 [ext_resource path="res://map/meshes/FloorLink.mesh" type="ArrayMesh" id=3]
@@ -93,6 +93,12 @@
 [ext_resource path="res://map/Peephole.tscn" type="PackedScene" id=107]
 [ext_resource path="res://map/MainStairwell.tscn" type="PackedScene" id=108]
 [ext_resource path="res://map/EmergencyStairwell.tscn" type="PackedScene" id=109]
+[ext_resource path="res://map/SleepingSoldier.tscn" type="PackedScene" id=110]
+[ext_resource path="res://map/UniformStool.tscn" type="PackedScene" id=111]
+[ext_resource path="res://map/meshes/Sleeper1.mesh" type="ArrayMesh" id=112]
+[ext_resource path="res://map/meshes/Sleeper2.mesh" type="ArrayMesh" id=113]
+[ext_resource path="res://audio/snoring.ogg" type="AudioStream" id=114]
+[ext_resource path="res://map/BlackoutBlind.tscn" type="PackedScene" id=115]
 
 [sub_resource type="BoxShape" id=1]
 extents = Vector3( 18.6, 0.1, 8.75 )
@@ -455,7 +461,7 @@ extents = Vector3( 0.6, 1.725, 0.08 )
 extents = Vector3( 2.1, 1.725, 0.08 )
 
 [sub_resource type="BoxShape" id=121]
-extents = Vector3( 0.44805, 0.35, 0.9765 )
+extents = Vector3( 0.44805, 0.435, 0.9765 )
 
 [sub_resource type="BoxShape" id=123]
 extents = Vector3( 0.37, 1.725, 0.37 )
@@ -1229,6 +1235,8 @@ mesh = ExtResource( 42 )
 material/0 = ExtResource( 99 )
 material/1 = ExtResource( 96 )
 
+[node name="BlackoutBlind" parent="Walls/Window_16" instance=ExtResource( 115 )]
+
 [node name="Collision0" type="CollisionShape" parent="Walls/Window_16"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
 shape = SubResource( 67 )
@@ -1265,6 +1273,9 @@ __meta__ = {
 mesh = ExtResource( 44 )
 material/0 = ExtResource( 99 )
 material/1 = ExtResource( 96 )
+
+[node name="BlackoutBlind" parent="Walls/Window_17" instance=ExtResource( 115 )]
+transform = Transform( 1.08, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
 
 [node name="Collision0" type="CollisionShape" parent="Walls/Window_17"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
@@ -1303,6 +1314,9 @@ mesh = ExtResource( 46 )
 material/0 = ExtResource( 99 )
 material/1 = ExtResource( 96 )
 
+[node name="BlackoutBlind" parent="Walls/Window_18" instance=ExtResource( 115 )]
+transform = Transform( 1.36, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+
 [node name="Collision0" type="CollisionShape" parent="Walls/Window_18"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
 shape = SubResource( 75 )
@@ -1340,6 +1354,9 @@ mesh = ExtResource( 17 )
 material/0 = ExtResource( 99 )
 material/1 = ExtResource( 96 )
 
+[node name="BlackoutBlind" parent="Walls/Window_19" instance=ExtResource( 115 )]
+transform = Transform( 1.02, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
+
 [node name="Collision0" type="CollisionShape" parent="Walls/Window_19"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
 shape = SubResource( 24 )
@@ -1376,6 +1393,9 @@ __meta__ = {
 mesh = ExtResource( 37 )
 material/0 = ExtResource( 99 )
 material/1 = ExtResource( 96 )
+
+[node name="BlackoutBlind" parent="Walls/Window_20" instance=ExtResource( 115 )]
+transform = Transform( 0.84, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0 )
 
 [node name="Collision0" type="CollisionShape" parent="Walls/Window_20"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
@@ -1465,6 +1485,9 @@ mesh = ExtResource( 42 )
 material/0 = ExtResource( 99 )
 material/1 = ExtResource( 96 )
 
+[node name="BlackoutBlind" parent="Walls/Window_22" instance=ExtResource( 115 )]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0 )
+
 [node name="Collision0" type="CollisionShape" parent="Walls/Window_22"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
 shape = SubResource( 67 )
@@ -1501,6 +1524,9 @@ __meta__ = {
 mesh = ExtResource( 44 )
 material/0 = ExtResource( 99 )
 material/1 = ExtResource( 96 )
+
+[node name="BlackoutBlind" parent="Walls/Window_23" instance=ExtResource( 115 )]
+transform = Transform( -1.08, 0, -8.74228e-08, 0, 1, 0, 9.44166e-08, 0, -1, 0, 0, 0 )
 
 [node name="Collision0" type="CollisionShape" parent="Walls/Window_23"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
@@ -1539,6 +1565,9 @@ mesh = ExtResource( 30 )
 material/0 = ExtResource( 99 )
 material/1 = ExtResource( 96 )
 
+[node name="BlackoutBlind" parent="Walls/Window_24" instance=ExtResource( 115 )]
+transform = Transform( -1.38, 0, -8.74228e-08, 0, 1, 0, 1.20643e-07, 0, -1, 0, 0, 0 )
+
 [node name="Collision0" type="CollisionShape" parent="Walls/Window_24"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
 shape = SubResource( 49 )
@@ -1576,6 +1605,9 @@ mesh = ExtResource( 42 )
 material/0 = ExtResource( 99 )
 material/1 = ExtResource( 96 )
 
+[node name="BlackoutBlind" parent="Walls/Window_25" instance=ExtResource( 115 )]
+transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0 )
+
 [node name="Collision0" type="CollisionShape" parent="Walls/Window_25"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
 shape = SubResource( 67 )
@@ -1612,6 +1644,9 @@ __meta__ = {
 mesh = ExtResource( 51 )
 material/0 = ExtResource( 99 )
 material/1 = ExtResource( 96 )
+
+[node name="BlackoutBlind" parent="Walls/Window_26" instance=ExtResource( 115 )]
+transform = Transform( -0.86, 0, -8.74228e-08, 0, 1, 0, 7.51836e-08, 0, -1, 0, 0, 0 )
 
 [node name="Collision0" type="CollisionShape" parent="Walls/Window_26"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.455, 0 )
@@ -2492,8 +2527,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_1"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_1" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_1/Sleeper" index="0"]
+transform = Transform( 0.987331, 0, -0.158675, 0.158675, 0, 0.987331, 0, -1, 0, 0.0147, 0.771, -0.729 )
+mesh = ExtResource( 113 )
+
+[node name="Neck" parent="Beds/Bed_1/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_1" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0, 0.684 )
 
 [node name="Bed_2" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 6.01553, 0, -6.7 )
@@ -2506,8 +2553,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_2"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_2" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_2/Sleeper" index="0"]
+transform = Transform( 0.767836, 0, 0.640646, -0.640646, 0, 0.767836, 0, -1, 0, -0.0065, 0.771, -0.729 )
+mesh = ExtResource( 113 )
+
+[node name="Neck" parent="Beds/Bed_2/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_2" instance=ExtResource( 111 )]
+transform = Transform( 0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -0.63, 0, 0.02 )
 
 [node name="Bed_3" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 8.35, 0, -6.7 )
@@ -2520,8 +2579,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_3"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_3" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_3/Sleeper" index="0"]
+transform = Transform( 0.976485, 0, 0.215588, -0.215588, 0, 0.976485, 0, -1, 0, 0.0103, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_3/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_3" instance=ExtResource( 111 )]
+transform = Transform( 0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0.63, 0, 0.684 )
 
 [node name="Bed_4" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 9.35466, 0, -6.7 )
@@ -2534,8 +2605,19 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_4"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_4" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_4/Sleeper" index="0"]
+transform = Transform( 0.929905, 0, -0.3678, 0.3678, 0, 0.929905, 0, -1, 0, -0.0231, 0.771, -0.729 )
+
+[node name="Neck" parent="Beds/Bed_4/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_4" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 0, 0.02 )
 
 [node name="Bed_5" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 11.85, 0, -6.7 )
@@ -2548,8 +2630,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_5"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_5" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_5/Sleeper" index="0"]
+transform = Transform( 0.96236, 0, -0.271776, 0.271776, 0, 0.96236, 0, -1, 0, 0.0172, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_5/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_5" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0, 0.684 )
 
 [node name="Bed_6" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 12.9224, 0, -6.7 )
@@ -2562,8 +2656,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_6"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_6" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_6/Sleeper" index="0"]
+transform = Transform( 0.887896, 0, -0.460045, 0.460045, 0, 0.887896, 0, -1, 0, 0.0193, 0.771, -0.729 )
+mesh = ExtResource( 113 )
+
+[node name="Neck" parent="Beds/Bed_6/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_6" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 0, 0.5 )
 
 [node name="Bed_7" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 15.35, 0, -6.7 )
@@ -2576,8 +2682,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_7"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_7" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_7/Sleeper" index="0"]
+transform = Transform( 0.874196, 0, -0.485573, 0.485573, 0, 0.874196, 0, -1, 0, 0.0035, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_7/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_7" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0, 0.684 )
 
 [node name="Bed_8" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 4.85, 0, -4.15 )
@@ -2590,8 +2708,29 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_8"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_8" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_8/Sleeper" index="0"]
+transform = Transform( 0.940169, 0, -0.340708, 0.340708, 0, 0.940169, 0, -1, 0, -0.0156, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_8/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_8" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
+
+[node name="Snoring" type="AudioStreamPlayer3D" parent="Beds/Bed_8"]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.84, -0.73 )
+stream = ExtResource( 114 )
+unit_db = -6.0
+unit_size = 1.8
+max_db = -2.0
+autoplay = true
+max_distance = 11.0
 
 [node name="Bed_9" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 6.01553, 0, -4.15 )
@@ -2604,8 +2743,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_9"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_9" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_9/Sleeper" index="0"]
+transform = Transform( 0.844608, 0, 0.535385, -0.535385, 0, 0.844608, 0, -1, 0, 0.0197, 0.771, -0.729 )
+mesh = ExtResource( 113 )
+
+[node name="Neck" parent="Beds/Bed_9/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_9" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46553, 0, 1.21 )
 
 [node name="Bed_10" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 8.35, 0, -4.15 )
@@ -2618,8 +2769,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_10"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_10" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_10/Sleeper" index="0"]
+transform = Transform( 0.729446, 0, -0.684038, 0.684038, 0, 0.729446, 0, -1, 0, 0.0135, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_10/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_10" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
 
 [node name="Bed_11" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 9.35466, 0, -4.15 )
@@ -2632,8 +2795,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_11"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_11" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_11/Sleeper" index="0"]
+transform = Transform( 0.887896, 0, -0.460045, 0.460045, 0, 0.887896, 0, -1, 0, 0.0033, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_11/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_11" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
 
 [node name="Bed_12" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 11.85, 0, -4.15 )
@@ -2646,8 +2821,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_12"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_12" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_12/Sleeper" index="0"]
+transform = Transform( 0.92448, 0, 0.381232, -0.381232, 0, 0.92448, 0, -1, 0, 0.0059, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_12/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_12" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, 1.21 )
 
 [node name="Bed_13" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 12.9224, 0, -4.15 )
@@ -2660,8 +2847,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_13"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_13" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_13/Sleeper" index="0"]
+transform = Transform( 0.859763, 0, 0.510693, -0.510693, 0, 0.859763, 0, -1, 0, 0.0213, 0.771, -0.729 )
+mesh = ExtResource( 113 )
+
+[node name="Neck" parent="Beds/Bed_13/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_13" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
 
 [node name="Bed_14" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 15.35, 0, -4.15 )
@@ -2674,8 +2873,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_14"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_14" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_14/Sleeper" index="0"]
+transform = Transform( 0.966196, 0, -0.257807, 0.257807, 0, 0.966196, 0, -1, 0, -0.0136, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_14/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_14" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
 
 [node name="Bed_15" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5041, 0, -4.15 )
@@ -2688,8 +2899,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_15"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_15" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_15/Sleeper" index="0"]
+transform = Transform( 0.828745, 0, 0.559627, -0.559627, 0, 0.828745, 0, -1, 0, 0.0228, 0.771, -0.729 )
+mesh = ExtResource( 113 )
+
+[node name="Neck" parent="Beds/Bed_15/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_15" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0541, 0, 1.21 )
 
 [node name="Bed_16" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 5.44514, 0, 4.35 )
@@ -2702,8 +2925,19 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_16"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_16" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_16/Sleeper" index="0"]
+transform = Transform( 0.767836, 0, 0.640646, -0.640646, 0, 0.767836, 0, -1, 0, 0.0181, 0.771, -0.729 )
+
+[node name="Neck" parent="Beds/Bed_16/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_16" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
 
 [node name="Bed_17" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 6.45, 0, 4.35 )
@@ -2716,8 +2950,19 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_17"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_17" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_17/Sleeper" index="0"]
+transform = Transform( 0.966196, 0, -0.257807, 0.257807, 0, 0.966196, 0, -1, 0, -0.0084, 0.771, -0.729 )
+
+[node name="Neck" parent="Beds/Bed_17/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_17" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0, 1.21 )
 
 [node name="Bed_18" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 9.2404, 0, 4.35 )
@@ -2730,8 +2975,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_18"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_18" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_18/Sleeper" index="0"]
+transform = Transform( 0.90085, 0, -0.434131, 0.434131, 0, 0.90085, 0, -1, 0, -0.0172, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_18/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_18" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
 
 [node name="Bed_19" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 10.25, 0, 4.35 )
@@ -2744,8 +3001,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_19"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_19" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_19/Sleeper" index="0"]
+transform = Transform( 0.945006, 0, 0.327053, -0.327053, 0, 0.945006, 0, -1, 0, -0.0202, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_19/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_19" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
 
 [node name="Bed_20" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 13.0587, 0, 4.35 )
@@ -2758,8 +3027,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_20"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_20" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_20/Sleeper" index="0"]
+transform = Transform( 0.929905, 0, 0.3678, -0.3678, 0, 0.929905, 0, -1, 0, -0.0159, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_20/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_20" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
 
 [node name="Bed_21" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 14.05, 0, 4.35 )
@@ -2772,8 +3053,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_21"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_21" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_21/Sleeper" index="0"]
+transform = Transform( 0.958323, 0, 0.285688, -0.285688, 0, 0.958323, 0, -1, 0, 0.0045, 0.771, -0.729 )
+mesh = ExtResource( 113 )
+
+[node name="Neck" parent="Beds/Bed_21/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_21" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
 
 [node name="Bed_22" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 16.5572, 0, 4.35 )
@@ -2786,8 +3079,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_22"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_22" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_22/Sleeper" index="0"]
+transform = Transform( 0.91886, 0, 0.394583, -0.394583, 0, 0.91886, 0, -1, 0, 0.0175, 0.771, -0.729 )
+mesh = ExtResource( 113 )
+
+[node name="Neck" parent="Beds/Bed_22/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_22" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1072, 0, 1.21 )
 
 [node name="Bed_23" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 17.55, 0, 4.35 )
@@ -2800,8 +3105,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_23"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_23" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_23/Sleeper" index="0"]
+transform = Transform( 0.91886, 0, -0.394583, 0.394583, 0, 0.91886, 0, -1, 0, 0.0198, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_23/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_23" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0, 1.21 )
 
 [node name="Bed_24" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 20.0419, 0, 4.35 )
@@ -2814,8 +3131,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_24"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_24" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_24/Sleeper" index="0"]
+transform = Transform( 0.767836, 0, -0.640646, 0.640646, 0, 0.767836, 0, -1, 0, -0.0195, 0.771, -0.729 )
+mesh = ExtResource( 113 )
+
+[node name="Neck" parent="Beds/Bed_24/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_24" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
 
 [node name="Bed_25" type="StaticBody" parent="Beds"]
 transform = Transform( -1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 21.05, 0, 4.35 )
@@ -2828,8 +3157,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_25"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_25" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_25/Sleeper" index="0"]
+transform = Transform( 0.91886, 0, 0.394583, -0.394583, 0, 0.91886, 0, -1, 0, -0.021, 0.771, -0.729 )
+mesh = ExtResource( 113 )
+
+[node name="Neck" parent="Beds/Bed_25/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_25" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.21 )
 
 [node name="Bed_26" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 5.44514, 0, 6.9 )
@@ -2842,8 +3183,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_26"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_26" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_26/Sleeper" index="0"]
+transform = Transform( 0.945006, 0, 0.327053, -0.327053, 0, 0.945006, 0, -1, 0, 0.0005, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_26/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_26" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 0, 0.684 )
 
 [node name="Bed_27" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 6.45, 0, 6.9 )
@@ -2856,8 +3209,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_27"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_27" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_27/Sleeper" index="0"]
+transform = Transform( 0.940169, 0, 0.340708, -0.340708, 0, 0.940169, 0, -1, 0, 0.0256, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_27/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_27" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0, 0.684 )
 
 [node name="Bed_28" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 9.2404, 0, 6.9 )
@@ -2870,8 +3235,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_28"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_28" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_28/Sleeper" index="0"]
+transform = Transform( 0.758476, 0, 0.651701, -0.651701, 0, 0.758476, 0, -1, 0, 0.0124, 0.771, -0.729 )
+mesh = ExtResource( 113 )
+
+[node name="Neck" parent="Beds/Bed_28/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_28" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 0, 0.684 )
 
 [node name="Bed_29" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 10.25, 0, 6.9 )
@@ -2884,8 +3261,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_29"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_29" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_29/Sleeper" index="0"]
+transform = Transform( 0.954084, 0, -0.29954, 0.29954, 0, 0.954084, 0, -1, 0, 0.0044, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_29/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_29" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0, 0.684 )
 
 [node name="Bed_30" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 13.0587, 0, 6.9 )
@@ -2898,8 +3287,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_30"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_30" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_30/Sleeper" index="0"]
+transform = Transform( 0.844608, 0, 0.535385, -0.535385, 0, 0.844608, 0, -1, 0, -0.0154, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_30/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_30" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 0, 0.684 )
 
 [node name="Bed_31" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 14.05, 0, 6.9 )
@@ -2912,8 +3313,19 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_31"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_31" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_31/Sleeper" index="0"]
+transform = Transform( 0.758476, 0, -0.651701, 0.651701, 0, 0.758476, 0, -1, 0, -0.0014, 0.771, -0.729 )
+
+[node name="Neck" parent="Beds/Bed_31/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_31" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0, 0.684 )
 
 [node name="Bed_32" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5572, 0, 6.9 )
@@ -2926,8 +3338,19 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_32"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_32" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_32/Sleeper" index="0"]
+transform = Transform( 0.803649, 0, -0.595103, 0.595103, 0, 0.803649, 0, -1, 0, -0.0096, 0.771, -0.729 )
+
+[node name="Neck" parent="Beds/Bed_32/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_32" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 0, 0.684 )
 
 [node name="Bed_33" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 17.55, 0, 6.9 )
@@ -2940,8 +3363,19 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_33"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_33" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_33/Sleeper" index="0"]
+transform = Transform( 0.958323, 0, -0.285688, 0.285688, 0, 0.958323, 0, -1, 0, 0.0216, 0.771, -0.729 )
+
+[node name="Neck" parent="Beds/Bed_33/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_33" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0, 0.684 )
 
 [node name="Bed_34" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 20.0419, 0, 6.9 )
@@ -2954,8 +3388,19 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_34"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_34" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_34/Sleeper" index="0"]
+transform = Transform( 0.836764, 0, 0.547563, -0.547563, 0, 0.836764, 0, -1, 0, 0.0097, 0.771, -0.729 )
+
+[node name="Neck" parent="Beds/Bed_34/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_34" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 0, 0.684 )
 
 [node name="Bed_35" type="StaticBody" parent="Beds"]
 transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 21.05, 0, 6.9 )
@@ -2968,8 +3413,20 @@ mesh = ExtResource( 84 )
 material/0 = ExtResource( 102 )
 
 [node name="Collision0" type="CollisionShape" parent="Beds/Bed_35"]
-transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0 )
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.435, 0 )
 shape = SubResource( 121 )
+
+[node name="Sleeper" parent="Beds/Bed_35" instance=ExtResource( 110 )]
+
+[node name="Head" parent="Beds/Bed_35/Sleeper" index="0"]
+transform = Transform( 0.881138, 0, -0.472858, 0.472858, 0, 0.881138, 0, -1, 0, -0.0073, 0.771, -0.729 )
+mesh = ExtResource( 112 )
+
+[node name="Neck" parent="Beds/Bed_35/Sleeper" index="1"]
+transform = Transform( 0.07, 0, 0, 0, 0.064, 0, 0, 0, 0.108, 0, 0.754, -0.601 )
+
+[node name="UniformStool" parent="Beds/Bed_35" instance=ExtResource( 111 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0, 0.684 )
 
 [node name="Nightstands" type="Spatial" parent="."]
 
@@ -5031,3 +5488,39 @@ light_color = Color( 1, 0.946, 0.822, 1 )
 light_energy = 0.73
 omni_range = 5.3
 omni_attenuation = 1.65
+
+[editable path="Beds/Bed_1/Sleeper"]
+[editable path="Beds/Bed_2/Sleeper"]
+[editable path="Beds/Bed_3/Sleeper"]
+[editable path="Beds/Bed_4/Sleeper"]
+[editable path="Beds/Bed_5/Sleeper"]
+[editable path="Beds/Bed_6/Sleeper"]
+[editable path="Beds/Bed_7/Sleeper"]
+[editable path="Beds/Bed_8/Sleeper"]
+[editable path="Beds/Bed_9/Sleeper"]
+[editable path="Beds/Bed_10/Sleeper"]
+[editable path="Beds/Bed_11/Sleeper"]
+[editable path="Beds/Bed_12/Sleeper"]
+[editable path="Beds/Bed_13/Sleeper"]
+[editable path="Beds/Bed_14/Sleeper"]
+[editable path="Beds/Bed_15/Sleeper"]
+[editable path="Beds/Bed_16/Sleeper"]
+[editable path="Beds/Bed_17/Sleeper"]
+[editable path="Beds/Bed_18/Sleeper"]
+[editable path="Beds/Bed_19/Sleeper"]
+[editable path="Beds/Bed_20/Sleeper"]
+[editable path="Beds/Bed_21/Sleeper"]
+[editable path="Beds/Bed_22/Sleeper"]
+[editable path="Beds/Bed_23/Sleeper"]
+[editable path="Beds/Bed_24/Sleeper"]
+[editable path="Beds/Bed_25/Sleeper"]
+[editable path="Beds/Bed_26/Sleeper"]
+[editable path="Beds/Bed_27/Sleeper"]
+[editable path="Beds/Bed_28/Sleeper"]
+[editable path="Beds/Bed_29/Sleeper"]
+[editable path="Beds/Bed_30/Sleeper"]
+[editable path="Beds/Bed_31/Sleeper"]
+[editable path="Beds/Bed_32/Sleeper"]
+[editable path="Beds/Bed_33/Sleeper"]
+[editable path="Beds/Bed_34/Sleeper"]
+[editable path="Beds/Bed_35/Sleeper"]

@@ -1,8 +1,16 @@
-[gd_scene load_steps=6 format=2]
+[gd_scene load_steps=14 format=2]
 
 [ext_resource path="res://Pause.gd" type="Script" id=1]
 
 [ext_resource path="res://PT_Sans-Web-Regular.ttf" type="DynamicFontData" id=2]
+
+[ext_resource path="res://booklet/Spread.gd" type="Script" id=3]
+[ext_resource path="res://mobile/Focus.shader" type="Shader" id=4]
+[ext_resource path="res://booklet/Pages.shader" type="Shader" id=5]
+[ext_resource path="res://booklet/Binding.shader" type="Shader" id=6]
+[ext_resource path="res://map/wear.png" type="Texture" id=8]
+[ext_resource path="res://audio/peephole.wav" type="AudioStream" id=9]
+[ext_resource path="res://audio/phone_click.wav" type="AudioStream" id=7]
 
 [sub_resource type="DynamicFont" id=2]
 size = 17
@@ -11,14 +19,16 @@ font_data = ExtResource( 2 )
 [sub_resource type="Theme" id=3]
 default_font = SubResource( 2 )
 
-[sub_resource type="StyleBoxFlat" id=1]
-bg_color = Color( 0.045, 0.105, 0.13, 0.98 )
-border_width_top = 4
-border_color = Color( 1, 0.65, 0.22, 1 )
-corner_radius_top_left = 8
-corner_radius_top_right = 8
-corner_radius_bottom_right = 8
-corner_radius_bottom_left = 8
+[sub_resource type="ShaderMaterial" id=1]
+shader = ExtResource( 4 )
+
+[sub_resource type="ShaderMaterial" id=4]
+shader = ExtResource( 5 )
+shader_param/wear = ExtResource( 8 )
+
+[sub_resource type="ShaderMaterial" id=5]
+shader = ExtResource( 6 )
+shader_param/wear = ExtResource( 8 )
 
 [node name="Pause" type="CanvasLayer"]
 layer = 2
@@ -46,88 +56,72 @@ margin_bottom = 2.0
 margin_left = 24.0
 margin_top = 20.0
 custom_colors/font_color_shadow = Color( 0, 0, 0, 1 )
-text = "E   /   Взаимодействие       F   /   Фонарик       Esc   /   Пауза и настройки"
+text = "Q / E   —   Наклон       E   —   Взаимодействие       F   —   Фонарик       Esc   —   Военный билет"
 
-[node name="Overlay" type="ColorRect" parent="."]
+[node name="SpreadA" type="Viewport" parent="."]
+size = Vector2( 1840, 1088 )
+disable_3d = true
+gui_disable_input = true
+render_target_v_flip = true
+render_target_update_mode = 0
+
+[node name="Print" type="Node2D" parent="SpreadA"]
+scale = Vector2( 2, 2 )
+script = ExtResource( 3 )
+
+[node name="SpreadB" type="Viewport" parent="."]
+size = Vector2( 1840, 1088 )
+disable_3d = true
+gui_disable_input = true
+render_target_v_flip = true
+render_target_update_mode = 0
+
+[node name="Print" type="Node2D" parent="SpreadB"]
+scale = Vector2( 2, 2 )
+script = ExtResource( 3 )
+
+[node name="Focus" type="ColorRect" parent="."]
+visible = false
+material = SubResource( 1 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Book" type="Control" parent="."]
 visible = false
 theme = SubResource( 3 )
-anchor_right = 1.0
-anchor_bottom = 1.0
-color = Color( 0.02, 0.045, 0.07, 0.65 )
+margin_right = 920.0
+margin_bottom = 544.0
+rect_pivot_offset = Vector2( 460, 272 )
+mouse_filter = 2
 
-[node name="Panel" type="Panel" parent="Overlay"]
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-margin_left = -190.0
-margin_top = -123.0
-margin_right = 190.0
-margin_bottom = 123.0
-custom_styles/panel = SubResource( 1 )
+[node name="Binding" type="ColorRect" parent="Book"]
+material = SubResource( 5 )
+margin_left = -50.0
+margin_top = -50.0
+margin_right = 970.0
+margin_bottom = 594.0
+mouse_filter = 2
 
-[node name="Menu" type="VBoxContainer" parent="Overlay/Panel"]
-visible = true
-theme = SubResource( 3 )
-anchor_right = 1.0
-anchor_bottom = 1.0
-margin_left = 32.0
-margin_top = 22.0
-margin_right = -32.0
-margin_bottom = -22.0
-custom_constants/separation = 16
-alignment = 1
+[node name="Pages" type="ColorRect" parent="Book"]
+material = SubResource( 4 )
+margin_right = 920.0
+margin_bottom = 544.0
+mouse_filter = 2
 
-[node name="Title" type="Label" parent="Overlay/Panel/Menu"]
-custom_colors/font_color = Color( 1, 0.72, 0.35, 1 )
+[node name="Help" type="Label" parent="Book"]
+margin_top = 568.0
+margin_right = 920.0
+margin_bottom = 596.0
 align = 1
-text = "ПАУЗА"
+custom_colors/font_color_shadow = Color( 0, 0, 0, 1 )
+text = "A / D   Листать        W / S   Выбрать        Enter   Открыть        Esc   В игру"
 
-[node name="Resume" type="Button" parent="Overlay/Panel/Menu"]
-rect_min_size = Vector2( 0, 40 )
-text = "Продолжить"
+[node name="Paper" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 9 )
+volume_db = -12.0
+pitch_scale = 1.56
 
-[node name="Options" type="Button" parent="Overlay/Panel/Menu"]
-rect_min_size = Vector2( 0, 40 )
-text = "Настройки"
-
-[node name="Keys" type="Label" parent="Overlay/Panel/Menu"]
-align = 1
-text = "WASD ходьба   Shift бег   Пробел прыжок"
-
-[node name="Settings" type="VBoxContainer" parent="Overlay/Panel"]
-visible = false
-theme = SubResource( 3 )
-anchor_right = 1.0
-anchor_bottom = 1.0
-margin_left = 32.0
-margin_top = 22.0
-margin_right = -32.0
-margin_bottom = -22.0
-custom_constants/separation = 8
-alignment = 1
-
-[node name="Value" type="Label" parent="Overlay/Panel/Settings"]
-custom_colors/font_color = Color( 1, 0.72, 0.35, 1 )
-align = 1
-text = "Чувствительность мыши   100 %"
-
-[node name="Slider" type="HSlider" parent="Overlay/Panel/Settings"]
-rect_min_size = Vector2( 0, 40 )
-min_value = 0.1
-max_value = 3.0
-step = 0.05
-value = 1.0
-
-[node name="VolumeValue" type="Label" parent="Overlay/Panel/Settings"]
-custom_colors/font_color = Color( 1, 0.72, 0.35, 1 )
-align = 1
-text = "Общая громкость   100 %"
-
-[node name="Volume" type="HSlider" parent="Overlay/Panel/Settings"]
-rect_min_size = Vector2( 0, 40 )
-value = 100.0
-
-[node name="Back" type="Button" parent="Overlay/Panel/Settings"]
-rect_min_size = Vector2( 0, 40 )
-text = "Сохранить и продолжить"
+[node name="Key" type="AudioStreamPlayer" parent="."]
+stream = ExtResource( 7 )
+volume_db = -14.0

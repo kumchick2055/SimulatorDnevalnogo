@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=2]
+
+[ext_resource path="res://mobile/Handset.mesh" type="ArrayMesh" id=1]
+[ext_resource path="res://mobile/Grip.mesh" type="ArrayMesh" id=2]
+[ext_resource path="res://mobile/Thumb.mesh" type="ArrayMesh" id=3]
+
+[sub_resource type="QuadMesh" id=1]
+size = Vector2( 65, 128 )
+
+[node name="Rig" type="Spatial"]
+
+[node name="Handset" type="MeshInstance" parent="."]
+layers = 4
+cast_shadow = 0
+mesh = ExtResource( 1 )
+
+[node name="Grip" type="MeshInstance" parent="."]
+layers = 4
+cast_shadow = 0
+mesh = ExtResource( 2 )
+
+[node name="Thumb" type="MeshInstance" parent="."]
+translation = Vector3( -42, -24, 6 )
+layers = 4
+cast_shadow = 0
+mesh = ExtResource( 3 )
+
+[node name="Face" type="MeshInstance" parent="."]
+translation = Vector3( 0, 0, 11.5 )
+layers = 4
+cast_shadow = 0
+mesh = SubResource( 1 )

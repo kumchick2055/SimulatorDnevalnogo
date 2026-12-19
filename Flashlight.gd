@@ -35,7 +35,7 @@ func update_pose(delta, bob):
 
 	var target = camera.global_transform.translated(LIGHT_OFFSET)
 	var beam = global_transform
-	beam.basis = beam.basis.slerp(target.basis, 1.0 - exp(-12.0 * delta))
+	beam.basis = beam.basis.orthonormalized().slerp(target.basis.orthonormalized(), 1.0 - exp(-12.0 * delta))
 	beam.origin = beam.origin.linear_interpolate(target.origin, 1.0 - exp(-38.0 * delta))
 	global_transform = beam
 
